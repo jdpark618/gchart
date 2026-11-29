@@ -1,5 +1,4 @@
 {
- "day": "2026-11-29",
  "top5": {
   "com.highbrow.games.tkr": {
    "name": "삼국지 GO! : 방치형 키우기 RPG",
@@ -98,6 +97,41 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-11-29",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-11-29",
+ "rotation": {
+  "gridplus.busjam.carpuzzle": {
+   "name": "Bus Fever Party! 버스게임",
+   "pkg": "gridplus.busjam.carpuzzle",
+   "publisher": "Lumi Games",
+   "ranks": {},
+   "date": "2026-11-29",
+   "chart": "popular"
+  },
+  "com.nebula.rotaterings": {
+   "name": "로테이트 링스 (Rotate Rings)",
+   "pkg": "com.nebula.rotaterings",
+   "publisher": "Nebula  Studio",
+   "ranks": {},
+   "date": "2026-11-29",
+   "chart": "popular"
+  },
+  "com.fun.lastwar.gp": {
+   "name": "라스트 워: 서바이벌",
+   "pkg": "com.fun.lastwar.gp",
+   "publisher": "FUNFLY PTE. LTD.",
+   "ranks": {},
+   "date": "2026-11-29",
+   "chart": "sales"
+  },
+  "com.epidgames.trickcalrevive": {
+   "name": "트릭컬 리바이브",
+   "pkg": "com.epidgames.trickcalrevive",
+   "publisher": "EPIDGames",
+   "ranks": {},
    "date": "2026-11-29",
    "chart": "sales"
   }

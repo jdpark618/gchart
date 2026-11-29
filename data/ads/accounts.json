@@ -1827,9 +1827,9 @@
   "google_log": {
    "meta": [
     "라스트 워: 서바이벌:0",
-    "라스트 워:2",
+    "라스트 워:1",
     "라스트워:0",
-    "서바이벌:2436",
+    "서바이벌:2120",
     "라스트 워 서바이벌:0",
     "라스트워서바이벌:0",
     "FUNFLY PTE. LTD.:0"
@@ -1844,7 +1844,8 @@
    "failed": 0,
    "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-11-29T00:19:31Z"
  },
  "com.mobirix.hamdoku": {
   "meta_pages": [
@@ -3126,5 +3127,82 @@
    ]
   },
   "ver": 2
+ },
+ "gridplus.busjam.carpuzzle": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-11-29T00:18:18Z",
+  "google_log": {
+   "meta": [
+    "Bus Fever Party! 버스게임:0",
+    "Lumi Games:4421"
+   ],
+   "names": [
+    "Lumi Games",
+    "Apex Mobile Tech",
+    "Apex Mobile Tech Limited"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
+ },
+ "com.nebula.rotaterings": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "6793924927",
+  "meta_by": "",
+  "matched_at": "2026-11-29T00:18:42Z",
+  "google_log": {
+   "meta": [
+    "로테이트 링스 (Rotate Rings):None",
+    "로테이트 링스:0",
+    "로테이트링스:0",
+    "Nebula  Studio:353"
+   ],
+   "names": [
+    "Nebula Studio",
+    "HURELAX",
+    "HURELAX PTE. LTD."
+   ],
+   "domains": [
+    "nebula.io"
+   ],
+   "candidates": 8,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
+ },
+ "com.epidgames.trickcalrevive": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "6443824730",
+  "meta_by": "",
+  "matched_at": "2026-11-29T00:20:44Z",
+  "google_log": {
+   "meta": [
+    "트릭컬 리바이브:0",
+    "트릭컬리바이브:0",
+    "EPIDGames:0"
+   ],
+   "names": [
+    "EPIDGames",
+    "에피드게임즈",
+    "EPIDGAMES INC"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
+   "checked": []
+  }
  }
 }
