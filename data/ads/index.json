@@ -364,12 +364,12 @@
   "tracked_at": "2026-11-28T00:18:16Z",
   "days": 1,
   "meta_live": 42,
-  "google_live": 5,
+  "google_live": 11,
   "meta_new7": 42,
-  "google_new7": 2,
+  "google_new7": 8,
   "meta": 80,
   "meta_total": 54,
-  "google": 39
+  "google": 45
  },
  {
   "pkg": "com.netmarble.sol",
