@@ -1,5 +1,250 @@
 [
  {
+  "pkg": "com.nexon.ma",
+  "name": "메이플 키우기",
+  "publisher": "NEXON Company",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-11-30",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주)넥슨코리아",
+   "메이플 키우기"
+  ],
+  "tracked_at": "2026-11-30T00:09:23Z",
+  "days": 8,
+  "meta_live": 0,
+  "google_live": 54,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 8,
+  "meta_total": 231,
+  "google": 135
+ },
+ {
+  "pkg": "com.com2us.es.android.google.kr.normal",
+  "name": "제우스: 오만의 신",
+  "publisher": "Com2uS",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-11-30",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주) 컴투스",
+   "제우스: 오만의 신"
+  ],
+  "tracked_at": "2026-11-30T00:08:45Z",
+  "days": 22,
+  "meta_live": 31,
+  "google_live": 5,
+  "meta_new7": 40,
+  "google_new7": 0,
+  "meta": 136,
+  "meta_total": 31,
+  "google": 59
+ },
+ {
+  "pkg": "com.gof.global",
+  "name": "WOS: 화이트아웃 서바이벌",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {
+   "sales": 3
+  },
+  "rank_date": "2026-11-30",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD.",
+   "Whiteout Survival"
+  ],
+  "tracked_at": "2026-11-30T00:08:05Z",
+  "days": 17,
+  "meta_live": 11,
+  "google_live": 21,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 60,
+  "meta_total": 140,
+  "google": 121
+ },
+ {
+  "pkg": "com.kakaogames.dokkaebi",
+  "name": "도깨비의세계",
+  "publisher": "Kakao Games Corp.",
+  "charts": {
+   "sales": 2
+  },
+  "rank_date": "2026-11-30",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 카카오게임즈"
+  ],
+  "tracked_at": "2026-11-30T00:07:48Z",
+  "days": 22,
+  "meta_live": 0,
+  "google_live": 14,
+  "meta_new7": 0,
+  "google_new7": 2,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 57
+ },
+ {
+  "pkg": "com.nexon.overgeared",
+  "name": "템빨: 오버기어드",
+  "publisher": "NEXON Company",
+  "charts": {
+   "sales": 1
+  },
+  "rank_date": "2026-11-30",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "넥슨모바일"
+  ],
+  "tracked_at": "2026-11-30T00:07:04Z",
+  "days": 3,
+  "meta_live": 33,
+  "google_live": 0,
+  "meta_new7": 33,
+  "google_new7": 0,
+  "meta": 33,
+  "meta_total": 33,
+  "google": 0
+ },
+ {
+  "pkg": "com.davestudio.mika",
+  "name": "미카: 던전 백패커",
+  "publisher": "Dave Studio",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2026-11-30",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "SuperPlanet Games"
+  ],
+  "tracked_at": "2026-11-30T00:06:27Z",
+  "days": 4,
+  "meta_live": 41,
+  "google_live": 0,
+  "meta_new7": 5,
+  "google_new7": 0,
+  "meta": 41,
+  "meta_total": 41,
+  "google": 0
+ },
+ {
+  "pkg": "com.nexon.azurpromilia",
+  "name": "아주르 프로밀리아",
+  "publisher": "NEXON Company",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-11-30",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "(주)넥슨코리아",
+   "넥슨모바일"
+  ],
+  "tracked_at": "2026-11-30T00:05:35Z",
+  "days": 4,
+  "meta_live": 29,
+  "google_live": 34,
+  "meta_new7": 67,
+  "google_new7": 34,
+  "meta": 67,
+  "meta_total": 67,
+  "google": 34
+ },
+ {
+  "pkg": "com.mgame.gsir",
+  "name": "귀혼키우기",
+  "publisher": "Mgame",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-11-30",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "(주)엠게임",
+   "귀혼키우기"
+  ],
+  "tracked_at": "2026-11-30T00:05:04Z",
+  "days": 4,
+  "meta_live": 30,
+  "google_live": 1,
+  "meta_new7": 18,
+  "google_new7": 1,
+  "meta": 30,
+  "meta_total": 30,
+  "google": 1
+ },
+ {
+  "pkg": "com.highbrow.games.tkr",
+  "name": "삼국지 GO! : 방치형 키우기 RPG",
+  "publisher": "highbrow",
+  "charts": {
+   "popular": 2
+  },
+  "rank_date": "2026-11-30",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "주식회사 하이브로",
+   "하이브로 : highbrow"
+  ],
+  "tracked_at": "2026-11-30T00:04:25Z",
+  "days": 4,
+  "meta_live": 34,
+  "google_live": 25,
+  "meta_new7": 34,
+  "google_new7": 25,
+  "meta": 34,
+  "meta_total": 40,
+  "google": 28
+ },
+ {
+  "pkg": "com.newleapsoft.zszz.g",
+  "name": "올림포스X아스가르드 총력전",
+  "publisher": "NEWLEAPSOFT",
+  "charts": {
+   "popular": 1
+  },
+  "rank_date": "2026-11-30",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-11-30T00:04:14Z",
+  "days": 3,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.epidgames.trickcalrevive",
   "name": "트릭컬 리바이브",
   "publisher": "EPIDGames",
@@ -80,130 +325,6 @@
   "google": 0
  },
  {
-  "pkg": "com.nexon.ma",
-  "name": "메이플 키우기",
-  "publisher": "NEXON Company",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-29",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주)넥슨코리아",
-   "메이플 키우기"
-  ],
-  "tracked_at": "2026-11-29T00:17:26Z",
-  "days": 7,
-  "meta_live": 0,
-  "google_live": 54,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 8,
-  "meta_total": 231,
-  "google": 135
- },
- {
-  "pkg": "com.com2us.es.android.google.kr.normal",
-  "name": "제우스: 오만의 신",
-  "publisher": "Com2uS",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-11-29",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주) 컴투스",
-   "제우스: 오만의 신"
-  ],
-  "tracked_at": "2026-11-29T00:15:25Z",
-  "days": 21,
-  "meta_live": 40,
-  "google_live": 8,
-  "meta_new7": 40,
-  "google_new7": 0,
-  "meta": 136,
-  "meta_total": 31,
-  "google": 59
- },
- {
-  "pkg": "com.gof.global",
-  "name": "WOS: 화이트아웃 서바이벌",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {
-   "sales": 3
-  },
-  "rank_date": "2026-11-29",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD.",
-   "Whiteout Survival"
-  ],
-  "tracked_at": "2026-11-29T00:13:18Z",
-  "days": 16,
-  "meta_live": 11,
-  "google_live": 21,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 60,
-  "meta_total": 140,
-  "google": 121
- },
- {
-  "pkg": "com.nexon.overgeared",
-  "name": "템빨: 오버기어드",
-  "publisher": "NEXON Company",
-  "charts": {
-   "sales": 2
-  },
-  "rank_date": "2026-11-29",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "넥슨모바일"
-  ],
-  "tracked_at": "2026-11-29T00:10:35Z",
-  "days": 2,
-  "meta_live": 25,
-  "google_live": 0,
-  "meta_new7": 25,
-  "google_new7": 0,
-  "meta": 25,
-  "meta_total": 25,
-  "google": 0
- },
- {
-  "pkg": "com.kakaogames.dokkaebi",
-  "name": "도깨비의세계",
-  "publisher": "Kakao Games Corp.",
-  "charts": {
-   "sales": 1
-  },
-  "rank_date": "2026-11-29",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 카카오게임즈"
-  ],
-  "tracked_at": "2026-11-29T00:10:13Z",
-  "days": 21,
-  "meta_live": 0,
-  "google_live": 14,
-  "meta_new7": 0,
-  "google_new7": 2,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 57
- },
- {
   "pkg": "com.Eclipse.Neuphoria",
   "name": "뉴포리아: 서바이벌",
   "publisher": "AIMED",
@@ -227,102 +348,6 @@
   "meta": 37,
   "meta_total": 58,
   "google": 6
- },
- {
-  "pkg": "com.nexon.azurpromilia",
-  "name": "아주르 프로밀리아",
-  "publisher": "NEXON Company",
-  "charts": {
-   "popular": 4
-  },
-  "rank_date": "2026-11-29",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "(주)넥슨코리아",
-   "넥슨모바일"
-  ],
-  "tracked_at": "2026-11-29T00:08:22Z",
-  "days": 3,
-  "meta_live": 44,
-  "google_live": 34,
-  "meta_new7": 66,
-  "google_new7": 34,
-  "meta": 66,
-  "meta_total": 66,
-  "google": 34
- },
- {
-  "pkg": "com.davestudio.mika",
-  "name": "미카: 던전 백패커",
-  "publisher": "Dave Studio",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-11-29",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "SuperPlanet Games"
-  ],
-  "tracked_at": "2026-11-29T00:07:31Z",
-  "days": 3,
-  "meta_live": 41,
-  "google_live": 0,
-  "meta_new7": 5,
-  "google_new7": 0,
-  "meta": 41,
-  "meta_total": 41,
-  "google": 0
- },
- {
-  "pkg": "com.newleapsoft.zszz.g",
-  "name": "올림포스X아스가르드 총력전",
-  "publisher": "NEWLEAPSOFT",
-  "charts": {
-   "popular": 2
-  },
-  "rank_date": "2026-11-29",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-29T00:07:20Z",
-  "days": 2,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.highbrow.games.tkr",
-  "name": "삼국지 GO! : 방치형 키우기 RPG",
-  "publisher": "highbrow",
-  "charts": {
-   "popular": 1
-  },
-  "rank_date": "2026-11-29",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "주식회사 하이브로",
-   "하이브로 : highbrow"
-  ],
-  "tracked_at": "2026-11-29T00:06:32Z",
-  "days": 3,
-  "meta_live": 32,
-  "google_live": 16,
-  "meta_new7": 32,
-  "google_new7": 16,
-  "meta": 32,
-  "meta_total": 40,
-  "google": 19
  },
  {
   "pkg": "com.nexon.fmk",
@@ -455,31 +480,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 24
- },
- {
-  "pkg": "com.mgame.gsir",
-  "name": "귀혼키우기",
-  "publisher": "Mgame",
-  "charts": {
-   "popular": 2
-  },
-  "rank_date": "2026-11-28",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "(주)엠게임",
-   "귀혼키우기"
-  ],
-  "tracked_at": "2026-11-28T00:06:07Z",
-  "days": 3,
-  "meta_live": 30,
-  "google_live": 1,
-  "meta_new7": 30,
-  "google_new7": 1,
-  "meta": 30,
-  "meta_total": 30,
-  "google": 1
  },
  {
   "pkg": "com.ProjectMoon.LimbusCompany",
