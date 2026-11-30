@@ -1,5 +1,69 @@
 [
  {
+  "pkg": "com.nhnent.Qpoker",
+  "name": "한게임 포커",
+  "publisher": "NHN Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-11-30T00:11:44Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.kakaogames.odin",
+  "name": "오딘: 발할라 라이징",
+  "publisher": "Kakao Games Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Kakao Games Co."
+  ],
+  "tracked_at": "2026-11-30T00:10:57Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 11,
+  "meta_new7": 0,
+  "google_new7": 2,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 18
+ },
+ {
+  "pkg": "com.block.juggle",
+  "name": "블록 블라스트 (Block Blast)",
+  "publisher": "HungryStudio",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "ARETIS LIMITED"
+  ],
+  "tracked_at": "2026-11-30T00:10:25Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 9,
+  "meta_new7": 0,
+  "google_new7": 1,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 19
+ },
+ {
   "pkg": "com.nexon.ma",
   "name": "메이플 키우기",
   "publisher": "NEXON Company",
@@ -1210,48 +1274,6 @@
   "google": 68
  },
  {
-  "pkg": "com.nhnent.Qpoker",
-  "name": "한게임 포커",
-  "publisher": "NHN Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-23T00:04:41Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.kakaogames.odin",
-  "name": "오딘: 발할라 라이징",
-  "publisher": "Kakao Games Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Kakao Games Co."
-  ],
-  "tracked_at": "2026-11-23T00:03:22Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 9,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 16
- },
- {
   "pkg": "com.noriworks.kg",
   "name": "국민 고스톱",
   "publisher": "Noriworks",
@@ -1359,28 +1381,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.block.juggle",
-  "name": "블록 블라스트 (Block Blast)",
-  "publisher": "HungryStudio",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "ARETIS LIMITED"
-  ],
-  "tracked_at": "2026-11-21T00:29:31Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 8,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 17
  },
  {
   "pkg": "com.igg.android.doomsdaylastsurvivors",
