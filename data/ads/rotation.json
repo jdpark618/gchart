@@ -1,4 +1,5 @@
 {
+ "day": "2026-12-01",
  "top5": {
   "com.newleapsoft.zszz.g": {
    "name": "올림포스X아스가르드 총력전",
@@ -7,7 +8,7 @@
    "ranks": {
     "popular": 1
    },
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chart": "popular"
   },
   "com.highbrow.games.tkr": {
@@ -17,7 +18,7 @@
    "ranks": {
     "popular": 2
    },
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chart": "popular"
   },
   "com.mgame.gsir": {
@@ -27,7 +28,7 @@
    "ranks": {
     "popular": 3
    },
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chart": "popular"
   },
   "com.nexon.azurpromilia": {
@@ -37,7 +38,7 @@
    "ranks": {
     "popular": 4
    },
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chart": "popular"
   },
   "com.davestudio.mika": {
@@ -47,7 +48,7 @@
    "ranks": {
     "popular": 5
    },
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chart": "popular"
   },
   "com.nexon.overgeared": {
@@ -57,7 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chart": "sales"
   },
   "com.kakaogames.dokkaebi": {
@@ -67,7 +68,7 @@
    "ranks": {
     "sales": 2
    },
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chart": "sales"
   },
   "com.gof.global": {
@@ -77,17 +78,7 @@
    "ranks": {
     "sales": 3
    },
-   "date": "2026-11-30",
-   "chart": "sales"
-  },
-  "com.com2us.es.android.google.kr.normal": {
-   "name": "제우스: 오만의 신",
-   "pkg": "com.com2us.es.android.google.kr.normal",
-   "publisher": "Com2uS",
-   "ranks": {
-    "sales": 4
-   },
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chart": "sales"
   },
   "com.nexon.ma": {
@@ -95,36 +86,19 @@
    "pkg": "com.nexon.ma",
    "publisher": "NEXON Company",
    "ranks": {
+    "sales": 4
+   },
+   "date": "2026-12-01",
+   "chart": "sales"
+  },
+  "com.com2us.es.android.google.kr.normal": {
+   "name": "제우스: 오만의 신",
+   "pkg": "com.com2us.es.android.google.kr.normal",
+   "publisher": "Com2uS",
+   "ranks": {
     "sales": 5
    },
-   "date": "2026-11-30",
-   "chart": "sales"
-  }
- },
- "day": "2026-11-30",
- "rotation": {
-  "com.block.juggle": {
-   "name": "블록 블라스트 (Block Blast)",
-   "pkg": "com.block.juggle",
-   "publisher": "HungryStudio",
-   "ranks": {},
-   "date": "2026-11-30",
-   "chart": "popular"
-  },
-  "com.kakaogames.odin": {
-   "name": "오딘: 발할라 라이징",
-   "pkg": "com.kakaogames.odin",
-   "publisher": "Kakao Games Corp.",
-   "ranks": {},
-   "date": "2026-11-30",
-   "chart": "sales"
-  },
-  "com.nhnent.Qpoker": {
-   "name": "한게임 포커",
-   "pkg": "com.nhnent.Qpoker",
-   "publisher": "NHN Corp.",
-   "ranks": {},
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chart": "sales"
   }
  }
