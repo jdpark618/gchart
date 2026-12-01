@@ -1,0 +1,43 @@
+name: Steam Charts (스팀 차트)
+
+# 스팀 차트 수집 → data/steam (12/01). 예약 없음: 신작 workflow 가 Cloud 09:30 호출을 받을 때 trigger=cron 으로 부름
+# 실패하면 steam.py 안에서 10분 · 30분 뒤 실패한 항목만 다시. GitHub 예약 안전망은 반나절씩 밀려 동접 시각이 어긋나므로 두지 않음
+on:
+  workflow_dispatch:
+    inputs:
+      trigger:
+        description: '비워 두세요 — 신작 workflow 가 cron 으로 부름: 오늘 이미 성공했으면 건너뜀'
+        type: string
+        default: ''
+
+concurrency: { group: steam, cancel-in-progress: false }
+permissions:
+  contents: write
+
+jobs:
+  steam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }   # 대기열에서 기다린 경우에도 최신 파일 · 수집 로그로
+      - id: g
+        if: inputs.trigger == 'cron'
+        run: python3 gate.py steam --after 09:25
+      - uses: actions/setup-python@v6
+        if: steps.g.outputs.skip != 'true'
+        with: { python-version: '3.12' }
+      - if: steps.g.outputs.skip != 'true'
+        env: { PYTHONIOENCODING: utf8 }
+        run: python -u steam.py
+      - name: Save (바뀐 경우만)
+        if: always() && steps.g.outputs.skip != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/steam 2>/dev/null || true
+          git add data/runlog
+          git diff --cached --quiet && { echo "변경 없음"; exit 0; }
+          git commit -qm "steam: 스팀 차트 갱신 $(date -u +%FT%TZ)"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && exit 0; sleep $((i*5)); done
+          exit 1

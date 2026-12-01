@@ -35,16 +35,16 @@ jobs:
         if: github.event_name == 'schedule' || inputs.trigger == 'cron'
         run: python3 gate.py new ${{ github.event_name == 'schedule' && '--after 09:25' || '' }}   # 밀린 안전망이 자정을 넘겨 09:30 정기 실행보다 먼저 돌면 건너뜀 (11/27 01:48)
 
-  # 스팀 호출 시험 (12/1): 정기 호출(Cloud 09:30 · 안전망) 때마다 스팀 시험을 따로 부름. 신작 관문·결과와 무관하고, 부르기에 실패해도 신작에는 영향 없음
+  # 스팀 차트 (12/1): Cloud 09:30 호출 때만 스팀 수집을 따로 부름 (안전망은 반나절씩 밀려 동접 시각이 어긋나므로 제외). 신작 관문·결과와 무관하고, 부르기에 실패해도 신작에는 영향 없음
   steam:
-    if: github.event_name == 'schedule' || inputs.trigger == 'cron'
+    if: inputs.trigger == 'cron'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     continue-on-error: true
     permissions: { actions: write }   # 다른 workflow 를 부르는 권한 (이 작업에만)
     steps:
       - env: { GH_TOKEN: '${{ github.token }}' }
-        run: gh workflow run steam_test.yml --ref main -R "$GITHUB_REPOSITORY"
+        run: gh workflow run steam.yml --ref main -R "$GITHUB_REPOSITORY" -f trigger=cron
 
   run-scraper:
     needs: gate
