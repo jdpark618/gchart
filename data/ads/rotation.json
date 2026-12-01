@@ -1,5 +1,4 @@
 {
- "day": "2026-12-01",
  "top5": {
   "com.newleapsoft.zszz.g": {
    "name": "올림포스X아스가르드 총력전",
@@ -98,6 +97,41 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-01",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-01",
+ "rotation": {
+  "com.ncsoft.lineagem19": {
+   "name": "리니지M",
+   "pkg": "com.ncsoft.lineagem19",
+   "publisher": "NC Corporation",
+   "ranks": {},
+   "date": "2026-12-01",
+   "chart": "sales"
+  },
+  "com.smilegate.eclipse.stove.google": {
+   "name": "이클립스: 더 어웨이크닝",
+   "pkg": "com.smilegate.eclipse.stove.google",
+   "publisher": "Smilegate, Inc.",
+   "ranks": {},
+   "date": "2026-12-01",
+   "chart": "sales"
+  },
+  "com.fatmerge.global": {
+   "name": "테이스티 트레블: 합성 게임",
+   "pkg": "com.fatmerge.global",
+   "publisher": "Century Games PTE. LTD.",
+   "ranks": {},
+   "date": "2026-12-01",
+   "chart": "sales"
+  },
+  "com.percent.aos.cooptd": {
+   "name": "협타디: 협동 타워 디펜스",
+   "pkg": "com.percent.aos.cooptd",
+   "publisher": "Supermagic",
+   "ranks": {},
    "date": "2026-12-01",
    "chart": "sales"
   }

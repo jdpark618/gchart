@@ -1,5 +1,99 @@
 [
  {
+  "pkg": "com.percent.aos.cooptd",
+  "name": "협타디: 협동 타워 디펜스",
+  "publisher": "Supermagic",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Coop TD",
+   "Coop-TD",
+   "슈퍼매직 주식회사"
+  ],
+  "tracked_at": "2026-12-01T00:16:47Z",
+  "days": 0,
+  "meta_live": 82,
+  "google_live": 8,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 139,
+  "meta_total": 492,
+  "google": 19
+ },
+ {
+  "pkg": "com.fatmerge.global",
+  "name": "테이스티 트레블: 합성 게임",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD."
+  ],
+  "tracked_at": "2026-12-01T00:14:05Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 41,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 54
+ },
+ {
+  "pkg": "com.smilegate.eclipse.stove.google",
+  "name": "이클립스: 더 어웨이크닝",
+  "publisher": "Smilegate, Inc.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주)스마일게이트 메가포트 지점",
+   "이클립스: 더 어웨이크닝"
+  ],
+  "tracked_at": "2026-12-01T00:13:38Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 1,
+  "meta_total": 1,
+  "google": 15
+ },
+ {
+  "pkg": "com.ncsoft.lineagem19",
+  "name": "리니지M",
+  "publisher": "NC Corporation",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-11-24",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "리니지M",
+   "주식회사 엔씨"
+  ],
+  "tracked_at": "2026-12-01T00:13:02Z",
+  "days": 7,
+  "meta_live": 8,
+  "google_live": 0,
+  "meta_new7": 6,
+  "google_new7": 0,
+  "meta": 14,
+  "meta_total": 8,
+  "google": 68
+ },
+ {
   "pkg": "com.com2us.es.android.google.kr.normal",
   "name": "제우스: 오만의 신",
   "publisher": "Com2uS",
@@ -1183,51 +1277,6 @@
   "google": 0
  },
  {
-  "pkg": "com.fatmerge.global",
-  "name": "테이스티 트레블: 합성 게임",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD."
-  ],
-  "tracked_at": "2026-11-24T02:02:55Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 42,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 53
- },
- {
-  "pkg": "com.smilegate.eclipse.stove.google",
-  "name": "이클립스: 더 어웨이크닝",
-  "publisher": "Smilegate, Inc.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주)스마일게이트 메가포트 지점",
-   "이클립스: 더 어웨이크닝"
-  ],
-  "tracked_at": "2026-11-24T01:59:43Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 1,
-  "meta_total": 1,
-  "google": 15
- },
- {
   "pkg": "com.oakever.meowdoku",
   "name": "Meowdoku: 두뇌 퍼즐 게임",
   "publisher": "Oakever Games",
@@ -1246,31 +1295,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.ncsoft.lineagem19",
-  "name": "리니지M",
-  "publisher": "NC Corporation",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-24",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "리니지M",
-   "주식회사 엔씨"
-  ],
-  "tracked_at": "2026-11-24T01:51:35Z",
-  "days": 7,
-  "meta_live": 6,
-  "google_live": 0,
-  "meta_new7": 2,
-  "google_new7": 0,
-  "meta": 6,
-  "meta_total": 6,
-  "google": 68
  },
  {
   "pkg": "com.noriworks.kg",
@@ -1314,30 +1338,6 @@
   "meta": 33,
   "meta_total": 164,
   "google": 15
- },
- {
-  "pkg": "com.percent.aos.cooptd",
-  "name": "협타디: 협동 타워 디펜스",
-  "publisher": "Supermagic",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Coop TD",
-   "Coop-TD",
-   "슈퍼매직 주식회사"
-  ],
-  "tracked_at": "2026-11-21T23:48:38Z",
-  "days": 0,
-  "meta_live": 86,
-  "google_live": 4,
-  "meta_new7": 0,
-  "google_new7": 2,
-  "meta": 117,
-  "meta_total": 496,
-  "google": 14
  },
  {
   "pkg": "com.blockblast.lite",
