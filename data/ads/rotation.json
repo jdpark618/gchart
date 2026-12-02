@@ -1,5 +1,4 @@
 {
- "day": "2026-12-02",
  "top5": {
   "com.superrabbitgames.globalminicrafts": {
    "name": "행성파괴 냥냐냥: 머지 서바이버",
@@ -98,6 +97,65 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-02",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-02",
+ "rotation": {
+  "com.banglab.brainplayground": {
+   "name": "두뇌놀이터",
+   "pkg": "com.banglab.brainplayground",
+   "publisher": "BangLab",
+   "ranks": {},
+   "date": "2026-12-02",
+   "chart": "popular"
+  },
+  "com.mocacorp.block": {
+   "name": "블록게임",
+   "pkg": "com.mocacorp.block",
+   "publisher": "Moca",
+   "ranks": {},
+   "date": "2026-12-02",
+   "chart": "popular"
+  },
+  "sort.casual.color.cat.puzzle.match": {
+   "name": "Cutie Sort: 고양이 분류 퍼즐",
+   "pkg": "sort.casual.color.cat.puzzle.match",
+   "publisher": "Ladaneta Games",
+   "ranks": {},
+   "date": "2026-12-02",
+   "chart": "popular"
+  },
+  "com.CircleGames.TidyRoom": {
+   "name": "방 정리하기!",
+   "pkg": "com.CircleGames.TidyRoom",
+   "publisher": "Circle Games Teknoloji A.Ş.",
+   "ranks": {},
+   "date": "2026-12-02",
+   "chart": "popular"
+  },
+  "com.lycq.kr.and": {
+   "name": "미르의 전설2: 레볼루션",
+   "pkg": "com.lycq.kr.and",
+   "publisher": "Xsoga Game",
+   "ranks": {},
+   "date": "2026-12-02",
+   "chart": "sales"
+  },
+  "com.rxjhglkr.gp": {
+   "name": "열혈강호: 넥스트",
+   "pkg": "com.rxjhglkr.gp",
+   "publisher": "Kingnet Technology Limited",
+   "ranks": {},
+   "date": "2026-12-02",
+   "chart": "sales"
+  },
+  "com.dreamgames.royalkingdom": {
+   "name": "로얄 킹덤 (Royal Kingdom)",
+   "pkg": "com.dreamgames.royalkingdom",
+   "publisher": "Dream Games, Ltd.",
+   "ranks": {},
    "date": "2026-12-02",
    "chart": "sales"
   }

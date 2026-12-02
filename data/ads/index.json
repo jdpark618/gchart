@@ -1,5 +1,157 @@
 [
  {
+  "pkg": "com.dreamgames.royalkingdom",
+  "name": "로얄 킹덤 (Royal Kingdom)",
+  "publisher": "Dream Games, Ltd.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Dream Games Publishing Ltd"
+  ],
+  "tracked_at": "2026-12-02T00:23:57Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 17,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 26
+ },
+ {
+  "pkg": "com.rxjhglkr.gp",
+  "name": "열혈강호: 넥스트",
+  "publisher": "Kingnet Technology Limited",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "열혈강호: NEXT",
+   "열혈강호: 넥스트"
+  ],
+  "tracked_at": "2026-12-02T00:22:04Z",
+  "days": 0,
+  "meta_live": 54,
+  "google_live": 0,
+  "meta_new7": 25,
+  "google_new7": 0,
+  "meta": 99,
+  "meta_total": 84,
+  "google": 0
+ },
+ {
+  "pkg": "com.lycq.kr.and",
+  "name": "미르의 전설2: 레볼루션",
+  "publisher": "Xsoga Game",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-11-25",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "미르의 전설2: 레볼루션M",
+   "미르의전설2‑게임채널",
+   "미르의전설2‑공식게임"
+  ],
+  "tracked_at": "2026-12-02T00:19:41Z",
+  "days": 8,
+  "meta_live": 97,
+  "google_live": 0,
+  "meta_new7": 79,
+  "google_new7": 0,
+  "meta": 583,
+  "meta_total": 286,
+  "google": 0
+ },
+ {
+  "pkg": "com.CircleGames.TidyRoom",
+  "name": "방 정리하기!",
+  "publisher": "Circle Games Teknoloji A.Ş.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-02T00:19:05Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "sort.casual.color.cat.puzzle.match",
+  "name": "Cutie Sort: 고양이 분류 퍼즐",
+  "publisher": "Ladaneta Games",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-02T00:17:48Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.mocacorp.block",
+  "name": "블록게임",
+  "publisher": "Moca",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-02T00:16:30Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.banglab.brainplayground",
+  "name": "두뇌놀이터",
+  "publisher": "BangLab",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-02T00:16:02Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.kakaogames.dokkaebi",
   "name": "도깨비의세계",
   "publisher": "Kakao Games Corp.",
@@ -1146,91 +1298,6 @@
   "google": 177
  },
  {
-  "pkg": "com.rxjhglkr.gp",
-  "name": "열혈강호: 넥스트",
-  "publisher": "Kingnet Technology Limited",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "열혈강호: NEXT",
-   "열혈강호: 넥스트"
-  ],
-  "tracked_at": "2026-11-24T16:14:09Z",
-  "days": 0,
-  "meta_live": 49,
-  "google_live": 0,
-  "meta_new7": 28,
-  "google_new7": 0,
-  "meta": 49,
-  "meta_total": 56,
-  "google": 0
- },
- {
-  "pkg": "com.dreamgames.royalkingdom",
-  "name": "로얄 킹덤 (Royal Kingdom)",
-  "publisher": "Dream Games, Ltd.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Dream Games Publishing Ltd"
-  ],
-  "tracked_at": "2026-11-24T16:13:03Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 17,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 25
- },
- {
-  "pkg": "sort.casual.color.cat.puzzle.match",
-  "name": "Cutie Sort: 고양이 분류 퍼즐",
-  "publisher": "Ladaneta Games",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-24T16:12:27Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.mocacorp.block",
-  "name": "블록게임",
-  "publisher": "Moca",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-24T16:12:16Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
   "pkg": "com.mainquest.sgidle",
   "name": "실험소녀 키우기 : 방치형 RPG",
   "publisher": "MainQuest",
@@ -1274,32 +1341,6 @@
   "google_new7": 0,
   "meta": 0,
   "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.lycq.kr.and",
-  "name": "미르의 전설2: 레볼루션",
-  "publisher": "Xsoga Game",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-11-25",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "미르의 전설2: 레볼루션M",
-   "미르의전설2‑게임채널",
-   "미르의전설2‑공식게임"
-  ],
-  "tracked_at": "2026-11-24T16:06:07Z",
-  "days": 8,
-  "meta_live": 203,
-  "google_live": 0,
-  "meta_new7": 177,
-  "google_new7": 0,
-  "meta": 494,
-  "meta_total": 112,
   "google": 0
  },
  {

@@ -842,7 +842,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-11-22T23:56:27Z"
+  "rematched_at": "2026-12-02T00:19:41Z"
  },
  "com.noriworks.gm": {
   "meta_pages": [
@@ -917,8 +917,8 @@
   "matched_at": "2026-11-18T07:33:05Z",
   "google_log": {
    "meta": [
-    "블록게임:0",
-    "Moca:31992"
+    "블록게임:2",
+    "Moca:32087"
    ],
    "names": [
     "Moca"
@@ -941,7 +941,8 @@
     }
    ]
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-02T00:16:30Z"
  },
  "com.gamespark.topking.gp": {
   "meta_pages": [
@@ -2275,8 +2276,8 @@
   "google_log": {
    "meta": [
     "Cutie Sort: 고양이 분류 퍼즐:0",
-    "Cutie Sort:6952",
-    "CutieSort:6952",
+    "Cutie Sort:6991",
+    "CutieSort:6991",
     "고양이 분류 퍼즐:0",
     "고양이분류퍼즐:0",
     "Cutie Sort 고양이 분류 퍼즐:0",
@@ -2289,8 +2290,9 @@
    ],
    "domains": [],
    "candidates": 1,
+   "error": "소재 미리보기 2건 중 2건 실패 (일시 차단일 수 있음)",
    "previews": 2,
-   "failed": 0,
+   "failed": 2,
    "checked": [
     {
      "name": "LADANETA PTE. LTD.",
@@ -2298,12 +2300,13 @@
      "from": "이름 'LADANETA'",
      "recent": 2,
      "previews": 2,
-     "failed": 0,
+     "failed": 2,
      "hit": false
     }
    ]
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-02T00:17:48Z"
  },
  "com.dreamgames.royalkingdom": {
   "meta_pages": [],
@@ -3212,6 +3215,55 @@
      "hit": true
     }
    ]
+  },
+  "ver": 2
+ },
+ "com.banglab.brainplayground": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "6776155903",
+  "meta_by": "",
+  "matched_at": "2026-12-02T00:16:02Z",
+  "google_log": {
+   "meta": [
+    "두뇌놀이터:34",
+    "BangLab:12335"
+   ],
+   "names": [
+    "BangLab",
+    "방지훈",
+    "Jihoon Bang"
+   ],
+   "domains": [],
+   "candidates": 1,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
+ },
+ "com.CircleGames.TidyRoom": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-02T00:19:05Z",
+  "google_log": {
+   "meta": [
+    "방 정리하기!:1157",
+    "방정리하기!:0",
+    "Circle Games Teknoloji A.Ş.:0"
+   ],
+   "names": [
+    "Circle Games Teknoloji A.Ş",
+    "Circle Games Teknoloji A.Ş.",
+    "CIRCLE GAMES TEKNOLOJI ANONIM SIRKETI"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
   },
   "ver": 2
  }
