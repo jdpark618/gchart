@@ -43,26 +43,36 @@ async def main():
         r = await pg.evaluate(JS, [ADV])
         await b.close()
     A = r['all']
-    url = lambda c: (c[3] or [None, []])[1][4] if isinstance(c[3], list) and len(c[3]) > 1 and isinstance(c[3][1], list) and len(c[3][1]) > 4 else None
-    last = lambda c: int((c[7] or [0, 0])[1] or 0) if isinstance(c[7], list) else 0
+    def g(x, *ks):   # 응답 항목은 키가 '1','2'… 인 객체 (배열처럼 보였던 c[7] 은 c['7'])
+        for k in ks:
+            if isinstance(x, dict): x = x.get(str(k))
+            elif isinstance(x, list) and isinstance(k, int) and k < len(x): x = x[k]
+            else: return None
+        return x
+    url = lambda c: g(c, 3, 1, 4)
+    last = lambda c: int(g(c, 7, 1) or 0)
+    cid = lambda c: g(c, 2)
+    shape = lambda v: (type(v).__name__ + ':' + ','.join(sorted(map(str, v.keys())))) if isinstance(v, dict) else type(v).__name__
     print(f'요청 {r["pages"]}번 · 소재 {len(A)}건 · 이미 확인 {len(known)} · 다른 게임으로 기억 {len(other)}')
+    print('항목 모양 예시:', shape(A[0]) if A else '-')
+    K, O = set(known), set(other)
     rec = [c for c in A if last(c) >= since]
-    fresh = sorted([c for c in rec if c[2] not in set(known) and c[2] not in set(other)], key=lambda c: -last(c))
+    fresh = sorted([c for c in rec if cid(c) not in K and cid(c) not in O], key=lambda c: -last(c))
     top = fresh[:300]
     print(f'최근 30일 {len(rec)}건 → 처음 보는 소재 {len(fresh)}건 → 이번에 볼 300건')
     for nm, L in (('전체', A), ('이번 300건', top)):
         has = [c for c in L if url(c)]; no = [c for c in L if not url(c)]
         print(f'\n[{nm}] 미리보기 주소 있음 {len(has)} · 없음 {len(no)}')
-        print('  형식(c[4]) 주소 있음:', dict(collections.Counter(str(c[4]) for c in has)))
-        print('  형식(c[4]) 주소 없음:', dict(collections.Counter(str(c[4]) for c in no)))
-        print('  c[3] 모양 (주소 없음):', dict(collections.Counter(
-            (type(c[3]).__name__ + ':' + ','.join(f'{i}={type(v).__name__}' for i, v in enumerate(c[3]))) if isinstance(c[3], list) else type(c[3]).__name__ for c in no).most_common(5)))
+        print('  형식(c[4]) 주소 있음:', dict(collections.Counter(str(g(c, 4)) for c in has)))
+        print('  형식(c[4]) 주소 없음:', dict(collections.Counter(str(g(c, 4)) for c in no)))
+        print('  c[3] 모양 (주소 없음):', dict(collections.Counter(shape(g(c, 3)) + ' / c[3][1]=' + shape(g(c, 3, 1)) for c in no).most_common(5)))
+        print('  c[3] 모양 (주소 있음):', dict(collections.Counter(shape(g(c, 3)) + ' / c[3][1]=' + shape(g(c, 3, 1)) for c in has).most_common(3)))
     no = [c for c in top if not url(c)]
     for c in no[:3]:
-        print('\n--- 주소 없는 예시', c[2], '형식', c[4], '마지막 노출', time.strftime('%Y-%m-%d', time.gmtime(last(c))))
-        print('  c[3] =', json.dumps(c[3], ensure_ascii=False)[:700])
-        print('  다른 칸 길이:', {i: (len(v) if isinstance(v, (list, str)) else v) for i, v in enumerate(c) if i not in (3,)})
+        print('\n--- 주소 없는 예시', cid(c), '형식', g(c, 4), '마지막 노출', time.strftime('%Y-%m-%d', time.gmtime(last(c))))
+        print('  c[3] =', json.dumps(g(c, 3), ensure_ascii=False)[:700])
+        print('  나머지 칸:', json.dumps({k: v for k, v in c.items() if k != '3'}, ensure_ascii=False)[:400])
     has = [c for c in top if url(c)]
-    if has: print('\n--- 비교: 주소 있는 예시 c[3] =', json.dumps(has[0][3], ensure_ascii=False)[:400])
+    if has: print('\n--- 비교: 주소 있는 예시 c[3] =', json.dumps(g(has[0], 3), ensure_ascii=False)[:400])
 
 asyncio.run(main())
