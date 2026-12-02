@@ -40,7 +40,7 @@ jobs:
         with: { ref: main }   # 대기열에서 기다린 경우에도 실행 시점의 최신 수집 로그로 판단 (11/24)
       - id: g
         if: (github.event_name == 'schedule' && github.event.schedule != '0 6 * * *') || github.event_name == 'workflow_run' || inputs.trigger == 'cron'
-        run: python3 gate.py ads ads_rot ads_fill   # 세 단계(TOP5 · 순번 · 보충) 모두 성공했을 때만 건너뜀
+        run: python3 gate.py ads ads_rot ads_fill --after 09:00   # 세 단계(TOP5 · 순번 · 보충) 모두 성공했을 때만 건너뜀 · 09:00 전이면 건너뜀 (12/02: 밀린 순위 안전망이 새벽에 끝나며 이 워크플로를 불러 보충만 03:05 · 06:48 · 07:01 에 돎)
 
   # 1단계 TOP5 추적 (11/19 세 단계로 나눔): 인기 TOP5 + 매출 TOP5 매일 · 수동 단일 게임 · test.json 도 여기서
   track:
