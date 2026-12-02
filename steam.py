@@ -5,6 +5,8 @@
   weeks/날짜.json     주차별 순위 원본 {차트: [앱ID 순위순]} — 주차마다 한 번 쓰고 다시 쓰지 않음 (과거 11주는 처음 1번, 6개 차트만)
   daily.json          동접 TOP100 · 인기 찜 · 인기 신작
   games.json          차트에 오른 게임의 정보 · 가격 · 전체 평가 · 스팀 미제공 국가
+  tagseen.json        태그별 처음 본 날 — 새 태그가 생기면 로그에 이름을 남김
+  wtags.json          지난 주차에만 있던 게임의 태그 {앱ID: {t: [태그], f: 무료} | 0(게임 아님)} — 태그 분석 13주 추이용 (12/02)
   reviews.json        언어별 평가 상위 5개 — 3일에 1번
   ccu/YYYY-MM.json    일 최고 동접 {날짜: {앱ID: 값}} — 날짜는 UTC 하루 (KST 09:00 ~ 다음 날 09:00)
   ccu_base.json       시작일 TOP100 의 과거 동접 (SteamCharts, 처음 1번만) d = 일 최고 · m = 월 최고
@@ -245,6 +247,13 @@ def items(cc, lang, req, pool):
     return got
 
 
+def tag_list():
+    tags = {t['tagid']: t['name'] for t in api('IStoreService/GetTagList/v1/?language=koreana').get('tags', [])}
+    if len(tags) < 300:
+        raise Bad(f'태그 목록 {len(tags)}개')
+    return tags
+
+
 def step_games():
     S, dl, old = load('sales.json'), load('daily.json'), load('games.json')
     if not S or not dl:
@@ -252,9 +261,7 @@ def step_games():
     ids = [r[1] for L in S['sales'].values() for r in L] + [x[1] for x in dl['ccu']] + dl['wish'] + dl['new']
     ids = list(dict.fromkeys(ids))
     CC = [c[0] for c in S['countries']]
-    tags = {t['tagid']: t['name'] for t in api('IStoreService/GetTagList/v1/?language=koreana').get('tags', [])}
-    if len(tags) < 300:
-        raise Bad(f'태그 목록 {len(tags)}개')
+    tags = tag_list()
     full = {"include_release": True, "include_all_purchase_options": True, "include_tag_count": 12, "include_reviews": True, "include_basic_info": True,
             "include_supported_languages": True, "include_assets": True}
     info = {c: items(c, 'koreana', full, ids) for c in INFO}
@@ -293,7 +300,45 @@ def step_games():
         if n < len(G) * (.5 if nm == '평가' else .9):
             raise Bad(f'{nm} 있는 게임 {n}/{len(G)} (응답 형식 바뀜?)')
     save({'updated': stamp(), 'games': G}, 'games.json')
-    return f'게임 {len(G)}개 (전체 {len(ids)}) · 한국 제공 {sum("KR" not in g["no"] for g in G.values())}'
+    # 처음 보는 태그 (12/02): 사이트 태그 분석의 기능성 · 테마 분류에 없을 수 있어 로그(/admin)에 남김
+    seen = load('tagseen.json') or {}
+    new = sorted({t for g in G.values() for t in g['t']} - set(seen))
+    if new:
+        save({**seen, **{t: stamp()[:10] for t in new}}, 'tagseen.json')
+    return f'게임 {len(G)}개 (전체 {len(ids)}) · 한국 제공 {sum("KR" not in g["no"] for g in G.values())}' + (f' · 새 태그 {len(new)}개: {", ".join(new[:6])}' if new and seen else '')
+
+
+# ── 주차 태그 (12/02): weeks/ 에 있지만 지금 차트(games.json)에 없는 게임의 태그만. 한 번 받은 게임은 다시 받지 않음 ──
+def step_wtags():
+    G = (load('games.json') or {}).get('games')
+    if not G:
+        raise Bad('게임 정보가 없어 건너뜀')
+    ids = []
+    for f in sorted(os.listdir(path('weeks'))):
+        if f.endswith('.json'):
+            for L in load('weeks', f).values():
+                ids += L
+    ids = [str(a) for a in dict.fromkeys(ids)]
+    old = (load('wtags.json') or {}).get('games', {})
+    T = {a: v for a, v in old.items() if a not in G and a in ids}
+    need = [a for a in ids if a not in G and a not in T]
+    if not need:
+        if T != old:
+            save({'updated': stamp(), 'games': T}, 'wtags.json')
+        return ''
+    tags = tag_list()
+    for c in ('US', 'KR', 'CN', 'JP', 'DE', 'RU'):   # 한 나라에서 안 보이는 게임은 다음 나라에서
+        left = [a for a in need if a not in T]
+        for i in range(0, len(left), 100):
+            r = api('IStoreBrowseService/GetItems/v1/', {"ids": [{"appid": int(a)} for a in left[i:i + 100]], "context": {"language": "koreana", "country_code": c}, "data_request": {"include_tag_count": 12}})
+            for x in r.get('store_items', []):
+                if x.get('visible'):
+                    T[str(x['id'])] = {'t': [tags[t] for t in x.get('tagids', []) if t in tags], 'f': bool(x.get('is_free'))} if x.get('type') == 0 else 0
+    got = sum(a in T for a in need)
+    if got < len(need) * .5:
+        raise Bad(f'주차 태그 {got}/{len(need)}개만 옴')
+    save({'updated': stamp(), 'games': T}, 'wtags.json')
+    return f'주차 태그 새로 {got}/{len(need)}개 · 보관 {len(T)}개'
 
 
 # ── 언어별 평가 (3일에 1번) ──
@@ -325,7 +370,7 @@ def step_reviews():
     return f'언어별 평가 {len(R)}개 게임'
 
 
-STEPS = [('주간 매출', step_sales), ('동접 · 찜 · 신작', step_daily), ('과거 동접', step_base), ('게임 정보', step_games), ('언어별 평가', step_reviews)]
+STEPS = [('주간 매출', step_sales), ('동접 · 찜 · 신작', step_daily), ('과거 동접', step_base), ('게임 정보', step_games), ('주차 태그', step_wtags), ('언어별 평가', step_reviews)]
 
 
 def attempt(todo):
