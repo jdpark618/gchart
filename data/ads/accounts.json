@@ -3168,5 +3168,51 @@
    "failed": null,
    "checked": []
   }
+ },
+ "com.superrabbitgames.globalminicrafts": {
+  "meta_pages": [
+   "1184795484715673"
+  ],
+  "google": [
+   {
+    "id": "AR08987689838245314561",
+    "name": "Veroplay Limited",
+    "by": "이름 'Veroplay' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6803396660",
+  "meta_by": "검색어 'Veroplay' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-02T00:07:41Z",
+  "google_log": {
+   "meta": [
+    "행성파괴 냥냐냥: 머지 서바이버:0",
+    "행성파괴 냥냐냥:0",
+    "행성파괴냥냐냥:0",
+    "머지 서바이버:0",
+    "머지서바이버:0",
+    "행성파괴 냥냐냥 머지 서바이버:0",
+    "Veroplay:27"
+   ],
+   "names": [
+    "Veroplay",
+    "VEROPLAY LIMITED"
+   ],
+   "domains": [],
+   "candidates": 1,
+   "previews": 2,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "Veroplay Limited",
+     "region": "CY",
+     "from": "이름 'Veroplay'",
+     "recent": 2,
+     "previews": 2,
+     "failed": 0,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2
  }
 }

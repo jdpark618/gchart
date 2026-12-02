@@ -1,13 +1,24 @@
 {
+ "day": "2026-12-02",
  "top5": {
+  "com.superrabbitgames.globalminicrafts": {
+   "name": "행성파괴 냥냐냥: 머지 서바이버",
+   "pkg": "com.superrabbitgames.globalminicrafts",
+   "publisher": "Veroplay",
+   "ranks": {
+    "popular": 1
+   },
+   "date": "2026-12-02",
+   "chart": "popular"
+  },
   "com.newleapsoft.zszz.g": {
    "name": "올림포스X아스가르드 총력전",
    "pkg": "com.newleapsoft.zszz.g",
    "publisher": "NEWLEAPSOFT",
    "ranks": {
-    "popular": 1
+    "popular": 2
    },
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "chart": "popular"
   },
   "com.highbrow.games.tkr": {
@@ -15,9 +26,9 @@
    "pkg": "com.highbrow.games.tkr",
    "publisher": "highbrow",
    "ranks": {
-    "popular": 2
+    "popular": 3
    },
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "chart": "popular"
   },
   "com.mgame.gsir": {
@@ -25,29 +36,19 @@
    "pkg": "com.mgame.gsir",
    "publisher": "Mgame",
    "ranks": {
-    "popular": 3
-   },
-   "date": "2026-12-01",
-   "chart": "popular"
-  },
-  "com.nexon.azurpromilia": {
-   "name": "아주르 프로밀리아",
-   "pkg": "com.nexon.azurpromilia",
-   "publisher": "NEXON Company",
-   "ranks": {
     "popular": 4
    },
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "chart": "popular"
   },
-  "com.davestudio.mika": {
-   "name": "미카: 던전 백패커",
-   "pkg": "com.davestudio.mika",
-   "publisher": "Dave Studio",
+  "com.gamespark.topking.gp": {
+   "name": "탑 로드",
+   "pkg": "com.gamespark.topking.gp",
+   "publisher": "GAME SPARK PTE. LTD.",
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "chart": "popular"
   },
   "com.nexon.overgeared": {
@@ -57,17 +58,17 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "chart": "sales"
   },
-  "com.kakaogames.dokkaebi": {
-   "name": "도깨비의세계",
-   "pkg": "com.kakaogames.dokkaebi",
-   "publisher": "Kakao Games Corp.",
+  "com.ncsoft.lineagem19": {
+   "name": "리니지M",
+   "pkg": "com.ncsoft.lineagem19",
+   "publisher": "NC Corporation",
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "chart": "sales"
   },
   "com.gof.global": {
@@ -77,7 +78,7 @@
    "ranks": {
     "sales": 3
    },
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "chart": "sales"
   },
   "com.nexon.ma": {
@@ -87,52 +88,17 @@
    "ranks": {
     "sales": 4
    },
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "chart": "sales"
   },
-  "com.com2us.es.android.google.kr.normal": {
-   "name": "제우스: 오만의 신",
-   "pkg": "com.com2us.es.android.google.kr.normal",
-   "publisher": "Com2uS",
+  "com.kakaogames.dokkaebi": {
+   "name": "도깨비의세계",
+   "pkg": "com.kakaogames.dokkaebi",
+   "publisher": "Kakao Games Corp.",
    "ranks": {
     "sales": 5
    },
-   "date": "2026-12-01",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-01",
- "rotation": {
-  "com.ncsoft.lineagem19": {
-   "name": "리니지M",
-   "pkg": "com.ncsoft.lineagem19",
-   "publisher": "NC Corporation",
-   "ranks": {},
-   "date": "2026-12-01",
-   "chart": "sales"
-  },
-  "com.smilegate.eclipse.stove.google": {
-   "name": "이클립스: 더 어웨이크닝",
-   "pkg": "com.smilegate.eclipse.stove.google",
-   "publisher": "Smilegate, Inc.",
-   "ranks": {},
-   "date": "2026-12-01",
-   "chart": "sales"
-  },
-  "com.fatmerge.global": {
-   "name": "테이스티 트레블: 합성 게임",
-   "pkg": "com.fatmerge.global",
-   "publisher": "Century Games PTE. LTD.",
-   "ranks": {},
-   "date": "2026-12-01",
-   "chart": "sales"
-  },
-  "com.percent.aos.cooptd": {
-   "name": "협타디: 협동 타워 디펜스",
-   "pkg": "com.percent.aos.cooptd",
-   "publisher": "Supermagic",
-   "ranks": {},
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "chart": "sales"
   }
  }
