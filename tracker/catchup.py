@@ -49,7 +49,8 @@ for x in todo:
         msgs.append(['x', f"{x['name']}: Google 오류 {R['google']['error'][:80]}"]); last_open = 0; continue
     last_open = sum(c.get('opened') or 0 for c in cs); used += last_open; after = left_of(x['pkg'])
     new = sum(c.get('matched') or 0 for c in cs)
-    line = f"{x['name']}: " + ('앞 단계 조회 실패분 · ' if was_pending else '') + f"미리보기 {last_open}건 · 새 소재 {new}개 · 남은 {before} → {after}건"
+    nopv = sum(c.get('noPreview') or 0 for c in cs)   # 12/02: 미리보기 없는 이미지 배너 (이번에 처음 보고 기억한 것)
+    line = f"{x['name']}: " + ('앞 단계 조회 실패분 · ' if was_pending else '') + f"미리보기 {last_open}건" + (f" · 미리보기 없는 배너 {nopv}건 제외" if nopv else '') + f" · 새 소재 {new}개 · 남은 {before} → {after}건"
     if any(c.get('blocked') for c in cs):
         msgs.append(['w', line + ' · 요청 제한으로 보충 중단 (다음 보충에서)']); stopped = True; break
     msgs.append(['o' if not after else 'm', line])

@@ -132,6 +132,9 @@ async ([q, advId, pkg, ios, since, known, other, cap, budget]) => {
     all = all.filter(c => +(c[7]?.[1] || 0) >= since);   // 최근 N일(기본 30일) 안에 노출된 소재만
     all.filter(c => knownSet.has(c[2])).forEach(c => res.seen.push({ id: c[2], first: +c[6]?.[1], last: +c[7]?.[1], days: c[13] }));
     all = all.filter(c => !knownSet.has(c[2]) && !otherSet.has(c[2]));   // 처음 보는 소재만 미리보기
+    /* 미리보기 없는 이미지 배너 (12/02): 미리보기 주소 대신 그림 주소만 와서 열 것도, 게임을 가려낼 글자도 없음 → 처음 볼 때 '확인 끝'으로 기억해 다시 보지 않음
+       (전엔 한도 300건 안에서 그냥 넘기고 기억하지 않아, 최근 300건이 모두 배너인 계정은 매일 같은 300건만 보고 뒤 소재는 영영 못 봄 — FC 모바일 · Nexon Korea 84%) */
+    const noPv = all.filter(c => !c[3]?.[1]?.[4]); noPv.forEach(c => res.other.push(c[2])); all = all.filter(c => c[3]?.[1]?.[4]);
     all.sort((x, y) => (+y[7]?.[1] || 0) - (+x[7]?.[1] || 0));   // 최근 노출 소재부터
     const fresh = all.length, take = blocked ? [] : all.slice(0, quota); quota -= take.length;
     let opened = 0;
@@ -179,7 +182,7 @@ async ([q, advId, pkg, ios, since, known, other, cap, budget]) => {
       }
       bad = left.concat(bad.slice(i));
     }
-    res.candidates.push({ ...a, creativesKR: total, newRecent: fresh, remembered: otherSet.size, opened, deferred: fresh - stopAt, blocked, paused, matched: hit, failed: bad.length, failedFirst, codes, topPkgs: Object.entries(pk).sort((x, y) => y[1] - x[1]).slice(0, 5) });
+    res.candidates.push({ ...a, creativesKR: total, newRecent: fresh, remembered: otherSet.size, opened, deferred: fresh - stopAt, noPreview: noPv.length, blocked, paused, matched: hit, failed: bad.length, failedFirst, codes, topPkgs: Object.entries(pk).sort((x, y) => y[1] - x[1]).slice(0, 5) });
   }
   return res;
 }
