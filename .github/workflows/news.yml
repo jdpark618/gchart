@@ -1,6 +1,7 @@
 name: Game News (게임 뉴스)
 
 # 루리웹 플랫폼별 뉴스 섹션 → data/news/YYYY-MM.json (대시보드 게임 뉴스). 3시간마다 + 수동 실행 (11/20)
+# + 업계 뉴스 data/news/mtn.json (12/02, 하루 한 번)
 # 11/25: Google Cloud Scheduler(작업 이름 ads-backup, 40 */3 KST)가 workflow_dispatch 로 부름.
 #        GitHub 예약은 하루 8번 중 2번 정도만 돌아서 뺌 (같이 두면 늦게 도는 중복 실행이 수집 로그에 섞임)
 on:
@@ -20,6 +21,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: python news.py
+      # 업계 뉴스 (12/02): MTN 서정근 기자 목록 · 09시 이후 첫 실행에서 하루 한 번 (mtn.py 안에서 판단) · 루리웹 실패와 무관하게 돎
+      - if: always()
+        run: python mtn.py
       - name: Save (바뀐 경우만)
         if: always()
         run: |
