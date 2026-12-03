@@ -1,10 +1,13 @@
 """사전예약 달력 (12/03): 쌀먹닷컴 · 인벤 Pick 사전예약 → data/prereg.json (대시보드 사전예약 달력)
 - 쌀먹닷컴: game-event 사이트맵 → 게임 페이지의 검색엔진용 정보(JSON-LD)만 읽음. 사이트맵 수정일(lastmod)이 바뀐 페이지만 다시 읽음
   (쌀먹 화면이 쓰는 DB 키는 쓰지 않음). 사전예약 = offers.availability 가 PreOrder. 신서버 · 업데이트 사전예약은 뺌 (신작만)
-- 인벤 Pick: 첫 화면 목록(진행 중 캠페인) + 캠페인 상세 1쪽씩 (회사 · 출시 문구 · 플랫폼 · 인벤 보상)
+- 인벤 Pick: 첫 화면 목록(진행 중 캠페인) + 캠페인 상세 1쪽씩 (회사 · 출시 문구 · 플랫폼)
+- 목표는 '어떤 게임이 사전예약 중인가' (12/03 수정): 보상은 모으지 않음 (인벤 보상은 이미지라 글로 못 읽음)
+- 아이콘: 스토어 앱 아이콘 — 사전예약 주소가 구글 플레이면 그 앱, 아니면 구글 플레이 검색 → 앱스토어 검색에서 이름이 맞는 앱만.
+  찾은 앱은 data/prereg/apps.json 에 남겨 다시 찾지 않음 (못 찾은 게임만 하루 한 번 다시)
 - 두 곳에 같은 게임이 있으면 한 줄로 합침: ① 한글 이름 정규화가 같음 ② 영문명 ~ 인벤 주소가 앞부분까지 같음 ③ ALIAS 표
 - 설명 문단은 저장하지 않음. 한 번 들어온 게임은 출시 뒤에도 남김 (지난 달 달력용) · 출처에서 빠지면 gone 날짜만 적음"""
-import html, json, os, re, sys, time, urllib.request
+import html, json, os, re, sys, time, urllib.parse, urllib.request
 from datetime import date, timedelta
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -15,6 +18,9 @@ SS = 'https://ssalmuk.com'
 IV = 'https://pick.inven.co.kr'
 # 이름 · 주소로 못 잇는 짝: 인벤 주소 끝 → 쌀먹 slug
 ALIAS = {}
+# 이름이 스토어와 달라 못 잇는 아이콘: 게임 id → 'gp:패키지' 또는 'as:앱 번호'
+APP_ALIAS = {'ss:solo-leveling-karma-2026': 'gp:com.netmarble.karma'}
+APPS = os.path.join(ROOT, 'data', 'prereg', 'apps.json')
 # 신서버 · 업데이트 · 시즌 같은 기존 게임 사전예약 (신작 아님)
 NOT_NEW = re.compile(r'서버|업데이트|시즌|신규 클래스|신규 영지|대규모|오픈$|이전$', re.I)
 NOT_NEW_SLUG = re.compile(r'-(server|update|season|class|zone|region|merge|transfer)(-|$)')
@@ -129,14 +135,8 @@ def iv_collect(t):
         if not a:
             continue
         nm = re.search(r'<p class="name[^"]*">(.*?)</p>', blk, re.S)
-        pts = re.search(r'<span class="points">(.*?)</span>', blk, re.S)
-        sr = re.search(r'<p class="sreward">(.*?)</p>', blk, re.S)
-        sr_txt = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', sr.group(1)))).strip() if sr else ''
-        if pts:
-            sr_txt = sr_txt.replace(html.unescape(pts.group(1)).strip(), '').strip()
         r = {'n': clean_name(re.sub(r'<[^>]+>', '', nm.group(1)).strip() if nm else ''), 'iv': a.group(1),
-             'ivslug': a.group(3), 'pt': html.unescape(pts.group(1)).strip() if pts else '', 'rw': sr_txt,
-             'plat': [], 'pub': '', 'rd': '', 'rdt': ''}
+             'ivslug': a.group(3), 'plat': [], 'pub': '', 'rd': '', 'rdt': ''}
         try:
             d = get(IV + a.group(1))
             co = re.search(r'<p class="company">(.*?)<span class="subdesc">(.*?)</span>', d, re.S)
@@ -144,15 +144,68 @@ def iv_collect(t):
                 r['pub'] = html.unescape(co.group(1)).strip()
                 r['rdt'] = html.unescape(co.group(2)).split('|')[0].strip()
                 r['rd'] = iv_date(r['rdt'], t)
-            pt2 = re.search(r'<p class="point[^"]*">(.*?)<br', d, re.S)
-            if pt2:
-                r['ptx'] = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', pt2.group(1)))).strip(' []')
             r['plat'] = plat(re.findall(r'name="platform" value="([A-Z]+)"', d)) or ['mobile']
         except Exception as e:
             print('인벤 상세 실패', a.group(1), e)
         out.append(r)
         time.sleep(1)
     return out
+
+
+# ---------------- 아이콘 (스토어 앱) ----------------
+def gp_app(pkg):
+    h = get(f'https://play.google.com/store/apps/details?id={pkg}&hl=ko&gl=kr')
+    t = re.search(r'<meta property="og:title" content="([^"]+)"', h)
+    im = re.search(r'<meta property="og:image" content="([^"]+)"', h)
+    if not (t and im):
+        return None
+    return {'app': 'gp:' + pkg, 't': re.sub(r'\s*-\s*Google Play.*$', '', html.unescape(t.group(1))).strip(), 'ic': html.unescape(im.group(1))}
+
+
+def name_ok(title, it):
+    a, cands = norm(title), [norm(it['n']), norm(it.get('en'))]
+    return any(b and (a == b or (min(len(a), len(b)) >= 4 and (a.startswith(b) or b.startswith(a)))) for b in cands)
+
+
+def find_app(it):
+    al = APP_ALIAS.get(it['id'])
+    if al and al.startswith('gp:'):
+        return gp_app(al[3:])
+    m = re.search(r'play\.google\.com/store/apps/details\?id=([\w.]+)', it.get('url') or '')
+    if m:
+        return gp_app(m.group(1))
+    q = urllib.parse.urlencode({'q': it['n'], 'c': 'apps', 'hl': 'ko', 'gl': 'kr'})
+    ids = list(dict.fromkeys(re.findall(r'/store/apps/details\?id=([\w.]+)', get('https://play.google.com/store/search?' + q))))[:3]
+    for pkg in ids:
+        time.sleep(1)
+        a = gp_app(pkg)
+        if a and name_ok(a['t'], it):
+            return a
+    time.sleep(1)
+    j = json.loads(get('https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': it['n'], 'country': 'kr', 'entity': 'software', 'limit': 5})))
+    for r in j.get('results', []):
+        if name_ok(r.get('trackName', ''), it) and r.get('artworkUrl100'):
+            return {'app': f"as:{r['trackId']}", 't': r['trackName'], 'ic': r['artworkUrl100']}
+    return None
+
+
+def add_icons(items, t):
+    apps = json.load(open(APPS, encoding='utf-8')) if os.path.exists(APPS) else {}
+    ts, found = t.isoformat(), 0
+    for it in items:
+        a = apps.get(it['id'])
+        if not (a and a.get('ic')) and not (a and a.get('tried') == ts) and (it.get('plat') or ['mobile']).count('mobile'):
+            try:
+                a = find_app(it) or {'tried': ts}
+            except Exception as e:
+                print('아이콘 찾기 실패', it['n'], e); a = {'tried': ts}
+            apps[it['id']] = a
+            time.sleep(1)
+        if a and a.get('ic'):
+            it['ic'] = a['ic']; it['app'] = a['app']; found += 1
+    os.makedirs(os.path.dirname(APPS), exist_ok=True)
+    json.dump(apps, open(APPS, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    return found
 
 
 # ---------------- 합치기 ----------------
@@ -173,7 +226,7 @@ def merge(ss, iv):
         for j, v in enumerate(iv):
             if j not in used and same(s, v):
                 used.add(j)
-                it['src'].append('iv'); it['iv'] = v['iv']; it['pt'] = v['pt']; it['rw'] = v['rw']; it['ptx'] = v.get('ptx', '')
+                it['src'].append('iv'); it['iv'] = v['iv']
                 if v['rd'] and it['ra']:
                     it['rd'] = v['rd']; it['ra'] = False   # 확정 날짜가 대략 날짜보다 우선
                 if not it['plat']:
@@ -185,7 +238,7 @@ def merge(ss, iv):
             continue
         items.append({'id': 'iv:' + v['iv'].split('/')[2], 'n': v['n'], 'en': '', 'plat': v['plat'], 'genre': '', 'pub': v['pub'],
                       'ps': '', 'rd': v['rd'], 'ra': not v['rd'], 'rdt': v['rdt'], 'url': IV + v['iv'], 'src': ['iv'],
-                      'iv': v['iv'], 'pt': v['pt'], 'rw': v['rw'], 'ptx': v.get('ptx', '')})
+                      'iv': v['iv']})
     return items
 
 
@@ -196,6 +249,7 @@ def main():
     if not ss and not iv:
         raise RuntimeError('두 출처 모두 0건 (화면 구조 바뀜?)')
     cur = merge(ss, iv)
+    icons = add_icons(cur, t)
     old = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {'items': []}
     prev = {x['id']: x for x in old['items']}
     ts = t.isoformat()
@@ -219,17 +273,17 @@ def main():
     if body['items'] != old.get('items'):
         json.dump(body, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     both = sum(1 for x in cur if len(x['src']) == 2)
-    return len(ss), len(iv), both, len(cur), fetched, total
+    return len(ss), len(iv), both, len(cur), fetched, total, icons
 
 
 def run():
     sys.path.insert(0, ROOT); import runlog
     start = runlog.now()
     try:
-        s, v, both, n, fetched, total = main()
+        s, v, both, n, fetched, total, icons = main()
     except Exception as e:
         runlog.add('prereg', '09:30', start, False, [['x', f'사전예약 수집 실패: {str(e)[:120]}']]); sys.exit(1)
-    runlog.add('prereg', '09:30', start, True, [['o', f'진행 중 {n}개 (쌀먹 {s} · 인벤 {v} · 겹침 {both})'], ['m', f'쌀먹 페이지 {fetched}/{total} 새로 읽음']])
+    runlog.add('prereg', '09:30', start, True, [['o', f'진행 중 {n}개 (쌀먹 {s} · 인벤 {v} · 겹침 {both})'], ['m', f'아이콘 {icons}/{n} · 쌀먹 페이지 {fetched}/{total} 새로 읽음']])
 
 
 if __name__ == '__main__':
