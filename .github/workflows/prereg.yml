@@ -28,13 +28,13 @@ jobs:
         with: { python-version: '3.12' }
       - if: steps.g.outputs.skip != 'true'
         env: { PYTHONIOENCODING: utf8 }
-        run: python -u prereg.py
+        run: pip install -q pillow && python -u prereg.py
       - name: Save (바뀐 경우만)
         if: always() && steps.g.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/prereg.json data/prereg 2>/dev/null || true
+          git add -A data/prereg.json data/prereg 2>/dev/null || true
           git add data/runlog
           git diff --cached --quiet && { echo "변경 없음"; exit 0; }
           git commit -qm "prereg: 사전예약 갱신 $(date -u +%FT%TZ)"
