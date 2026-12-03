@@ -81,7 +81,7 @@ jobs:
 
         // ── 수집 국가 ─────────────────────────────────────────────
         // 한국은 접미사 없는 기존 시트(DB_매출순위·DB_앱정보)를 그대로 쓰고, 다른 나라는 DB_매출순위_US 처럼 나라별 시트.
-        // 앱이름·설명·스크린샷은 그 나라 스토어 언어 그대로 받는다 (미국=영어, 일본=일본어, 대만=번체).
+        // 앱이름·설명·스크린샷은 그 나라 스토어 언어 그대로 받는다 (미국=영어, 일본=일본어, 대만=번체, 중국=간체 · 앱스토어만).
         // 장르만은 사이트의 장르 색·필터가 맞도록 genreId 를 한국어 분류명으로 바꿔 적는다.
         // 날짜는 나라와 상관없이 수집한 날의 한국 날짜.
         // shotAlt = 스토어 페이지에서 스크린샷 이미지의 alt 문구 (상세 조회 실패 시 폴백용, 언어마다 다름)
@@ -90,7 +90,9 @@ jobs:
             { code: 'us', suffix: '_US', name: '미국', lang: 'en',    shotAlt: 'Screenshot image' },
             { code: 'jp', suffix: '_JP', name: '일본', lang: 'ja',    shotAlt: 'スクリーンショット画像' },
             { code: 'tw', suffix: '_TW', name: '대만', lang: 'zh-TW', shotAlt: '螢幕截圖圖片' },
+            { code: 'cn', suffix: '_CN', name: '중국', lang: 'zh-CN', shotAlt: '', iosOnly: true },   // 12/03: 구글 플레이가 없는 중국 본토 → 앱스토어만
         ];
+        const GP_COUNTRIES = COUNTRIES.filter(c => !c.iosOnly);
 
         // ── 앱 정보 (게임 설명·스크린샷) ──────────────────────────
         // 순위 수집 때 받은 상세 조회 결과에서 설명·스크린샷만 모아 나라별 DB_앱정보(_US…) 시트에 게임당 한 줄로 저장한다.
@@ -718,7 +720,7 @@ jobs:
 
         /** 수동 실행(appinfo_only): 지금 두 차트의 게임 상세만 받아 앱 정보를 채운다. 순위 시트는 읽지도 쓰지도 않음 */
         async function fillAppInfoOnly(doc, todayStr) {
-            for (const country of COUNTRIES) {
+            for (const country of GP_COUNTRIES) {
               try { await fillAppInfoCountry(doc, todayStr, country); }
               catch (e) { console.warn(`  [경고] ${country.name} 앱 정보 실패: ${e.message}`); }
             }
@@ -782,7 +784,7 @@ jobs:
 
             // 1~2. 나라별 인기·매출 순위 (한국 먼저). 한 나라가 실패해도 나머지는 계속하고, 끝에서 실행을 실패로 표시
             const genreByKey = {}, failures = [];
-            for (const country of COUNTRIES) {
+            for (const country of GP_COUNTRIES) {
                 console.log(`\n=== ${country.name}(${country.code}) 인기순위 · 매출순위 수집 ===`);
                 for (const [collection, suffix] of [[gplay.collection.TOP_FREE, '인기순위'], [gplay.collection.GROSSING, '매출순위']]) {
                     try {
@@ -813,7 +815,7 @@ jobs:
             // 보정 실패가 오늘 수집 결과에는 영향을 주지 않도록 따로 잡는다
             console.log("\n=== 3. 과거 '기타' 장르 보정 ===");
             await doc.loadInfo();   // 오늘 행이 붙은 뒤의 행 수로 갱신
-            for (const name of COUNTRIES.flatMap(c => [`DB_인기순위${c.suffix}`, `DB_매출순위${c.suffix}`])) {
+            for (const name of GP_COUNTRIES.flatMap(c => [`DB_인기순위${c.suffix}`, `DB_매출순위${c.suffix}`])) {
                 if (!doc.sheetsByTitle[name]) continue;
                 try {
                     const n = await backfillGenres(doc.sheetsByTitle[name], genreByKey);
@@ -827,7 +829,7 @@ jobs:
             console.log("\n=== 4. 앱 정보(설명·스크린샷) 저장 ===");
             await doc.loadInfo();
             for (const country of COUNTRIES) {
-                for (const ios of [false, true]) {
+                for (const ios of country.iosOnly ? [true] : [false, true]) {
                     try {
                         await saveAppInfo(doc, todayStr, country, ios);
                     } catch (e) {
