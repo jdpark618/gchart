@@ -3266,5 +3266,74 @@
    "checked": []
   },
   "ver": 2
+ },
+ "com.abocado.honeydew": {
+  "meta_pages": [
+   "1308876345642211"
+  ],
+  "google": [],
+  "ios": "",
+  "meta_by": "검색어 '트롤입니다만? : 방치형 키우기' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-03T00:07:37Z",
+  "google_log": {
+   "meta": [
+    "트롤입니다만? : 방치형 키우기:41"
+   ],
+   "names": [
+    "Abocado",
+    "아보카도",
+    "I Am a Troll"
+   ],
+   "domains": [],
+   "candidates": 3,
+   "error": "소재 미리보기 7건 중 7건 실패 (일시 차단일 수 있음)",
+   "previews": 7,
+   "failed": 7,
+   "checked": [
+    {
+     "name": "주식회사 아보카도",
+     "region": "KR",
+     "from": "이름 '아보카도'",
+     "recent": 7,
+     "previews": 7,
+     "failed": 7,
+     "hit": false
+    }
+   ]
+  }
+ },
+ "com.mobigames.ulrali": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "6823053979",
+  "meta_by": "",
+  "matched_at": "2026-12-03T00:08:08Z",
+  "google_log": {
+   "meta": [
+    "울라리:0",
+    "MOBIGAMES INC.:0"
+   ],
+   "names": [
+    "MOBIGAMES",
+    "MOBIGAMES INC.",
+    "모비게임즈"
+   ],
+   "domains": [],
+   "candidates": 2,
+   "previews": 4,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "주식회사 모비게임즈",
+     "region": "KR",
+     "from": "이름 '모비게임즈'",
+     "recent": 4,
+     "previews": 4,
+     "failed": 0,
+     "hit": false
+    }
+   ]
+  },
+  "ver": 2
  }
 }
