@@ -1,5 +1,212 @@
 [
  {
+  "pkg": "com.zjcs.android.kr",
+  "name": "소드 x 스태프: 전생슬 콜라보",
+  "publisher": "BOLTRAY GAMES",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2026-11-09",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "广州天狐网络科技信息服务有限公司",
+   "소드 x 스태프",
+   "소드 x 스태프KR"
+  ],
+  "tracked_at": "2026-12-03T00:23:05Z",
+  "days": 1,
+  "meta_live": 78,
+  "google_live": 15,
+  "meta_new7": 48,
+  "google_new7": 2,
+  "meta": 352,
+  "meta_total": 114,
+  "google": 53
+ },
+ {
+  "pkg": "com.proximabeta.nikke",
+  "name": "승리의 여신: 니케",
+  "publisher": "Level Infinite",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-11-26",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-03T00:22:05Z",
+  "days": 18,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 59,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.percent.aos.luckydefense",
+  "name": "운빨존많겜",
+  "publisher": "111%",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-11-26",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "111퍼센트 주식회사"
+  ],
+  "tracked_at": "2026-12-03T00:21:39Z",
+  "days": 3,
+  "meta_live": 0,
+  "google_live": 8,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 16
+ },
+ {
+  "pkg": "com.nhnent.pokerclassic",
+  "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
+  "publisher": "NHN Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-03T00:20:12Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.fc.electronic.repair.shop.simulator",
+  "name": "코지 리페어: 힐링 수리점",
+  "publisher": "FALCON GAMES",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Pyramid Advanced LTD."
+  ],
+  "tracked_at": "2026-12-03T00:18:01Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 3,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 3
+ },
+ {
+  "pkg": "com.highbrow.games.dvo",
+  "name": "드래곤빌리지3 X 리센느",
+  "publisher": "highbrow",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "드래곤빌리지 : Dragon Village",
+   "주식회사 하이브로"
+  ],
+  "tracked_at": "2026-12-03T00:17:01Z",
+  "days": 0,
+  "meta_live": 51,
+  "google_live": 16,
+  "meta_new7": 8,
+  "google_new7": 3,
+  "meta": 69,
+  "meta_total": 69,
+  "google": 67
+ },
+ {
+  "pkg": "com.mocacorp.sudoku",
+  "name": "스도쿠",
+  "publisher": "Moca",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Easybrain Ltd"
+  ],
+  "tracked_at": "2026-12-03T00:16:46Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 2
+ },
+ {
+  "pkg": "com.noriworks.gm",
+  "name": "고스톱M : 데이터 필요없는 맞고 게임",
+  "publisher": "Noriworks",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-11-26",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Noriworks"
+  ],
+  "tracked_at": "2026-12-03T00:15:37Z",
+  "days": 4,
+  "meta_live": 8,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 8,
+  "meta_total": 8,
+  "google": 0
+ },
+ {
+  "pkg": "com.HoYoverse.Nap",
+  "name": "젠레스 존 제로",
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "COGNOSPHERE PTE. LTD.",
+   "RerollChronicles"
+  ],
+  "tracked_at": "2026-12-03T00:12:55Z",
+  "days": 0,
+  "meta_live": 32,
+  "google_live": 156,
+  "meta_new7": 1,
+  "google_new7": 29,
+  "meta": 32,
+  "meta_total": 52,
+  "google": 156
+ },
+ {
   "pkg": "com.gof.global",
   "name": "WOS: 화이트아웃 서바이벌",
   "publisher": "Century Games PTE. LTD.",
@@ -1087,75 +1294,6 @@
   "google": 0
  },
  {
-  "pkg": "com.nhnent.pokerclassic",
-  "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
-  "publisher": "NHN Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-26T10:20:33Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.zjcs.android.kr",
-  "name": "소드 x 스태프: 화산귀환 콜라보",
-  "publisher": "BOLTRAY GAMES",
-  "charts": {
-   "popular": 5
-  },
-  "rank_date": "2026-11-09",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "广州天狐网络科技信息服务有限公司",
-   "소드 x 스태프",
-   "소드 x 스태프KR"
-  ],
-  "tracked_at": "2026-11-26T10:19:07Z",
-  "days": 1,
-  "meta_live": 79,
-  "google_live": 17,
-  "meta_new7": 24,
-  "google_new7": 7,
-  "meta": 287,
-  "meta_total": 134,
-  "google": 51
- },
- {
-  "pkg": "com.mocacorp.sudoku",
-  "name": "스도쿠",
-  "publisher": "Moca",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Easybrain Ltd"
-  ],
-  "tracked_at": "2026-11-26T10:14:51Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 2
- },
- {
   "pkg": "com.farlightgames.warline.gp.global",
   "name": "워라인: 스나이퍼",
   "publisher": "Powerfantasy HK Limited",
@@ -1181,75 +1319,6 @@
   "google": 12
  },
  {
-  "pkg": "com.highbrow.games.dvo",
-  "name": "드래곤빌리지3 X 리센느",
-  "publisher": "highbrow",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "드래곤빌리지 : Dragon Village",
-   "주식회사 하이브로"
-  ],
-  "tracked_at": "2026-11-26T10:07:20Z",
-  "days": 0,
-  "meta_live": 42,
-  "google_live": 16,
-  "meta_new7": 9,
-  "google_new7": 3,
-  "meta": 43,
-  "meta_total": 43,
-  "google": 63
- },
- {
-  "pkg": "com.proximabeta.nikke",
-  "name": "승리의 여신: 니케",
-  "publisher": "Level Infinite",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-26",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-26T10:05:57Z",
-  "days": 18,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 59,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.percent.aos.luckydefense",
-  "name": "운빨존많겜",
-  "publisher": "111%",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-11-26",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "111퍼센트 주식회사"
-  ],
-  "tracked_at": "2026-11-26T10:05:42Z",
-  "days": 3,
-  "meta_live": 0,
-  "google_live": 6,
-  "meta_new7": 0,
-  "google_new7": 1,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 14
- },
- {
   "pkg": "com.rabbithole.cardofdemonslayer",
   "name": "카드 오브 데몬슬레이어: 덱빌딩 로그라이크 RPG",
   "publisher": "CookApps",
@@ -1272,30 +1341,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 7
- },
- {
-  "pkg": "com.noriworks.gm",
-  "name": "고스톱M : 데이터 필요없는 맞고 게임",
-  "publisher": "Noriworks",
-  "charts": {
-   "popular": 4
-  },
-  "rank_date": "2026-11-26",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Noriworks"
-  ],
-  "tracked_at": "2026-11-26T10:03:28Z",
-  "days": 4,
-  "meta_live": 8,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 8,
-  "meta_total": 8,
-  "google": 0
  },
  {
   "pkg": "com.dragonheart.spearknightrpg2",

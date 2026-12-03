@@ -859,14 +859,13 @@
     "MOCA"
    ],
    "domains": [],
-   "candidates": 0,
-   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
-   "previews": null,
-   "failed": null,
+   "candidates": 8,
+   "previews": 0,
+   "failed": 0,
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-11-26T00:08:02Z"
+  "rematched_at": "2026-12-03T00:15:37Z"
  },
  "com.standegg.teamdefense": {
   "meta_pages": [],
@@ -1584,7 +1583,7 @@
   "matched_at": "2026-11-21T00:31:52Z",
   "google_log": {
    "meta": [
-    "운빨존많겜:2",
+    "운빨존많겜:1",
     "111%:50001"
    ],
    "names": [
@@ -1594,22 +1593,13 @@
     "Crater Co., Ltd."
    ],
    "domains": [],
-   "candidates": 7,
-   "previews": 10,
-   "failed": 0,
-   "checked": [
-    {
-     "name": "111퍼센트 주식회사",
-     "region": "KR",
-     "from": "이름 '111퍼센트'",
-     "recent": 29,
-     "previews": 10,
-     "failed": 0,
-     "hit": true
-    }
-   ]
+   "candidates": 0,
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-03T00:21:39Z"
  },
  "com.dragonheart.spearknightrpg2": {
   "meta_pages": [
@@ -2619,20 +2609,114 @@
   "meta_by": "",
   "matched_at": "2026-11-26T00:26:25Z",
   "google_log": {
-   "meta": [],
+   "meta": [
+    "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯:0",
+    "한게임포커 클래식:0",
+    "한게임포커클래식:0",
+    "7포커 홀덤 섯다 훌라 슬롯:0",
+    "7포커홀덤섯다훌라슬롯:0",
+    "한게임포커 클래식 7포커 홀덤 섯다 훌라 슬롯:0",
+    "한게임포커 클래식 - 7포커 홀덤 섯다 훌라 슬롯:0",
+    "NHN Corp.:0"
+   ],
    "names": [
     "NHN",
     "NHN Corp.",
     "엔에이치엔"
    ],
-   "domains": [],
-   "candidates": 0,
-   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
-   "previews": null,
-   "failed": null,
-   "checked": []
+   "domains": [
+    "hangame.com",
+    "nhn.com"
+   ],
+   "candidates": 20,
+   "previews": 46,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "NHN",
+     "region": "KR",
+     "from": "이름 'NHN'",
+     "recent": 1,
+     "previews": 1,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "엔에이치엔 주식회사",
+     "region": "KR",
+     "from": "이름 '엔에이치엔'",
+     "recent": 8,
+     "previews": 2,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "엔에이치엔 주식회사",
+     "region": "KR",
+     "from": "이름 '엔에이치엔'",
+     "recent": 9,
+     "previews": 9,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "NHNAD",
+     "region": "KR",
+     "from": "이름 'NHN'",
+     "recent": 126,
+     "previews": 14,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "NHN KCP",
+     "region": "KR",
+     "from": "이름 'NHN'",
+     "recent": 4,
+     "previews": 4,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "엔에이치엔데이터",
+     "region": "KR",
+     "from": "이름 '엔에이치엔'",
+     "recent": 5,
+     "previews": 0,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "엔에이치엔데이터",
+     "region": "KR",
+     "from": "이름 '엔에이치엔'",
+     "recent": 1,
+     "previews": 1,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "엔에이치엔링크(주)",
+     "region": "KR",
+     "from": "이름 '엔에이치엔'",
+     "recent": 22,
+     "previews": 15,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "엔에이치엔클라우드 주식회사",
+     "region": "KR",
+     "from": "도메인→이름 '엔에이치엔클라우드'",
+     "recent": 2,
+     "previews": 0,
+     "failed": 0,
+     "hit": false
+    }
+   ]
   },
-  "rematched_at": "2026-11-26T10:20:33Z"
+  "rematched_at": "2026-12-03T00:20:12Z",
+  "ver": 2
  },
  "com.gamedots.seasideescape": {
   "meta_pages": [],
@@ -3331,6 +3415,133 @@
      "previews": 4,
      "failed": 0,
      "hit": false
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.HoYoverse.Nap": {
+  "meta_pages": [
+   "1372765115911612"
+  ],
+  "google": [
+   {
+    "id": "AR11938981451824889857",
+    "name": "COGNOSPHERE PTE. LTD.",
+    "by": "이름 'COGNOSPHERE' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "1606356401",
+  "meta_by": "검색어 '젠레스 존 제로' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-03T00:12:55Z",
+  "google_log": {
+   "meta": [
+    "젠레스 존 제로:53"
+   ],
+   "names": [
+    "COGNOSPHERE",
+    "COGNOSPHERE PTE. LTD.",
+    "RerollChronicles"
+   ],
+   "domains": [
+    "hoyoverse.com"
+   ],
+   "candidates": 9,
+   "previews": 76,
+   "failed": 46,
+   "checked": [
+    {
+     "name": "COGNOSPHERE PTE. LTD",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 1,
+     "previews": 0,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "COGNOSPHERE PTE. LTD.",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 1394,
+     "previews": 10,
+     "failed": 4,
+     "hit": true
+    },
+    {
+     "name": "COGNOSPHERE PTE. LTD.",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 41,
+     "previews": 41,
+     "failed": 26,
+     "hit": false
+    },
+    {
+     "name": "COGNOSPHERE PTE. LTD.",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 24,
+     "previews": 24,
+     "failed": 16,
+     "hit": false
+    },
+    {
+     "name": "COGNOSPHERE PTE. LTD.",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 2,
+     "previews": 1,
+     "failed": 0,
+     "hit": false
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.fc.electronic.repair.shop.simulator": {
+  "meta_pages": [],
+  "google": [
+   {
+    "id": "AR07907904505633570817",
+    "name": "Pyramid Advanced LTD.",
+    "by": "도메인 'falcongames.com' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-03T00:18:01Z",
+  "google_log": {
+   "meta": [
+    "코지 리페어: 힐링 수리점:0",
+    "코지 리페어:0",
+    "코지리페어:0",
+    "힐링 수리점:0",
+    "힐링수리점:0",
+    "코지 리페어 힐링 수리점:0",
+    "코지리페어힐링수리점:0",
+    "FALCON GAMES:24118"
+   ],
+   "names": [
+    "FALCON GAMES",
+    "CYLINDER GLOBAL",
+    "CYLINDER GLOBAL PTE. LTD."
+   ],
+   "domains": [
+    "falcongames.com"
+   ],
+   "candidates": 3,
+   "previews": 50,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "Pyramid Advanced LTD.",
+     "region": "",
+     "from": "도메인 'falcongames.com'",
+     "recent": 1500,
+     "previews": 50,
+     "failed": 0,
+     "hit": true
     }
    ]
   },

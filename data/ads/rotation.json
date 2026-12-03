@@ -1,5 +1,4 @@
 {
- "day": "2026-12-03",
  "top5": {
   "com.superrabbitgames.globalminicrafts": {
    "name": "행성파괴 냥냐냥: 머지 서바이버",
@@ -98,6 +97,81 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-03",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-03",
+ "rotation": {
+  "com.HoYoverse.Nap": {
+   "name": "젠레스 존 제로",
+   "pkg": "com.HoYoverse.Nap",
+   "publisher": "COGNOSPHERE PTE. LTD.",
+   "ranks": {},
+   "date": "2026-12-03",
+   "chart": "sales"
+  },
+  "com.noriworks.gm": {
+   "name": "고스톱M : 데이터 필요없는 맞고 게임",
+   "pkg": "com.noriworks.gm",
+   "publisher": "Noriworks",
+   "ranks": {},
+   "date": "2026-12-03",
+   "chart": "popular"
+  },
+  "com.mocacorp.sudoku": {
+   "name": "스도쿠",
+   "pkg": "com.mocacorp.sudoku",
+   "publisher": "Moca",
+   "ranks": {},
+   "date": "2026-12-03",
+   "chart": "popular"
+  },
+  "com.highbrow.games.dvo": {
+   "name": "드래곤빌리지3 X 리센느",
+   "pkg": "com.highbrow.games.dvo",
+   "publisher": "highbrow",
+   "ranks": {},
+   "date": "2026-12-03",
+   "chart": "popular"
+  },
+  "com.fc.electronic.repair.shop.simulator": {
+   "name": "코지 리페어: 힐링 수리점",
+   "pkg": "com.fc.electronic.repair.shop.simulator",
+   "publisher": "FALCON GAMES",
+   "ranks": {},
+   "date": "2026-12-03",
+   "chart": "popular"
+  },
+  "com.nhnent.pokerclassic": {
+   "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
+   "pkg": "com.nhnent.pokerclassic",
+   "publisher": "NHN Corp.",
+   "ranks": {},
+   "date": "2026-12-03",
+   "chart": "sales"
+  },
+  "com.percent.aos.luckydefense": {
+   "name": "운빨존많겜",
+   "pkg": "com.percent.aos.luckydefense",
+   "publisher": "111%",
+   "ranks": {},
+   "date": "2026-12-03",
+   "chart": "sales"
+  },
+  "com.proximabeta.nikke": {
+   "name": "승리의 여신: 니케",
+   "pkg": "com.proximabeta.nikke",
+   "publisher": "Level Infinite",
+   "ranks": {},
+   "date": "2026-12-03",
+   "chart": "sales"
+  },
+  "com.zjcs.android.kr": {
+   "name": "소드 x 스태프: 전생슬 콜라보",
+   "pkg": "com.zjcs.android.kr",
+   "publisher": "BOLTRAY GAMES",
+   "ranks": {},
    "date": "2026-12-03",
    "chart": "sales"
   }
