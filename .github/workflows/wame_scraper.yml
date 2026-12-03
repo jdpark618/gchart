@@ -46,6 +46,17 @@ jobs:
       - env: { GH_TOKEN: '${{ github.token }}' }
         run: gh workflow run steam.yml --ref main -R "$GITHUB_REPOSITORY" -f trigger=cron
 
+  # 사전예약 달력 (12/03): 스팀과 같은 방식으로 Cloud 09:30 호출 때만 따로 부름 · 실패해도 신작에는 영향 없음
+  prereg:
+    if: inputs.trigger == 'cron'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    continue-on-error: true
+    permissions: { actions: write }
+    steps:
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh workflow run prereg.yml --ref main -R "$GITHUB_REPOSITORY" -f trigger=cron
+
   run-scraper:
     needs: gate
     if: needs.gate.outputs.skip != 'true'

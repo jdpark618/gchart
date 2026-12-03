@@ -1,0 +1,42 @@
+name: Pre-registration (사전예약 달력)
+
+# 쌀먹닷컴 · 인벤 Pick 사전예약 → data/prereg.json (12/03). 예약 없음: 신작 workflow 가 Cloud 09:30 호출을 받을 때 trigger=cron 으로 부름
+on:
+  workflow_dispatch:
+    inputs:
+      trigger:
+        description: '비워 두세요 — 신작 workflow 가 cron 으로 부름: 오늘 이미 성공했으면 건너뜀'
+        type: string
+        default: ''
+
+concurrency: { group: prereg, cancel-in-progress: false }
+permissions:
+  contents: write
+
+jobs:
+  prereg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - id: g
+        if: inputs.trigger == 'cron'
+        run: python3 gate.py prereg --after 09:25
+      - uses: actions/setup-python@v6
+        if: steps.g.outputs.skip != 'true'
+        with: { python-version: '3.12' }
+      - if: steps.g.outputs.skip != 'true'
+        env: { PYTHONIOENCODING: utf8 }
+        run: python -u prereg.py
+      - name: Save (바뀐 경우만)
+        if: always() && steps.g.outputs.skip != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/prereg.json data/prereg 2>/dev/null || true
+          git add data/runlog
+          git diff --cached --quiet && { echo "변경 없음"; exit 0; }
+          git commit -qm "prereg: 사전예약 갱신 $(date -u +%FT%TZ)"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && exit 0; sleep $((i*5)); done
+          exit 1
