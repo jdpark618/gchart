@@ -1,7 +1,7 @@
 """사전예약 달력 (12/03): 쌀먹닷컴 · 인벤 Pick 사전예약 · 신서버 → data/prereg.json (대시보드 사전예약 달력)
 - 쌀먹닷컴: game-event 사이트맵 → 게임 페이지의 검색엔진용 정보(JSON-LD · 설명 메타)만 읽음. 사이트맵 수정일(lastmod)이 바뀐 페이지만 다시 읽음
   (쌀먹 화면이 쓰는 DB 키는 쓰지 않음). 페이지 종류는 설명 메타 머리: '사전예약 정보' = 사전예약 · '오픈일은' = 신서버 · 그 밖(시작일 · 출시일)은 뺌
-  구분 k: new = 신작 사전예약 · server = 신서버 (사전예약 포함) · update = 기존 게임 업데이트 사전예약
+  구분 k: new = 신작 사전예약 · server = 신서버 (사전예약 포함) · 기존 게임 업데이트 사전예약은 뺌 (12/04: 사전예약 · 신서버만)
 - 인벤 Pick: 첫 화면 목록(진행 중 캠페인) + 캠페인 상세 1쪽씩 (회사 · 출시 문구 · 플랫폼) — 모두 신작 사전예약
 - 목표는 '어떤 게임이 사전예약 중인가' (12/03 수정): 보상은 모으지 않음 (인벤 보상은 이미지라 글로 못 읽음)
 - 아이콘: 인벤 목록 아이콘 → 쌀먹 이미지 순. 96px webp 로 줄여 data/prereg/icons 에 저장 (원본 주소가 바뀔 때만 다시 받음, 여백은 손대지 않음)
@@ -119,7 +119,7 @@ def ss_collect(t):
         if r.get('kind') == 'open' or SERVER.search(sub) or SERVER_SLUG.search(slug) or '신규 서버' in r['genre']:
             k = 'server'
         elif UPDATE.search(sub) or UPDATE_SLUG.search(slug):
-            k = 'update'
+            continue   # 12/04: 업데이트 사전예약은 받지 않음
         else:
             k = 'new'
         out.append(dict(r, ss=slug, k=k))
@@ -257,7 +257,18 @@ def main():
     for k, x in prev.items():
         if k not in now_ids and not x.get('gone'):
             x['gone'] = ts   # 출처에서 빠짐 (출시 · 마감 · 삭제)
-    items = sorted(prev.values(), key=lambda x: (x.get('rd') or '9999', x['n']))
+    items = sorted((x for x in prev.values() if x.get('k') != 'update'), key=lambda x: (x.get('rd') or '9999', x['n']))   # 12/04: 예전 업데이트 줄도 지움
+    # 어느 줄에도 안 쓰는 아이콘 파일 · 주소 기록 지움 (빠진 업데이트 등)
+    used = {x['ic'].rsplit('/', 1)[-1] for x in items if x.get('ic')}
+    if os.path.isdir(ICONS):
+        for f in os.listdir(ICONS):
+            if f.endswith('.webp') and f not in used:
+                os.remove(os.path.join(ICONS, f))
+    if os.path.exists(ICON_MAP):
+        m = json.load(open(ICON_MAP, encoding='utf-8'))
+        keep = {k: v for k, v in m.items() if re.sub(r'[^\w.-]', '_', k) + '.webp' in used}
+        if keep != m:
+            json.dump(keep, open(ICON_MAP, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     body = {'updated': ts, 'items': items}
     if body['items'] != old.get('items'):
         json.dump(body, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
