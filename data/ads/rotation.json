@@ -1,23 +1,24 @@
 {
+ "day": "2026-12-04",
  "top5": {
-  "com.superrabbitgames.globalminicrafts": {
-   "name": "행성파괴 냥냐냥: 머지 서바이버",
-   "pkg": "com.superrabbitgames.globalminicrafts",
-   "publisher": "Veroplay",
-   "ranks": {
-    "popular": 1
-   },
-   "date": "2026-12-03",
-   "chart": "popular"
-  },
   "com.abocado.honeydew": {
    "name": "트롤입니다만? : 방치형 키우기",
    "pkg": "com.abocado.honeydew",
    "publisher": "Abocado",
    "ranks": {
+    "popular": 1
+   },
+   "date": "2026-12-04",
+   "chart": "popular"
+  },
+  "com.superrabbitgames.globalminicrafts": {
+   "name": "행성파괴 냥냐냥: 머지 서바이버",
+   "pkg": "com.superrabbitgames.globalminicrafts",
+   "publisher": "Veroplay",
+   "ranks": {
     "popular": 2
    },
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "chart": "popular"
   },
   "com.mobigames.ulrali": {
@@ -27,7 +28,7 @@
    "ranks": {
     "popular": 3
    },
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "chart": "popular"
   },
   "com.highbrow.games.tkr": {
@@ -37,17 +38,17 @@
    "ranks": {
     "popular": 4
    },
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "chart": "popular"
   },
-  "com.newleapsoft.zszz.g": {
-   "name": "올림포스X아스가르드 총력전",
-   "pkg": "com.newleapsoft.zszz.g",
-   "publisher": "NEWLEAPSOFT",
+  "com.standegg.wulin": {
+   "name": "잠룡 : 1주년 부스팅 서버 출시",
+   "pkg": "com.standegg.wulin",
+   "publisher": "StandEgg Co., Ltd.",
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "chart": "popular"
   },
   "com.ncsoft.lineagem19": {
@@ -57,17 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-03",
-   "chart": "sales"
-  },
-  "com.nexon.overgeared": {
-   "name": "템빨: 오버기어드",
-   "pkg": "com.nexon.overgeared",
-   "publisher": "NEXON Company",
-   "ranks": {
-    "sales": 2
-   },
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "chart": "sales"
   },
   "com.kakaogames.dokkaebi": {
@@ -75,9 +66,9 @@
    "pkg": "com.kakaogames.dokkaebi",
    "publisher": "Kakao Games Corp.",
    "ranks": {
-    "sales": 3
+    "sales": 2
    },
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "chart": "sales"
   },
   "com.com2us.es.android.google.kr.normal": {
@@ -85,94 +76,29 @@
    "pkg": "com.com2us.es.android.google.kr.normal",
    "publisher": "Com2uS",
    "ranks": {
-    "sales": 4
+    "sales": 3
    },
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "chart": "sales"
   },
-  "com.gof.global": {
-   "name": "WOS: 화이트아웃 서바이벌",
-   "pkg": "com.gof.global",
-   "publisher": "Century Games PTE. LTD.",
+  "com.nexon.overgeared": {
+   "name": "템빨: 오버기어드",
+   "pkg": "com.nexon.overgeared",
+   "publisher": "NEXON Company",
    "ranks": {
-    "sales": 5
+    "sales": 4
    },
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "chart": "sales"
-  }
- },
- "day": "2026-12-03",
- "rotation": {
+  },
   "com.HoYoverse.Nap": {
    "name": "젠레스 존 제로",
    "pkg": "com.HoYoverse.Nap",
    "publisher": "COGNOSPHERE PTE. LTD.",
-   "ranks": {},
-   "date": "2026-12-03",
-   "chart": "sales"
-  },
-  "com.noriworks.gm": {
-   "name": "고스톱M : 데이터 필요없는 맞고 게임",
-   "pkg": "com.noriworks.gm",
-   "publisher": "Noriworks",
-   "ranks": {},
-   "date": "2026-12-03",
-   "chart": "popular"
-  },
-  "com.mocacorp.sudoku": {
-   "name": "스도쿠",
-   "pkg": "com.mocacorp.sudoku",
-   "publisher": "Moca",
-   "ranks": {},
-   "date": "2026-12-03",
-   "chart": "popular"
-  },
-  "com.highbrow.games.dvo": {
-   "name": "드래곤빌리지3 X 리센느",
-   "pkg": "com.highbrow.games.dvo",
-   "publisher": "highbrow",
-   "ranks": {},
-   "date": "2026-12-03",
-   "chart": "popular"
-  },
-  "com.fc.electronic.repair.shop.simulator": {
-   "name": "코지 리페어: 힐링 수리점",
-   "pkg": "com.fc.electronic.repair.shop.simulator",
-   "publisher": "FALCON GAMES",
-   "ranks": {},
-   "date": "2026-12-03",
-   "chart": "popular"
-  },
-  "com.nhnent.pokerclassic": {
-   "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
-   "pkg": "com.nhnent.pokerclassic",
-   "publisher": "NHN Corp.",
-   "ranks": {},
-   "date": "2026-12-03",
-   "chart": "sales"
-  },
-  "com.percent.aos.luckydefense": {
-   "name": "운빨존많겜",
-   "pkg": "com.percent.aos.luckydefense",
-   "publisher": "111%",
-   "ranks": {},
-   "date": "2026-12-03",
-   "chart": "sales"
-  },
-  "com.proximabeta.nikke": {
-   "name": "승리의 여신: 니케",
-   "pkg": "com.proximabeta.nikke",
-   "publisher": "Level Infinite",
-   "ranks": {},
-   "date": "2026-12-03",
-   "chart": "sales"
-  },
-  "com.zjcs.android.kr": {
-   "name": "소드 x 스태프: 전생슬 콜라보",
-   "pkg": "com.zjcs.android.kr",
-   "publisher": "BOLTRAY GAMES",
-   "ranks": {},
-   "date": "2026-12-03",
+   "ranks": {
+    "sales": 5
+   },
+   "date": "2026-12-04",
    "chart": "sales"
   }
  }

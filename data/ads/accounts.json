@@ -3355,24 +3355,26 @@
   "meta_pages": [
    "1308876345642211"
   ],
-  "google": [],
+  "google": [
+   {
+    "id": "AR07834007256843681793",
+    "name": "주식회사 아보카도",
+    "by": "이름 '아보카도' → 소재에 패키지/iOS ID"
+   }
+  ],
   "ios": "",
   "meta_by": "검색어 '트롤입니다만? : 방치형 키우기' → 광고 링크의 Play 패키지",
   "matched_at": "2026-12-03T00:07:37Z",
   "google_log": {
-   "meta": [
-    "트롤입니다만? : 방치형 키우기:41"
-   ],
+   "meta": [],
    "names": [
     "Abocado",
-    "아보카도",
-    "I Am a Troll"
+    "아보카도"
    ],
    "domains": [],
    "candidates": 3,
-   "error": "소재 미리보기 7건 중 7건 실패 (일시 차단일 수 있음)",
    "previews": 7,
-   "failed": 7,
+   "failed": 0,
    "checked": [
     {
      "name": "주식회사 아보카도",
@@ -3380,11 +3382,13 @@
      "from": "이름 '아보카도'",
      "recent": 7,
      "previews": 7,
-     "failed": 7,
-     "hit": false
+     "failed": 0,
+     "hit": true
     }
    ]
-  }
+  },
+  "ver": 2,
+  "rematched_at": "2026-12-04T00:07:20Z"
  },
  "com.mobigames.ulrali": {
   "meta_pages": [],
@@ -3540,6 +3544,52 @@
      "from": "도메인 'falcongames.com'",
      "recent": 1500,
      "previews": 50,
+     "failed": 0,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.standegg.wulin": {
+  "meta_pages": [],
+  "google": [
+   {
+    "id": "AR10168817054509957121",
+    "name": "주식회사 스탠드에그",
+    "by": "이름 '스탠드에그' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-04T00:09:58Z",
+  "google_log": {
+   "meta": [
+    "잠룡 : 1주년 부스팅 서버 출시:0",
+    "잠룡:4",
+    "1주년 부스팅 서버 출시:0",
+    "1주년부스팅서버출시:0",
+    "잠룡 1주년 부스팅 서버 출시:0",
+    "잠룡1주년부스팅서버출시:0",
+    "StandEgg Co., Ltd.:18"
+   ],
+   "names": [
+    "StandEgg",
+    "StandEgg Co., Ltd.",
+    "스탠드에그",
+    "주식회사 스탠드에그"
+   ],
+   "domains": [],
+   "candidates": 1,
+   "previews": 10,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "주식회사 스탠드에그",
+     "region": "KR",
+     "from": "이름 '스탠드에그'",
+     "recent": 34,
+     "previews": 10,
      "failed": 0,
      "hit": true
     }
