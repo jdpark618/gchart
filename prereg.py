@@ -272,6 +272,8 @@ def main():
     body = {'updated': ts, 'items': items}
     if body['items'] != old.get('items'):
         json.dump(body, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    if any(x['seen'] == ts for x in cur):   # 12/04: 새 게임이 들어오면 사이트 '사전 예약' 메뉴에 초록 NEW 띠 (changed/prereg.json)
+        sys.path.insert(0, ROOT); import changed; changed.mark('prereg')
     both = sum(1 for x in cur if len(x['src']) == 2)
     return len(ss), len(iv), both, len(cur), fetched, total, icons, sum(1 for x in cur if x['k'] == 'server')
 

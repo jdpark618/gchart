@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A data/prereg.json data/prereg 2>/dev/null || true
+          git add -A data/prereg.json data/prereg data/changed 2>/dev/null || true   # data/changed = 사이트 NEW 띠 (12/04)
           git add data/runlog
           git diff --cached --quiet && { echo "변경 없음"; exit 0; }
           git commit -qm "prereg: 사전예약 갱신 $(date -u +%FT%TZ)"
