@@ -1228,80 +1228,23 @@
   "matched_at": "2026-11-20T01:08:00Z",
   "google_log": {
    "meta": [
-    "로블록스 (Roblox):6",
-    "로블록스(Roblox):6",
-    "로블록스:22",
-    "Roblox Corporation:14"
+    "로블록스 (Roblox):9",
+    "로블록스(Roblox):9",
+    "로블록스:35",
+    "Roblox Corporation:19"
    ],
    "names": [
     "Roblox",
-    "Roblox Corporation",
-    "20대 뭐 하지?"
+    "Roblox Corporation"
    ],
-   "domains": [
-    "roblox.com"
-   ],
-   "candidates": 15,
-   "previews": 21,
-   "failed": 0,
-   "checked": [
-    {
-     "name": "ROBLOX Corporation",
-     "region": "US",
-     "from": "이름 'Roblox'",
-     "recent": 60,
-     "previews": 10,
-     "failed": 0,
-     "hit": true
-    },
-    {
-     "name": "MANUEL JANZER",
-     "region": "",
-     "from": "도메인 'roblox.com'",
-     "recent": 1,
-     "previews": 1,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "VETKOEK STUDIOS (PTY) LTD",
-     "region": "",
-     "from": "도메인 'roblox.com'",
-     "recent": 1,
-     "previews": 1,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "FiveStones Limited",
-     "region": "",
-     "from": "도메인 'roblox.com'",
-     "recent": 9,
-     "previews": 9,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "WK KELLOGG NORTH AMERICA LLC",
-     "region": "",
-     "from": "도메인 'roblox.com'",
-     "recent": 3,
-     "previews": 0,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "WGC UK Ltd",
-     "region": "",
-     "from": "도메인 'roblox.com'",
-     "recent": 7,
-     "previews": 0,
-     "failed": 0,
-     "hit": false
-    }
-   ]
+   "domains": [],
+   "candidates": 0,
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-04T00:15:21Z"
  },
  "com.dreamgames.royalmatch": {
   "meta_pages": [],
@@ -1318,7 +1261,7 @@
   "google_log": {
    "meta": [
     "로얄 매치 Royal Match:0",
-    "Dream Games, Ltd.:601"
+    "Dream Games, Ltd.:614"
    ],
    "names": [
     "Dream Games",
@@ -1327,22 +1270,13 @@
     "DREAM GAMES PUBLISHING LIMITED"
    ],
    "domains": [],
-   "candidates": 1,
-   "previews": 10,
-   "failed": 0,
-   "checked": [
-    {
-     "name": "Dream Games Publishing Ltd",
-     "region": "GB",
-     "from": "이름 'Dream Games'",
-     "recent": 83,
-     "previews": 10,
-     "failed": 0,
-     "hit": true
-    }
-   ]
+   "candidates": 0,
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-04T00:16:27Z"
  },
  "com.mainquest.sgidle": {
   "meta_pages": [],
@@ -3590,6 +3524,53 @@
      "from": "이름 '스탠드에그'",
      "recent": 34,
      "previews": 10,
+     "failed": 0,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.kurogame.wutheringwaves.global": {
+  "meta_pages": [],
+  "google": [
+   {
+    "id": "AR00700200168850456577",
+    "name": "广州库洛科技有限公司",
+    "by": "도메인 'kurogames.com' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6475033368",
+  "meta_by": "",
+  "matched_at": "2026-12-04T00:16:54Z",
+  "google_log": {
+   "meta": [
+    "명조:워더링 웨이브:0",
+    "명조:45",
+    "워더링 웨이브:0",
+    "워더링웨이브:0",
+    "명조 워더링 웨이브:0",
+    "명조워더링웨이브:0",
+    "HK KURO GAMES LIMITED:0"
+   ],
+   "names": [
+    "HK KURO GAMES",
+    "HK KURO GAMES LIMITED",
+    "KURO GAMES"
+   ],
+   "domains": [
+    "kurogames.com"
+   ],
+   "candidates": 2,
+   "previews": 7,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "广州库洛科技有限公司",
+     "region": "",
+     "from": "도메인 'kurogames.com'",
+     "recent": 41,
+     "previews": 7,
      "failed": 0,
      "hit": true
     }

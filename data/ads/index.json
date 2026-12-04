@@ -1,5 +1,119 @@
 [
  {
+  "pkg": "com.kurogame.wutheringwaves.global",
+  "name": "명조:워더링 웨이브",
+  "publisher": "HK KURO GAMES LIMITED",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "广州库洛科技有限公司"
+  ],
+  "tracked_at": "2026-12-04T00:16:54Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 3,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 17
+ },
+ {
+  "pkg": "com.dreamgames.royalmatch",
+  "name": "로얄 매치 Royal Match",
+  "publisher": "Dream Games, Ltd.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Dream Games Publishing Ltd"
+  ],
+  "tracked_at": "2026-12-04T00:16:27Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 32,
+  "meta_new7": 0,
+  "google_new7": 4,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 47
+ },
+ {
+  "pkg": "com.run.tower.defense",
+  "name": "킹샷:Kingshot",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-11-27",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD.",
+   "Kingshot"
+  ],
+  "tracked_at": "2026-12-04T00:15:51Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 38,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 30,
+  "meta_total": 5142,
+  "google": 47
+ },
+ {
+  "pkg": "com.roblox.client",
+  "name": "로블록스 (Roblox)",
+  "publisher": "Roblox Corporation",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "ROBLOX Corporation"
+  ],
+  "tracked_at": "2026-12-04T00:15:21Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 15,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 36
+ },
+ {
+  "pkg": "net.gameduo.el",
+  "name": "일랜시아 모바일",
+  "publisher": "Gameduo",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Elancia Mobile"
+  ],
+  "tracked_at": "2026-12-04T00:14:52Z",
+  "days": 0,
+  "meta_live": 38,
+  "google_live": 0,
+  "meta_new7": 38,
+  "google_new7": 0,
+  "meta": 71,
+  "meta_total": 79,
+  "google": 0
+ },
+ {
   "pkg": "com.HoYoverse.Nap",
   "name": "젠레스 존 제로",
   "publisher": "COGNOSPHERE PTE. LTD.",
@@ -1182,98 +1296,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.dreamgames.royalmatch",
-  "name": "로얄 매치 Royal Match",
-  "publisher": "Dream Games, Ltd.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Dream Games Publishing Ltd"
-  ],
-  "tracked_at": "2026-11-27T00:19:18Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 29,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 43
- },
- {
-  "pkg": "com.roblox.client",
-  "name": "로블록스 (Roblox)",
-  "publisher": "Roblox Corporation",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "ROBLOX Corporation"
-  ],
-  "tracked_at": "2026-11-27T00:19:00Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 23,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 36
- },
- {
-  "pkg": "net.gameduo.el",
-  "name": "일랜시아 모바일",
-  "publisher": "Gameduo",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Elancia Mobile"
-  ],
-  "tracked_at": "2026-11-27T00:17:27Z",
-  "days": 0,
-  "meta_live": 33,
-  "google_live": 0,
-  "meta_new7": 33,
-  "google_new7": 0,
-  "meta": 33,
-  "meta_total": 139,
-  "google": 0
- },
- {
-  "pkg": "com.run.tower.defense",
-  "name": "킹샷:Kingshot",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-27",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD.",
-   "Kingshot"
-  ],
-  "tracked_at": "2026-11-27T00:14:58Z",
-  "days": 1,
-  "meta_live": 0,
-  "google_live": 38,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 30,
-  "meta_total": 5186,
-  "google": 47
  },
  {
   "pkg": "group.theorigin.themaxlevelreturner",
