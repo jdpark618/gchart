@@ -1,13 +1,24 @@
 {
+ "day": "2026-12-05",
  "top5": {
+  "com.mobigames.ulrali": {
+   "name": "울라리",
+   "pkg": "com.mobigames.ulrali",
+   "publisher": "MOBIGAMES INC.",
+   "ranks": {
+    "popular": 1
+   },
+   "date": "2026-12-05",
+   "chart": "popular"
+  },
   "com.abocado.honeydew": {
    "name": "트롤입니다만? : 방치형 키우기",
    "pkg": "com.abocado.honeydew",
    "publisher": "Abocado",
    "ranks": {
-    "popular": 1
+    "popular": 2
    },
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "chart": "popular"
   },
   "com.superrabbitgames.globalminicrafts": {
@@ -15,29 +26,9 @@
    "pkg": "com.superrabbitgames.globalminicrafts",
    "publisher": "Veroplay",
    "ranks": {
-    "popular": 2
-   },
-   "date": "2026-12-04",
-   "chart": "popular"
-  },
-  "com.mobigames.ulrali": {
-   "name": "울라리",
-   "pkg": "com.mobigames.ulrali",
-   "publisher": "MOBIGAMES INC.",
-   "ranks": {
     "popular": 3
    },
-   "date": "2026-12-04",
-   "chart": "popular"
-  },
-  "com.highbrow.games.tkr": {
-   "name": "삼국지 GO! : 방치형 키우기 RPG",
-   "pkg": "com.highbrow.games.tkr",
-   "publisher": "highbrow",
-   "ranks": {
-    "popular": 4
-   },
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "chart": "popular"
   },
   "com.standegg.wulin": {
@@ -45,9 +36,19 @@
    "pkg": "com.standegg.wulin",
    "publisher": "StandEgg Co., Ltd.",
    "ranks": {
+    "popular": 4
+   },
+   "date": "2026-12-05",
+   "chart": "popular"
+  },
+  "com.highbrow.games.tkr": {
+   "name": "삼국지 GO! : 방치형 키우기 RPG",
+   "pkg": "com.highbrow.games.tkr",
+   "publisher": "highbrow",
+   "ranks": {
     "popular": 5
    },
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "chart": "popular"
   },
   "com.ncsoft.lineagem19": {
@@ -57,7 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "chart": "sales"
   },
   "com.kakaogames.dokkaebi": {
@@ -67,7 +68,7 @@
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "chart": "sales"
   },
   "com.com2us.es.android.google.kr.normal": {
@@ -77,17 +78,7 @@
    "ranks": {
     "sales": 3
    },
-   "date": "2026-12-04",
-   "chart": "sales"
-  },
-  "com.nexon.overgeared": {
-   "name": "템빨: 오버기어드",
-   "pkg": "com.nexon.overgeared",
-   "publisher": "NEXON Company",
-   "ranks": {
-    "sales": 4
-   },
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "chart": "sales"
   },
   "com.HoYoverse.Nap": {
@@ -95,52 +86,19 @@
    "pkg": "com.HoYoverse.Nap",
    "publisher": "COGNOSPHERE PTE. LTD.",
    "ranks": {
+    "sales": 4
+   },
+   "date": "2026-12-05",
+   "chart": "sales"
+  },
+  "com.nexon.overgeared": {
+   "name": "템빨: 오버기어드",
+   "pkg": "com.nexon.overgeared",
+   "publisher": "NEXON Company",
+   "ranks": {
     "sales": 5
    },
-   "date": "2026-12-04",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-04",
- "rotation": {
-  "net.gameduo.el": {
-   "name": "일랜시아 모바일",
-   "pkg": "net.gameduo.el",
-   "publisher": "Gameduo",
-   "ranks": {},
-   "date": "2026-12-04",
-   "chart": "popular"
-  },
-  "com.roblox.client": {
-   "name": "로블록스 (Roblox)",
-   "pkg": "com.roblox.client",
-   "publisher": "Roblox Corporation",
-   "ranks": {},
-   "date": "2026-12-04",
-   "chart": "popular"
-  },
-  "com.run.tower.defense": {
-   "name": "킹샷:Kingshot",
-   "pkg": "com.run.tower.defense",
-   "publisher": "Century Games PTE. LTD.",
-   "ranks": {},
-   "date": "2026-12-04",
-   "chart": "sales"
-  },
-  "com.dreamgames.royalmatch": {
-   "name": "로얄 매치 Royal Match",
-   "pkg": "com.dreamgames.royalmatch",
-   "publisher": "Dream Games, Ltd.",
-   "ranks": {},
-   "date": "2026-12-04",
-   "chart": "sales"
-  },
-  "com.kurogame.wutheringwaves.global": {
-   "name": "명조:워더링 웨이브",
-   "pkg": "com.kurogame.wutheringwaves.global",
-   "publisher": "HK KURO GAMES LIMITED",
-   "ranks": {},
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "chart": "sales"
   }
  }
