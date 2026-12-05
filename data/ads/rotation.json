@@ -1,5 +1,4 @@
 {
- "day": "2026-12-05",
  "top5": {
   "com.mobigames.ulrali": {
    "name": "울라리",
@@ -98,6 +97,49 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-05",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-05",
+ "rotation": {
+  "com.mergegames.gossipharbor": {
+   "name": "가십하버: 합성 & 스토리 게임",
+   "pkg": "com.mergegames.gossipharbor",
+   "publisher": "Microfun Limited",
+   "ranks": {},
+   "date": "2026-12-05",
+   "chart": "popular"
+  },
+  "com.netmarble.sol": {
+   "name": "SOL: enchant",
+   "pkg": "com.netmarble.sol",
+   "publisher": "Netmarble",
+   "ranks": {},
+   "date": "2026-12-05",
+   "chart": "sales"
+  },
+  "com.riotgames.league.teamfighttactics": {
+   "name": "전략적 팀 전투: 리그 오브 레전드 전략 게임",
+   "pkg": "com.riotgames.league.teamfighttactics",
+   "publisher": "Riot Games, Inc",
+   "ranks": {},
+   "date": "2026-12-05",
+   "chart": "sales"
+  },
+  "com.neowiz.games.poker": {
+   "name": "피망 포커 : 카지노 로얄 - 홀덤, 7포커, 바둑이",
+   "pkg": "com.neowiz.games.poker",
+   "publisher": "NEOWIZ corp",
+   "ranks": {},
+   "date": "2026-12-05",
+   "chart": "sales"
+  },
+  "com.NHNEnt.MSudda": {
+   "name": "한게임 섯다&맞고",
+   "pkg": "com.NHNEnt.MSudda",
+   "publisher": "NHN Corp.",
+   "ranks": {},
    "date": "2026-12-05",
    "chart": "sales"
   }

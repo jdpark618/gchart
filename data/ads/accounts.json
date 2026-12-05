@@ -1398,7 +1398,13 @@
   "meta_pages": [
    "105389485831866"
   ],
-  "google": [],
+  "google": [
+   {
+    "id": "AR08043871771381727233",
+    "name": "넷마블",
+    "by": "이름 '넷마블' → 소재에 패키지/iOS ID"
+   }
+  ],
   "ios": "6748004690",
   "meta_by": "검색어 'Netmarble' → 광고 링크의 Play 패키지",
   "matched_at": "2026-11-21T00:30:28Z",
@@ -1413,27 +1419,26 @@
     "netmarble.com",
     "netmarble.net"
    ],
-   "candidates": 14,
-   "error": "소재 미리보기 238건 중 161건 실패 (일시 차단일 수 있음)",
-   "previews": 238,
-   "failed": 161,
+   "candidates": 12,
+   "previews": 266,
+   "failed": 0,
    "checked": [
     {
      "name": "netmarble",
      "region": "KR",
      "from": "이름 'Netmarble'",
-     "recent": 111,
-     "previews": 110,
-     "failed": 90,
+     "recent": 118,
+     "previews": 117,
+     "failed": 0,
      "hit": false
     },
     {
      "name": "넷마블",
      "region": "KR",
      "from": "이름 '넷마블'",
-     "recent": 73,
-     "previews": 67,
-     "failed": 10,
+     "recent": 88,
+     "previews": 88,
+     "failed": 0,
      "hit": false
     },
     {
@@ -1442,8 +1447,8 @@
      "from": "이름 '넷마블'",
      "recent": 3,
      "previews": 3,
-     "failed": 3,
-     "hit": false
+     "failed": 0,
+     "hit": true
     },
     {
      "name": "넷마블",
@@ -1451,25 +1456,25 @@
      "from": "이름 '넷마블'",
      "recent": 4,
      "previews": 4,
-     "failed": 4,
+     "failed": 0,
      "hit": false
     },
     {
      "name": "넷마블 주식회사",
      "region": "KR",
      "from": "이름 '넷마블'",
-     "recent": 14,
-     "previews": 13,
-     "failed": 13,
+     "recent": 25,
+     "previews": 24,
+     "failed": 0,
      "hit": false
     },
     {
      "name": "넷마블 주식회사",
      "region": "KR",
      "from": "이름 '넷마블'",
-     "recent": 10,
-     "previews": 10,
-     "failed": 10,
+     "recent": 22,
+     "previews": 18,
+     "failed": 0,
      "hit": false
     },
     {
@@ -1478,7 +1483,7 @@
      "from": "이름 '넷마블'",
      "recent": 4,
      "previews": 3,
-     "failed": 3,
+     "failed": 0,
      "hit": false
     },
     {
@@ -1487,21 +1492,13 @@
      "from": "이름 '넷마블'",
      "recent": 9,
      "previews": 9,
-     "failed": 9,
-     "hit": false
-    },
-    {
-     "name": "넷마블 주식회사",
-     "region": "",
-     "from": "도메인 'netmarble.com'",
-     "recent": 25,
-     "previews": 19,
-     "failed": 19,
+     "failed": 0,
      "hit": false
     }
    ]
   },
-  "rematched_at": "2026-11-28T00:16:51Z"
+  "rematched_at": "2026-12-05T00:15:02Z",
+  "ver": 2
  },
  "com.percent.aos.luckydefense": {
   "meta_pages": [],
@@ -3577,5 +3574,101 @@
    ]
   },
   "ver": 2
+ },
+ "com.riotgames.league.teamfighttactics": {
+  "meta_pages": [
+   "123155089084103"
+  ],
+  "google": [],
+  "ios": "1480616748",
+  "meta_by": "검색어 '전략적 팀 전투' → 광고 링크의 iOS 앱 ID",
+  "matched_at": "2026-12-05T00:16:44Z",
+  "google_log": {
+   "meta": [
+    "전략적 팀 전투: 리그 오브 레전드 전략 게임:0",
+    "전략적 팀 전투:4"
+   ],
+   "names": [
+    "Riot Games",
+    "Riot Games, Inc",
+    "Riot Games, Inc.",
+    "전략적 팀 전투"
+   ],
+   "domains": [
+    "leagueoflegends.com",
+    "riotgames.com"
+   ],
+   "candidates": 4,
+   "previews": 307,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "Riot Games, Inc.",
+     "region": "US",
+     "from": "이름 'Riot Games'",
+     "recent": 809,
+     "previews": 307,
+     "failed": 0,
+     "hit": false
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.neowiz.games.poker": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "1468063069",
+  "meta_by": "",
+  "matched_at": "2026-12-05T00:17:44Z",
+  "google_log": {
+   "meta": [
+    "피망 포커 : 카지노 로얄 - 홀덤:0",
+    "피망 포커:0",
+    "피망포커:0",
+    "카지노 로얄 - 홀덤:0",
+    "카지노로얄-홀덤:0",
+    "피망 포커 : 카지노 로얄:0",
+    "피망 포커 카지노 로얄 - 홀덤:0",
+    "NEOWIZ corp:0"
+   ],
+   "names": [
+    "NEOWIZ",
+    "NEOWIZ corp",
+    "NEOWIZ Corporation"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
+   "checked": []
+  }
+ },
+ "com.NHNEnt.MSudda": {
+  "meta_pages": [
+   "397956837001981"
+  ],
+  "google": [],
+  "ios": "1471942989",
+  "meta_by": "검색어 '한게임 섯다&맞고' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-05T00:18:14Z",
+  "google_log": {
+   "meta": [
+    "한게임 섯다&맞고:13"
+   ],
+   "names": [
+    "NHN",
+    "NHN Corp.",
+    "엔에이치엔",
+    "Hangame"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
+   "checked": []
+  }
  }
 }

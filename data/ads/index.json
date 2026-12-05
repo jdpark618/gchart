@@ -1,5 +1,116 @@
 [
  {
+  "pkg": "com.NHNEnt.MSudda",
+  "name": "한게임 섯다&맞고",
+  "publisher": "NHN Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Hangame"
+  ],
+  "tracked_at": "2026-12-05T00:18:14Z",
+  "days": 0,
+  "meta_live": 36,
+  "google_live": 0,
+  "meta_new7": 24,
+  "google_new7": 0,
+  "meta": 36,
+  "meta_total": 40,
+  "google": 0
+ },
+ {
+  "pkg": "com.neowiz.games.poker",
+  "name": "피망 포커 : 카지노 로얄 - 홀덤",
+  "publisher": "NEOWIZ corp",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-05T00:17:44Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.riotgames.league.teamfighttactics",
+  "name": "전략적 팀 전투: 리그 오브 레전드 전략 게임",
+  "publisher": "Riot Games, Inc",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Beatpella House"
+  ],
+  "tracked_at": "2026-12-05T00:16:44Z",
+  "days": 0,
+  "meta_live": 4,
+  "google_live": 0,
+  "meta_new7": 4,
+  "google_new7": 0,
+  "meta": 4,
+  "meta_total": 4,
+  "google": 0
+ },
+ {
+  "pkg": "com.netmarble.sol",
+  "name": "SOL: enchant",
+  "publisher": "Netmarble",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "넷마블"
+  ],
+  "tracked_at": "2026-12-05T00:15:02Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 1,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 1
+ },
+ {
+  "pkg": "com.mergegames.gossipharbor",
+  "name": "가십하버: 합성 & 스토리 게임",
+  "publisher": "Microfun Limited",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-11-21",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "Microfun Limited"
+  ],
+  "tracked_at": "2026-12-05T00:14:45Z",
+  "days": 2,
+  "meta_live": 0,
+  "google_live": 25,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 28
+ },
+ {
   "pkg": "com.nexon.overgeared",
   "name": "템빨: 오버기어드",
   "publisher": "NEXON Company",
@@ -1151,26 +1262,6 @@
   "google": 45
  },
  {
-  "pkg": "com.netmarble.sol",
-  "name": "SOL: enchant",
-  "publisher": "Netmarble",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-28T00:16:51Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
   "pkg": "com.yg.sf.minigames",
   "name": "Super Fun Mini Games",
   "publisher": "SUPERIOR  STUDIO",
@@ -1209,31 +1300,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.mergegames.gossipharbor",
-  "name": "가십하버: 합성 & 스토리 게임",
-  "publisher": "Microfun Limited",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-21",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "Microfun Limited"
-  ],
-  "tracked_at": "2026-11-28T00:15:27Z",
-  "days": 2,
-  "meta_live": 0,
-  "google_live": 22,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 24
  },
  {
   "pkg": "com.ProjectMoon.LimbusCompany",
