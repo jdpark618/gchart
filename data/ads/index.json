@@ -77,12 +77,12 @@
   "tracked_at": "2026-12-06T00:11:59Z",
   "days": 0,
   "meta_live": 0,
-  "google_live": 81,
+  "google_live": 87,
   "meta_new7": 0,
-  "google_new7": 85,
+  "google_new7": 91,
   "meta": 0,
   "meta_total": 0,
-  "google": 113
+  "google": 120
  },
  {
   "pkg": "com.gof.global",
@@ -708,12 +708,12 @@
   "tracked_at": "2026-12-03T00:18:01Z",
   "days": 0,
   "meta_live": 0,
-  "google_live": 32,
+  "google_live": 35,
   "meta_new7": 0,
-  "google_new7": 21,
+  "google_new7": 24,
   "meta": 0,
   "meta_total": 0,
-  "google": 32
+  "google": 35
  },
  {
   "pkg": "com.highbrow.games.dvo",
