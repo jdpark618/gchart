@@ -3670,5 +3670,34 @@
    "failed": null,
    "checked": []
   }
+ },
+ "com.moayong.google": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "6778730598",
+  "meta_by": "",
+  "matched_at": "2026-12-06T00:06:42Z",
+  "google_log": {
+   "meta": [
+    "모아용: SSS급 영웅 지급 중!:0",
+    "모아용:0",
+    "SSS급 영웅 지급 중!:0",
+    "SSS급영웅지급중!:0",
+    "모아용 SSS급 영웅 지급 중!:0",
+    "엔트릴게임즈:0"
+   ],
+   "names": [
+    "엔트릴게임즈",
+    "주식회사 엔트릴게임즈",
+    "NTRILLGAMES",
+    "NTRILLGAMES Corp."
+   ],
+   "domains": [],
+   "candidates": 0,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
  }
 }
