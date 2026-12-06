@@ -1,5 +1,90 @@
 [
  {
+  "pkg": "com.fun.lastwar.gp",
+  "name": "라스트 워: 서바이벌",
+  "publisher": "FUNFLY PTE. LTD.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-06T00:15:36Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.mobirix.hamdoku",
+  "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
+  "publisher": "mobirix",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Mobirix-en",
+   "주식회사 모비릭스"
+  ],
+  "tracked_at": "2026-12-06T00:14:47Z",
+  "days": 0,
+  "meta_live": 32,
+  "google_live": 19,
+  "meta_new7": 0,
+  "google_new7": 6,
+  "meta": 40,
+  "meta_total": 195,
+  "google": 21
+ },
+ {
+  "pkg": "com.nebula.rotaterings",
+  "name": "로테이트 링스 (Rotate Rings)",
+  "publisher": "Nebula  Studio",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-06T00:14:36Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.HoYoverse.Planet",
+  "name": "쁘띠플래닛",
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "COGNOSPHERE PTE. LTD."
+  ],
+  "tracked_at": "2026-12-06T00:11:59Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 3,
+  "meta_new7": 0,
+  "google_new7": 3,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 3
+ },
+ {
   "pkg": "com.gof.global",
   "name": "WOS: 화이트아웃 서바이벌",
   "publisher": "Century Games PTE. LTD.",
@@ -1152,46 +1237,6 @@
   "google": 0
  },
  {
-  "pkg": "com.fun.lastwar.gp",
-  "name": "라스트 워: 서바이벌",
-  "publisher": "FUNFLY PTE. LTD.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-29T00:19:31Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.nebula.rotaterings",
-  "name": "로테이트 링스 (Rotate Rings)",
-  "publisher": "Nebula  Studio",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-29T00:18:42Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
   "pkg": "gridplus.busjam.carpuzzle",
   "name": "Bus Fever Party! 버스게임",
   "publisher": "Lumi Games",
@@ -1611,29 +1656,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.mobirix.hamdoku",
-  "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
-  "publisher": "mobirix",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Mobirix-en",
-   "주식회사 모비릭스"
-  ],
-  "tracked_at": "2026-11-23T00:01:51Z",
-  "days": 0,
-  "meta_live": 33,
-  "google_live": 13,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 33,
-  "meta_total": 164,
-  "google": 15
  },
  {
   "pkg": "com.blockblast.lite",

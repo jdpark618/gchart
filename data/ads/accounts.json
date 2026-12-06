@@ -3699,5 +3699,64 @@
    "checked": []
   },
   "ver": 2
+ },
+ "com.HoYoverse.Planet": {
+  "meta_pages": [],
+  "google": [
+   {
+    "id": "AR11938981451824889857",
+    "name": "COGNOSPHERE PTE. LTD.",
+    "by": "이름 'COGNOSPHERE' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6776621908",
+  "meta_by": "",
+  "matched_at": "2026-12-06T00:11:59Z",
+  "google_log": {
+   "meta": [
+    "쁘띠플래닛:0",
+    "COGNOSPHERE PTE. LTD.:0"
+   ],
+   "names": [
+    "COGNOSPHERE",
+    "COGNOSPHERE PTE. LTD."
+   ],
+   "domains": [
+    "hoyoverse.com"
+   ],
+   "candidates": 9,
+   "previews": 304,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "COGNOSPHERE PTE. LTD",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 1,
+     "previews": 0,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "COGNOSPHERE PTE. LTD.",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 1500,
+     "previews": 274,
+     "failed": 0,
+     "hit": true
+    },
+    {
+     "name": "COGNOSPHERE PTE. LTD.",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 45,
+     "previews": 30,
+     "failed": 0,
+     "hit": false
+    }
+   ]
+  },
+  "ver": 2
  }
 }
