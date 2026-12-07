@@ -16,7 +16,7 @@ permissions:
 jobs:
   prereg:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 200   # 재시도 1시간 × 2 + 수집 3번
     steps:
       - uses: actions/checkout@v5
         with: { ref: main }
@@ -28,7 +28,22 @@ jobs:
         with: { python-version: '3.12' }
       - if: steps.g.outputs.skip != 'true'
         env: { PYTHONIOENCODING: utf8 }
-        run: pip install -q pillow && python -u prereg.py
+        # 실패하면 1시간 간격 최대 3번 (12/07): 12/06 쌀먹 응답 시간 초과 한 번에 그날 갱신이 통째로 빠졌음 (신작과 같은 방식).
+        # 실패는 저장 전(수집 단계)이라 다시 돌려도 중복 없음 · 시도 사이에 수집 로그를 올려 /admin 에서 최초 → 재시도 → 최종으로 보이게 함
+        run: |
+          pip install -q pillow
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          ok=0
+          for a in 1 2 3; do
+            if python -u prereg.py; then ok=1; break; fi
+            [ $a = 3 ] && break
+            git add data/runlog 2>/dev/null
+            git diff --cached --quiet || { git commit -qm "prereg: 수집 실패 기록 (시도 $a/3)"; for i in 1 2 3; do git pull --rebase --autostash -q && git push -q && break; sleep $((i * 10)); done; }
+            echo "::warning::사전예약 수집 실패 (시도 $a/3) — 1시간 뒤 다시 시도"
+            sleep 3600
+          done
+          [ $ok = 1 ] || exit 1
       - name: Save (바뀐 경우만)
         if: always() && steps.g.outputs.skip != 'true'
         run: |
