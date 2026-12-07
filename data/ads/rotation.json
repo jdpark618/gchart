@@ -1,5 +1,4 @@
 {
- "day": "2026-12-07",
  "top5": {
   "com.moayong.google": {
    "name": "모아용: SSS급 영웅 지급 중!",
@@ -98,6 +97,41 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-07",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-07",
+ "rotation": {
+  "puzzle.yarn.sort.craze": {
+   "name": "Yarn Sort Craze!",
+   "pkg": "puzzle.yarn.sort.craze",
+   "publisher": "Brave Labs",
+   "ranks": {},
+   "date": "2026-12-07",
+   "chart": "popular"
+  },
+  "com.nhnent.Qpoker": {
+   "name": "한게임 포커",
+   "pkg": "com.nhnent.Qpoker",
+   "publisher": "NHN Corp.",
+   "ranks": {},
+   "date": "2026-12-07",
+   "chart": "sales"
+  },
+  "com.kakaogames.odin": {
+   "name": "오딘: 발할라 라이징",
+   "pkg": "com.kakaogames.odin",
+   "publisher": "Kakao Games Corp.",
+   "ranks": {},
+   "date": "2026-12-07",
+   "chart": "sales"
+  },
+  "com.nexon.fmk": {
+   "name": "FC 모바일",
+   "pkg": "com.nexon.fmk",
+   "publisher": "NEXON Company",
+   "ranks": {},
    "date": "2026-12-07",
    "chart": "sales"
   }
