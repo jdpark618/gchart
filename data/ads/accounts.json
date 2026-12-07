@@ -113,7 +113,7 @@
   "meta_by": "",
   "matched_at": "2026-11-06T01:40:59Z",
   "ver": 2,
-  "rematched_at": "2026-11-29T00:10:13Z",
+  "rematched_at": "2026-12-07T00:08:01Z",
   "google_log": {
    "meta": [
     "도깨비의세계:2",
@@ -1603,16 +1603,16 @@
     "nexon.com",
     "nexon.co.jp"
    ],
-   "candidates": 24,
+   "candidates": 22,
    "previews": 302,
-   "failed": 15,
+   "failed": 0,
    "checked": [
     {
      "name": "Nexon Korea",
      "region": "KR",
      "from": "이름 'NEXON'",
-     "recent": 1257,
-     "previews": 198,
+     "recent": 1408,
+     "previews": 204,
      "failed": 0,
      "hit": false
     },
@@ -1620,8 +1620,8 @@
      "name": "Nexon Korea Co., Ltd.",
      "region": "KR",
      "from": "이름 'Nexon Korea'",
-     "recent": 89,
-     "previews": 89,
+     "recent": 86,
+     "previews": 86,
      "failed": 0,
      "hit": false
     },
@@ -1638,15 +1638,15 @@
      "name": "(주)넥슨코리아",
      "region": "",
      "from": "도메인 'nexon.com'",
-     "recent": 246,
-     "previews": 15,
-     "failed": 15,
+     "recent": 669,
+     "previews": 12,
+     "failed": 0,
      "hit": false
     }
    ]
   },
   "ver": 2,
-  "rematched_at": "2026-11-29T00:10:35Z"
+  "rematched_at": "2026-12-07T00:10:05Z"
  },
  "com.blockblast.lite": {
   "meta_pages": [

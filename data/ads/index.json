@@ -1,5 +1,247 @@
 [
  {
+  "pkg": "com.nexon.overgeared",
+  "name": "템빨: 오버기어드",
+  "publisher": "NEXON Company",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-12-07",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "넥슨모바일"
+  ],
+  "tracked_at": "2026-12-07T00:10:05Z",
+  "days": 9,
+  "meta_live": 31,
+  "google_live": 0,
+  "meta_new7": 7,
+  "google_new7": 0,
+  "meta": 48,
+  "meta_total": 48,
+  "google": 0
+ },
+ {
+  "pkg": "com.HoYoverse.Nap",
+  "name": "젠레스 존 제로",
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-07",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "COGNOSPHERE PTE. LTD.",
+   "RerollChronicles"
+  ],
+  "tracked_at": "2026-12-07T00:09:27Z",
+  "days": 4,
+  "meta_live": 34,
+  "google_live": 269,
+  "meta_new7": 16,
+  "google_new7": 83,
+  "meta": 47,
+  "meta_total": 52,
+  "google": 310
+ },
+ {
+  "pkg": "com.com2us.es.android.google.kr.normal",
+  "name": "제우스: 오만의 신",
+  "publisher": "Com2uS",
+  "charts": {
+   "sales": 3
+  },
+  "rank_date": "2026-12-07",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주) 컴투스"
+  ],
+  "tracked_at": "2026-12-07T00:08:22Z",
+  "days": 28,
+  "meta_live": 0,
+  "google_live": 6,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 136,
+  "meta_total": 0,
+  "google": 59
+ },
+ {
+  "pkg": "com.kakaogames.dokkaebi",
+  "name": "도깨비의세계",
+  "publisher": "Kakao Games Corp.",
+  "charts": {
+   "sales": 2
+  },
+  "rank_date": "2026-12-07",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 카카오게임즈"
+  ],
+  "tracked_at": "2026-12-07T00:08:01Z",
+  "days": 29,
+  "meta_live": 0,
+  "google_live": 18,
+  "meta_new7": 0,
+  "google_new7": 4,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 61
+ },
+ {
+  "pkg": "com.ncsoft.lineagem19",
+  "name": "리니지M",
+  "publisher": "NC Corporation",
+  "charts": {
+   "sales": 1
+  },
+  "rank_date": "2026-12-07",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "리니지M",
+   "주식회사 엔씨"
+  ],
+  "tracked_at": "2026-12-07T00:07:36Z",
+  "days": 13,
+  "meta_live": 3,
+  "google_live": 3,
+  "meta_new7": 3,
+  "google_new7": 3,
+  "meta": 17,
+  "meta_total": 3,
+  "google": 71
+ },
+ {
+  "pkg": "com.highbrow.games.tkr",
+  "name": "삼국지 GO! : 방치형 키우기 RPG",
+  "publisher": "highbrow",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2026-12-07",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "주식회사 하이브로",
+   "하이브로 : highbrow"
+  ],
+  "tracked_at": "2026-12-07T00:07:01Z",
+  "days": 10,
+  "meta_live": 35,
+  "google_live": 31,
+  "meta_new7": 7,
+  "google_new7": 11,
+  "meta": 46,
+  "meta_total": 44,
+  "google": 39
+ },
+ {
+  "pkg": "com.HoYoverse.Planet",
+  "name": "쁘띠플래닛",
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-07",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "COGNOSPHERE PTE. LTD."
+  ],
+  "tracked_at": "2026-12-07T00:06:44Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 84,
+  "meta_new7": 0,
+  "google_new7": 91,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 120
+ },
+ {
+  "pkg": "com.gamespark.topking.gp",
+  "name": "탑 로드",
+  "publisher": "GAME SPARK PTE. LTD.",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-12-07",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "GAME SPARK PTE. LTD.",
+   "TOP LORDS",
+   "Top Lords"
+  ],
+  "tracked_at": "2026-12-07T00:05:57Z",
+  "days": 2,
+  "meta_live": 40,
+  "google_live": 8,
+  "meta_new7": 13,
+  "google_new7": 0,
+  "meta": 62,
+  "meta_total": 41,
+  "google": 10
+ },
+ {
+  "pkg": "com.mobigames.ulrali",
+  "name": "울라리",
+  "publisher": "MOBIGAMES INC.",
+  "charts": {
+   "popular": 2
+  },
+  "rank_date": "2026-12-07",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-07T00:05:46Z",
+  "days": 5,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.moayong.google",
+  "name": "모아용: SSS급 영웅 지급 중!",
+  "publisher": "엔트릴게임즈",
+  "charts": {
+   "popular": 1
+  },
+  "rank_date": "2026-12-07",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-07T00:05:35Z",
+  "days": 2,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.fun.lastwar.gp",
   "name": "라스트 워: 서바이벌",
   "publisher": "FUNFLY PTE. LTD.",
@@ -63,28 +305,6 @@
   "google": 0
  },
  {
-  "pkg": "com.HoYoverse.Planet",
-  "name": "쁘띠플래닛",
-  "publisher": "COGNOSPHERE PTE. LTD.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "COGNOSPHERE PTE. LTD."
-  ],
-  "tracked_at": "2026-12-06T00:11:59Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 87,
-  "meta_new7": 0,
-  "google_new7": 91,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 120
- },
- {
   "pkg": "com.gof.global",
   "name": "WOS: 화이트아웃 서바이벌",
   "publisher": "Century Games PTE. LTD.",
@@ -108,126 +328,6 @@
   "meta": 78,
   "meta_total": 158,
   "google": 124
- },
- {
-  "pkg": "com.HoYoverse.Nap",
-  "name": "젠레스 존 제로",
-  "publisher": "COGNOSPHERE PTE. LTD.",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-06",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "COGNOSPHERE PTE. LTD.",
-   "RerollChronicles"
-  ],
-  "tracked_at": "2026-12-06T00:08:59Z",
-  "days": 3,
-  "meta_live": 43,
-  "google_live": 269,
-  "meta_new7": 12,
-  "google_new7": 80,
-  "meta": 43,
-  "meta_total": 52,
-  "google": 306
- },
- {
-  "pkg": "com.com2us.es.android.google.kr.normal",
-  "name": "제우스: 오만의 신",
-  "publisher": "Com2uS",
-  "charts": {
-   "sales": 3
-  },
-  "rank_date": "2026-12-06",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주) 컴투스"
-  ],
-  "tracked_at": "2026-12-06T00:07:52Z",
-  "days": 27,
-  "meta_live": 0,
-  "google_live": 6,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 136,
-  "meta_total": 0,
-  "google": 59
- },
- {
-  "pkg": "com.kakaogames.dokkaebi",
-  "name": "도깨비의세계",
-  "publisher": "Kakao Games Corp.",
-  "charts": {
-   "sales": 2
-  },
-  "rank_date": "2026-12-06",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 카카오게임즈"
-  ],
-  "tracked_at": "2026-12-06T00:07:36Z",
-  "days": 28,
-  "meta_live": 0,
-  "google_live": 18,
-  "meta_new7": 0,
-  "google_new7": 4,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 61
- },
- {
-  "pkg": "com.ncsoft.lineagem19",
-  "name": "리니지M",
-  "publisher": "NC Corporation",
-  "charts": {
-   "sales": 1
-  },
-  "rank_date": "2026-12-06",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "리니지M",
-   "주식회사 엔씨"
-  ],
-  "tracked_at": "2026-12-06T00:07:09Z",
-  "days": 12,
-  "meta_live": 3,
-  "google_live": 3,
-  "meta_new7": 3,
-  "google_new7": 3,
-  "meta": 17,
-  "meta_total": 3,
-  "google": 71
- },
- {
-  "pkg": "com.moayong.google",
-  "name": "모아용: SSS급 영웅 지급 중!",
-  "publisher": "엔트릴게임즈",
-  "charts": {
-   "popular": 5
-  },
-  "rank_date": "2026-12-06",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-06T00:06:42Z",
-  "days": 1,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "com.standegg.wulin",
@@ -302,28 +402,6 @@
   "meta": 38,
   "meta_total": 41,
   "google": 7
- },
- {
-  "pkg": "com.mobigames.ulrali",
-  "name": "울라리",
-  "publisher": "MOBIGAMES INC.",
-  "charts": {
-   "popular": 1
-  },
-  "rank_date": "2026-12-06",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-06T00:04:56Z",
-  "days": 4,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "com.NHNEnt.MSudda",
@@ -435,56 +513,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 28
- },
- {
-  "pkg": "com.nexon.overgeared",
-  "name": "템빨: 오버기어드",
-  "publisher": "NEXON Company",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-12-05",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "넥슨모바일"
-  ],
-  "tracked_at": "2026-12-05T00:12:51Z",
-  "days": 8,
-  "meta_live": 42,
-  "google_live": 0,
-  "meta_new7": 5,
-  "google_new7": 0,
-  "meta": 46,
-  "meta_total": 46,
-  "google": 0
- },
- {
-  "pkg": "com.highbrow.games.tkr",
-  "name": "삼국지 GO! : 방치형 키우기 RPG",
-  "publisher": "highbrow",
-  "charts": {
-   "popular": 5
-  },
-  "rank_date": "2026-12-05",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "주식회사 하이브로",
-   "하이브로 : highbrow"
-  ],
-  "tracked_at": "2026-12-05T00:08:53Z",
-  "days": 9,
-  "meta_live": 35,
-  "google_live": 26,
-  "meta_new7": 3,
-  "google_new7": 9,
-  "meta": 42,
-  "meta_total": 46,
-  "google": 34
  },
  {
   "pkg": "com.kurogame.wutheringwaves.global",
@@ -982,32 +1010,6 @@
   "meta": 8,
   "meta_total": 231,
   "google": 135
- },
- {
-  "pkg": "com.gamespark.topking.gp",
-  "name": "탑 로드",
-  "publisher": "GAME SPARK PTE. LTD.",
-  "charts": {
-   "popular": 5
-  },
-  "rank_date": "2026-12-02",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "GAME SPARK PTE. LTD.",
-   "TOP LORDS",
-   "Top Lords"
-  ],
-  "tracked_at": "2026-12-02T00:10:15Z",
-  "days": 1,
-  "meta_live": 42,
-  "google_live": 7,
-  "meta_new7": 4,
-  "google_new7": 1,
-  "meta": 49,
-  "meta_total": 42,
-  "google": 10
  },
  {
   "pkg": "com.mgame.gsir",
