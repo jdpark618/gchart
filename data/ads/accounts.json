@@ -3094,25 +3094,25 @@
   "matched_at": "2026-11-29T00:18:42Z",
   "google_log": {
    "meta": [
-    "로테이트 링스 (Rotate Rings):None",
-    "로테이트 링스:0",
-    "로테이트링스:0",
-    "Nebula  Studio:353"
+    "로테이트 링스 (Rotate Rings):5",
+    "로테이트 링스:5",
+    "로테이트링스:19",
+    "Nebula  Studio:366"
    ],
    "names": [
     "Nebula Studio",
     "HURELAX",
     "HURELAX PTE. LTD."
    ],
-   "domains": [
-    "nebula.io"
-   ],
-   "candidates": 8,
-   "previews": 0,
-   "failed": 0,
+   "domains": [],
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
    "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-08T00:08:11Z"
  },
  "com.epidgames.trickcalrevive": {
   "meta_pages": [],

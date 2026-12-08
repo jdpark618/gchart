@@ -1,4 +1,5 @@
 {
+ "day": "2026-12-08",
  "top5": {
   "com.moayong.google": {
    "name": "모아용: SSS급 영웅 지급 중!",
@@ -7,17 +8,17 @@
    "ranks": {
     "popular": 1
    },
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chart": "popular"
   },
-  "com.mobigames.ulrali": {
-   "name": "울라리",
-   "pkg": "com.mobigames.ulrali",
-   "publisher": "MOBIGAMES INC.",
+  "com.HoYoverse.Planet": {
+   "name": "쁘띠플래닛",
+   "pkg": "com.HoYoverse.Planet",
+   "publisher": "COGNOSPHERE PTE. LTD.",
    "ranks": {
     "popular": 2
    },
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chart": "popular"
   },
   "com.gamespark.topking.gp": {
@@ -27,27 +28,27 @@
    "ranks": {
     "popular": 3
    },
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chart": "popular"
   },
-  "com.HoYoverse.Planet": {
-   "name": "쁘띠플래닛",
-   "pkg": "com.HoYoverse.Planet",
-   "publisher": "COGNOSPHERE PTE. LTD.",
+  "com.nebula.rotaterings": {
+   "name": "로테이트 링스 (Rotate Rings)",
+   "pkg": "com.nebula.rotaterings",
+   "publisher": "Nebula  Studio",
    "ranks": {
     "popular": 4
    },
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chart": "popular"
   },
-  "com.highbrow.games.tkr": {
-   "name": "삼국지 GO! : 방치형 키우기 RPG",
-   "pkg": "com.highbrow.games.tkr",
-   "publisher": "highbrow",
+  "com.mocacorp.block": {
+   "name": "블록게임",
+   "pkg": "com.mocacorp.block",
+   "publisher": "Moca",
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chart": "popular"
   },
   "com.ncsoft.lineagem19": {
@@ -57,7 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chart": "sales"
   },
   "com.kakaogames.dokkaebi": {
@@ -67,17 +68,7 @@
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-07",
-   "chart": "sales"
-  },
-  "com.com2us.es.android.google.kr.normal": {
-   "name": "제우스: 오만의 신",
-   "pkg": "com.com2us.es.android.google.kr.normal",
-   "publisher": "Com2uS",
-   "ranks": {
-    "sales": 3
-   },
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chart": "sales"
   },
   "com.HoYoverse.Nap": {
@@ -85,54 +76,29 @@
    "pkg": "com.HoYoverse.Nap",
    "publisher": "COGNOSPHERE PTE. LTD.",
    "ranks": {
-    "sales": 4
+    "sales": 3
    },
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chart": "sales"
   },
-  "com.nexon.overgeared": {
-   "name": "템빨: 오버기어드",
-   "pkg": "com.nexon.overgeared",
-   "publisher": "NEXON Company",
+  "com.com2us.es.android.google.kr.normal": {
+   "name": "제우스: 오만의 신",
+   "pkg": "com.com2us.es.android.google.kr.normal",
+   "publisher": "Com2uS",
+   "ranks": {
+    "sales": 4
+   },
+   "date": "2026-12-08",
+   "chart": "sales"
+  },
+  "com.gof.global": {
+   "name": "WOS: 화이트아웃 서바이벌",
+   "pkg": "com.gof.global",
+   "publisher": "Century Games PTE. LTD.",
    "ranks": {
     "sales": 5
    },
-   "date": "2026-12-07",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-07",
- "rotation": {
-  "puzzle.yarn.sort.craze": {
-   "name": "Yarn Sort Craze!",
-   "pkg": "puzzle.yarn.sort.craze",
-   "publisher": "Brave Labs",
-   "ranks": {},
-   "date": "2026-12-07",
-   "chart": "popular"
-  },
-  "com.nhnent.Qpoker": {
-   "name": "한게임 포커",
-   "pkg": "com.nhnent.Qpoker",
-   "publisher": "NHN Corp.",
-   "ranks": {},
-   "date": "2026-12-07",
-   "chart": "sales"
-  },
-  "com.kakaogames.odin": {
-   "name": "오딘: 발할라 라이징",
-   "pkg": "com.kakaogames.odin",
-   "publisher": "Kakao Games Corp.",
-   "ranks": {},
-   "date": "2026-12-07",
-   "chart": "sales"
-  },
-  "com.nexon.fmk": {
-   "name": "FC 모바일",
-   "pkg": "com.nexon.fmk",
-   "publisher": "NEXON Company",
-   "ranks": {},
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chart": "sales"
   }
  }
