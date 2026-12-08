@@ -126,7 +126,7 @@
   "tracked_at": "2026-12-08T00:14:52Z",
   "days": 22,
   "meta_live": 22,
-  "google_live": 6,
+  "google_live": 23,
   "meta_new7": 18,
   "google_new7": 2,
   "meta": 78,
@@ -174,7 +174,7 @@
   "tracked_at": "2026-12-08T00:12:51Z",
   "days": 5,
   "meta_live": 34,
-  "google_live": 267,
+  "google_live": 270,
   "meta_new7": 16,
   "google_new7": 60,
   "meta": 47,
@@ -952,12 +952,12 @@
   "tracked_at": "2026-12-03T00:18:01Z",
   "days": 0,
   "meta_live": 0,
-  "google_live": 36,
+  "google_live": 34,
   "meta_new7": 0,
-  "google_new7": 24,
+  "google_new7": 23,
   "meta": 0,
   "meta_total": 0,
-  "google": 36
+  "google": 39
  },
  {
   "pkg": "com.highbrow.games.dvo",
