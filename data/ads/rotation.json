@@ -1,5 +1,4 @@
 {
- "day": "2026-12-08",
  "top5": {
   "com.moayong.google": {
    "name": "모아용: SSS급 영웅 지급 중!",
@@ -98,6 +97,49 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-08",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-08",
+ "rotation": {
+  "com.cscmobi.livestream.idle.clicker": {
+   "name": "Viral Streamer: Idle Clicker",
+   "pkg": "com.cscmobi.livestream.idle.clicker",
+   "publisher": "CSCMobi Studios",
+   "ranks": {},
+   "date": "2026-12-08",
+   "chart": "popular"
+  },
+  "com.block.juggle": {
+   "name": "블록 블라스트 (Block Blast)",
+   "pkg": "com.block.juggle",
+   "publisher": "HungryStudio",
+   "ranks": {},
+   "date": "2026-12-08",
+   "chart": "popular"
+  },
+  "com.fatmerge.global": {
+   "name": "테이스티 트레블: 합성 게임",
+   "pkg": "com.fatmerge.global",
+   "publisher": "Century Games PTE. LTD.",
+   "ranks": {},
+   "date": "2026-12-08",
+   "chart": "sales"
+  },
+  "com.smilegate.eclipse.stove.google": {
+   "name": "이클립스: 더 어웨이크닝",
+   "pkg": "com.smilegate.eclipse.stove.google",
+   "publisher": "Smilegate, Inc.",
+   "ranks": {},
+   "date": "2026-12-08",
+   "chart": "sales"
+  },
+  "com.supercell.brawlstars": {
+   "name": "브롤스타즈",
+   "pkg": "com.supercell.brawlstars",
+   "publisher": "Supercell",
+   "ranks": {},
    "date": "2026-12-08",
    "chart": "sales"
   }

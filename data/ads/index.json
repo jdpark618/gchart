@@ -1,5 +1,114 @@
 [
  {
+  "pkg": "com.supercell.brawlstars",
+  "name": "브롤스타즈",
+  "publisher": "Supercell",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Supercell Oy"
+  ],
+  "tracked_at": "2026-12-08T00:19:25Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 10
+ },
+ {
+  "pkg": "com.smilegate.eclipse.stove.google",
+  "name": "이클립스: 더 어웨이크닝",
+  "publisher": "Smilegate, Inc.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주)스마일게이트 메가포트 지점",
+   "이클립스: 더 어웨이크닝"
+  ],
+  "tracked_at": "2026-12-08T00:18:53Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 1,
+  "meta_total": 1,
+  "google": 15
+ },
+ {
+  "pkg": "com.fatmerge.global",
+  "name": "테이스티 트레블: 합성 게임",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD."
+  ],
+  "tracked_at": "2026-12-08T00:17:42Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 44,
+  "meta_new7": 0,
+  "google_new7": 2,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 57
+ },
+ {
+  "pkg": "com.block.juggle",
+  "name": "블록 블라스트 (Block Blast)",
+  "publisher": "HungryStudio",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "ARETIS LIMITED"
+  ],
+  "tracked_at": "2026-12-08T00:17:11Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 11,
+  "meta_new7": 0,
+  "google_new7": 3,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 22
+ },
+ {
+  "pkg": "com.cscmobi.livestream.idle.clicker",
+  "name": "Viral Streamer: Idle Clicker",
+  "publisher": "CSCMobi Studios",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-08T00:16:31Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.gof.global",
   "name": "WOS: 화이트아웃 서바이벌",
   "publisher": "Century Games PTE. LTD.",
@@ -1148,51 +1257,6 @@
   "google": 19
  },
  {
-  "pkg": "com.fatmerge.global",
-  "name": "테이스티 트레블: 합성 게임",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD."
-  ],
-  "tracked_at": "2026-12-01T00:14:05Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 41,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 54
- },
- {
-  "pkg": "com.smilegate.eclipse.stove.google",
-  "name": "이클립스: 더 어웨이크닝",
-  "publisher": "Smilegate, Inc.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주)스마일게이트 메가포트 지점",
-   "이클립스: 더 어웨이크닝"
-  ],
-  "tracked_at": "2026-12-01T00:13:38Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 1,
-  "meta_total": 1,
-  "google": 15
- },
- {
   "pkg": "com.davestudio.mika",
   "name": "미카: 던전 백패커",
   "publisher": "Dave Studio",
@@ -1240,28 +1304,6 @@
   "meta": 70,
   "meta_total": 70,
   "google": 34
- },
- {
-  "pkg": "com.block.juggle",
-  "name": "블록 블라스트 (Block Blast)",
-  "publisher": "HungryStudio",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "ARETIS LIMITED"
-  ],
-  "tracked_at": "2026-11-30T00:10:25Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 9,
-  "meta_new7": 0,
-  "google_new7": 1,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 19
  },
  {
   "pkg": "com.epidgames.trickcalrevive",

@@ -1377,7 +1377,7 @@
     "블록 블라스트 (Block Blast):0",
     "블록 블라스트:0",
     "블록블라스트:0",
-    "HungryStudio:41614"
+    "HungryStudio:43192"
    ],
    "names": [
     "HungryStudio",
@@ -1392,7 +1392,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-11-30T00:10:25Z"
+  "rematched_at": "2026-12-08T00:17:11Z"
  },
  "com.netmarble.sol": {
   "meta_pages": [
@@ -2169,7 +2169,7 @@
     "테이스티 트레블: 합성 게임:0",
     "테이스티 트레블:0",
     "테이스티트레블:0",
-    "합성 게임:78",
+    "합성 게임:86",
     "합성게임:0",
     "테이스티 트레블 합성 게임:0",
     "테이스티트레블합성게임:0",
@@ -2180,22 +2180,13 @@
     "Century Games PTE. LTD."
    ],
    "domains": [],
-   "candidates": 3,
-   "previews": 80,
-   "failed": 67,
-   "checked": [
-    {
-     "name": "CENTURY GAMES PTE. LTD.",
-     "region": "SG",
-     "from": "이름 'Century Games'",
-     "recent": 398,
-     "previews": 80,
-     "failed": 67,
-     "hit": true
-    }
-   ]
+   "candidates": 0,
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-08T00:17:42Z"
  },
  "sort.casual.color.cat.puzzle.match": {
   "meta_pages": [],
@@ -3748,5 +3739,72 @@
     }
    ]
   }
+ },
+ "com.cscmobi.livestream.idle.clicker": {
+  "meta_pages": [
+   "1498712263319250",
+   "1557366664117381"
+  ],
+  "google": [],
+  "ios": "",
+  "meta_by": "검색어 'Viral Streamer: Idle Clicker' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-08T00:16:31Z",
+  "google_log": {
+   "meta": [
+    "Viral Streamer: Idle Clicker:135"
+   ],
+   "names": [
+    "CSCMobi Studios",
+    "CSCMOBI VIET NAM TECHNOLOGY JOINT STOCK",
+    "CSCMOBI VIET NAM TECHNOLOGY JOINT STOCK COMPANY",
+    "Viral Streamer: Idle Clicker",
+    "Viral Streamer - Idle Clicker"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
+ },
+ "com.supercell.brawlstars": {
+  "meta_pages": [],
+  "google": [
+   {
+    "id": "AR10208655539060080641",
+    "name": "Supercell Oy",
+    "by": "이름 'Supercell' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "1229016807",
+  "meta_by": "",
+  "matched_at": "2026-12-08T00:19:25Z",
+  "google_log": {
+   "meta": [
+    "브롤스타즈:8",
+    "Supercell:2850"
+   ],
+   "names": [
+    "Supercell",
+    "Supercell Oy"
+   ],
+   "domains": [],
+   "candidates": 4,
+   "previews": 20,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "Supercell Oy",
+     "region": "FI",
+     "from": "이름 'Supercell'",
+     "recent": 50,
+     "previews": 20,
+     "failed": 0,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2
  }
 }
