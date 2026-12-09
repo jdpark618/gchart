@@ -1,5 +1,246 @@
 [
  {
+  "pkg": "com.nexon.overgeared",
+  "name": "템빨: 오버기어드",
+  "publisher": "NEXON Company",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "넥슨모바일"
+  ],
+  "tracked_at": "2026-12-09T00:14:27Z",
+  "days": 10,
+  "meta_live": 29,
+  "google_live": 0,
+  "meta_new7": 7,
+  "google_new7": 0,
+  "meta": 48,
+  "meta_total": 48,
+  "google": 0
+ },
+ {
+  "pkg": "com.HoYoverse.Nap",
+  "name": "젠레스 존 제로",
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "COGNOSPHERE PTE. LTD."
+  ],
+  "tracked_at": "2026-12-09T00:13:15Z",
+  "days": 6,
+  "meta_live": 30,
+  "google_live": 281,
+  "meta_new7": 2,
+  "google_new7": 32,
+  "meta": 47,
+  "meta_total": 0,
+  "google": 321
+ },
+ {
+  "pkg": "com.com2us.es.android.google.kr.normal",
+  "name": "제우스: 오만의 신",
+  "publisher": "Com2uS",
+  "charts": {
+   "sales": 3
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주) 컴투스"
+  ],
+  "tracked_at": "2026-12-09T00:12:11Z",
+  "days": 30,
+  "meta_live": 0,
+  "google_live": 6,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 136,
+  "meta_total": 0,
+  "google": 59
+ },
+ {
+  "pkg": "com.ncsoft.lineagem19",
+  "name": "리니지M",
+  "publisher": "NC Corporation",
+  "charts": {
+   "sales": 2
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "리니지M",
+   "주식회사 엔씨"
+  ],
+  "tracked_at": "2026-12-09T00:11:45Z",
+  "days": 15,
+  "meta_live": 3,
+  "google_live": 3,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 17,
+  "meta_total": 3,
+  "google": 71
+ },
+ {
+  "pkg": "com.kakaogames.dokkaebi",
+  "name": "도깨비의세계",
+  "publisher": "Kakao Games Corp.",
+  "charts": {
+   "sales": 1
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 카카오게임즈"
+  ],
+  "tracked_at": "2026-12-09T00:11:29Z",
+  "days": 31,
+  "meta_live": 0,
+  "google_live": 18,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 61
+ },
+ {
+  "pkg": "com.noriworks.gm",
+  "name": "고스톱M : 데이터 필요없는 맞고 게임",
+  "publisher": "Noriworks",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Noriworks"
+  ],
+  "tracked_at": "2026-12-09T00:11:07Z",
+  "days": 5,
+  "meta_live": 8,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 8,
+  "meta_total": 8,
+  "google": 0
+ },
+ {
+  "pkg": "com.gamespark.topking.gp",
+  "name": "탑 로드",
+  "publisher": "GAME SPARK PTE. LTD.",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "GAME SPARK PTE. LTD.",
+   "TOP LORDS",
+   "Top Lords"
+  ],
+  "tracked_at": "2026-12-09T00:10:22Z",
+  "days": 4,
+  "meta_live": 40,
+  "google_live": 8,
+  "meta_new7": 4,
+  "google_new7": 0,
+  "meta": 62,
+  "meta_total": 41,
+  "google": 10
+ },
+ {
+  "pkg": "com.nebula.rotaterings",
+  "name": "로테이트 링스 (Rotate Rings)",
+  "publisher": "Nebula  Studio",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-09T00:10:11Z",
+  "days": 2,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.moayong.google",
+  "name": "모아용: SSS급 영웅 지급 중!",
+  "publisher": "엔트릴게임즈",
+  "charts": {
+   "popular": 2
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-09T00:10:01Z",
+  "days": 4,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.sesisoft.cheonsangbim2.google",
+  "name": "천상비M2",
+  "publisher": "Sesisoft",
+  "charts": {
+   "popular": 1
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "주식회사 세시소프트",
+   "천상비M2"
+  ],
+  "tracked_at": "2026-12-09T00:05:47Z",
+  "days": 1,
+  "meta_live": 20,
+  "google_live": 31,
+  "meta_new7": 20,
+  "google_new7": 18,
+  "meta": 20,
+  "meta_total": 20,
+  "google": 31
+ },
+ {
   "pkg": "com.supercell.brawlstars",
   "name": "브롤스타즈",
   "publisher": "Supercell",
@@ -134,103 +375,6 @@
   "google": 124
  },
  {
-  "pkg": "com.com2us.es.android.google.kr.normal",
-  "name": "제우스: 오만의 신",
-  "publisher": "Com2uS",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-08",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주) 컴투스"
-  ],
-  "tracked_at": "2026-12-08T00:13:51Z",
-  "days": 29,
-  "meta_live": 0,
-  "google_live": 6,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 136,
-  "meta_total": 0,
-  "google": 59
- },
- {
-  "pkg": "com.HoYoverse.Nap",
-  "name": "젠레스 존 제로",
-  "publisher": "COGNOSPHERE PTE. LTD.",
-  "charts": {
-   "sales": 3
-  },
-  "rank_date": "2026-12-08",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "COGNOSPHERE PTE. LTD."
-  ],
-  "tracked_at": "2026-12-08T00:12:51Z",
-  "days": 5,
-  "meta_live": 34,
-  "google_live": 270,
-  "meta_new7": 16,
-  "google_new7": 60,
-  "meta": 47,
-  "meta_total": 0,
-  "google": 310
- },
- {
-  "pkg": "com.kakaogames.dokkaebi",
-  "name": "도깨비의세계",
-  "publisher": "Kakao Games Corp.",
-  "charts": {
-   "sales": 2
-  },
-  "rank_date": "2026-12-08",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 카카오게임즈"
-  ],
-  "tracked_at": "2026-12-08T00:11:16Z",
-  "days": 30,
-  "meta_live": 0,
-  "google_live": 18,
-  "meta_new7": 0,
-  "google_new7": 4,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 61
- },
- {
-  "pkg": "com.ncsoft.lineagem19",
-  "name": "리니지M",
-  "publisher": "NC Corporation",
-  "charts": {
-   "sales": 1
-  },
-  "rank_date": "2026-12-08",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "리니지M",
-   "주식회사 엔씨"
-  ],
-  "tracked_at": "2026-12-08T00:09:31Z",
-  "days": 14,
-  "meta_live": 3,
-  "google_live": 3,
-  "meta_new7": 3,
-  "google_new7": 3,
-  "meta": 17,
-  "meta_total": 3,
-  "google": 71
- },
- {
   "pkg": "com.mocacorp.block",
   "name": "블록게임",
   "publisher": "Moca",
@@ -251,54 +395,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.nebula.rotaterings",
-  "name": "로테이트 링스 (Rotate Rings)",
-  "publisher": "Nebula  Studio",
-  "charts": {
-   "popular": 4
-  },
-  "rank_date": "2026-12-08",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-08T00:08:11Z",
-  "days": 1,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.gamespark.topking.gp",
-  "name": "탑 로드",
-  "publisher": "GAME SPARK PTE. LTD.",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-12-08",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "GAME SPARK PTE. LTD.",
-   "TOP LORDS",
-   "Top Lords"
-  ],
-  "tracked_at": "2026-12-08T00:07:24Z",
-  "days": 3,
-  "meta_live": 40,
-  "google_live": 8,
-  "meta_new7": 13,
-  "google_new7": 0,
-  "meta": 62,
-  "meta_total": 41,
-  "google": 10
  },
  {
   "pkg": "com.HoYoverse.Planet",
@@ -323,28 +419,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 120
- },
- {
-  "pkg": "com.moayong.google",
-  "name": "모아용: SSS급 영웅 지급 중!",
-  "publisher": "엔트릴게임즈",
-  "charts": {
-   "popular": 1
-  },
-  "rank_date": "2026-12-08",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-08T00:06:55Z",
-  "days": 3,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "com.nexon.fmk",
@@ -428,31 +502,6 @@
   "google_new7": 0,
   "meta": 0,
   "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.nexon.overgeared",
-  "name": "템빨: 오버기어드",
-  "publisher": "NEXON Company",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-12-07",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "넥슨모바일"
-  ],
-  "tracked_at": "2026-12-07T00:10:05Z",
-  "days": 9,
-  "meta_live": 31,
-  "google_live": 0,
-  "meta_new7": 7,
-  "google_new7": 0,
-  "meta": 48,
-  "meta_total": 48,
   "google": 0
  },
  {
@@ -1003,30 +1052,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 2
- },
- {
-  "pkg": "com.noriworks.gm",
-  "name": "고스톱M : 데이터 필요없는 맞고 게임",
-  "publisher": "Noriworks",
-  "charts": {
-   "popular": 4
-  },
-  "rank_date": "2026-11-26",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Noriworks"
-  ],
-  "tracked_at": "2026-12-03T00:15:37Z",
-  "days": 4,
-  "meta_live": 8,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 8,
-  "meta_total": 8,
-  "google": 0
  },
  {
   "pkg": "com.newleapsoft.zszz.g",

@@ -3806,5 +3806,68 @@
    ]
   },
   "ver": 2
+ },
+ "com.sesisoft.cheonsangbim2.google": {
+  "meta_pages": [
+   "1334919379714048"
+  ],
+  "google": [
+   {
+    "id": "AR14077752475197112321",
+    "name": "주식회사 세시소프트",
+    "by": "이름 '세시소프트' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6822542352",
+  "meta_by": "검색어 '천상비M2' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-09T00:05:47Z",
+  "google_log": {
+   "meta": [
+    "천상비M2:20"
+   ],
+   "names": [
+    "Sesisoft",
+    "세시소프트",
+    "SESISOFT Co., Ltd.",
+    "천상비M2"
+   ],
+   "domains": [
+    "sesisoft.com",
+    "youtu.be"
+   ],
+   "candidates": 65,
+   "previews": 307,
+   "failed": 64,
+   "checked": [
+    {
+     "name": "주식회사 세시소프트",
+     "region": "KR",
+     "from": "이름 '세시소프트'",
+     "recent": 135,
+     "previews": 35,
+     "failed": 27,
+     "hit": true
+    },
+    {
+     "name": "주식회사 세시소프트",
+     "region": "KR",
+     "from": "이름 '세시소프트'",
+     "recent": 26,
+     "previews": 24,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "한국언론진흥재단",
+     "region": "",
+     "from": "도메인 'youtu.be'",
+     "recent": 1442,
+     "previews": 248,
+     "failed": 37,
+     "hit": false
+    }
+   ]
+  },
+  "ver": 2
  }
 }
