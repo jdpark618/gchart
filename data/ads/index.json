@@ -54,7 +54,7 @@
   "tracked_at": "2026-12-09T00:25:50Z",
   "days": 0,
   "meta_live": 0,
-  "google_live": 0,
+  "google_live": 17,
   "meta_new7": 0,
   "google_new7": 0,
   "meta": 0,
@@ -106,7 +106,7 @@
   "tracked_at": "2026-12-09T00:22:10Z",
   "days": 10,
   "meta_live": 0,
-  "google_live": 0,
+  "google_live": 40,
   "meta_new7": 0,
   "google_new7": 0,
   "meta": 8,
@@ -209,12 +209,12 @@
   "tracked_at": "2026-12-09T00:15:55Z",
   "days": 0,
   "meta_live": 45,
-  "google_live": 6,
+  "google_live": 14,
   "meta_new7": 45,
-  "google_new7": 6,
+  "google_new7": 14,
   "meta": 45,
   "meta_total": 72,
-  "google": 6
+  "google": 14
  },
  {
   "pkg": "com.nexon.overgeared",
@@ -1218,12 +1218,12 @@
   "tracked_at": "2026-12-03T00:18:01Z",
   "days": 0,
   "meta_live": 0,
-  "google_live": 39,
+  "google_live": 41,
   "meta_new7": 0,
-  "google_new7": 25,
+  "google_new7": 9,
   "meta": 0,
   "meta_total": 0,
-  "google": 41
+  "google": 46
  },
  {
   "pkg": "com.highbrow.games.dvo",
