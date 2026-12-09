@@ -209,12 +209,12 @@
   "tracked_at": "2026-12-09T00:15:55Z",
   "days": 0,
   "meta_live": 45,
-  "google_live": 14,
+  "google_live": 19,
   "meta_new7": 45,
-  "google_new7": 14,
+  "google_new7": 19,
   "meta": 45,
   "meta_total": 72,
-  "google": 14
+  "google": 19
  },
  {
   "pkg": "com.nexon.overgeared",
