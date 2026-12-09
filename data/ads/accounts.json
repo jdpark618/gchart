@@ -837,12 +837,13 @@
    ],
    "domains": [],
    "candidates": 0,
-   "previews": 0,
-   "failed": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-02T00:19:41Z"
+  "rematched_at": "2026-12-09T00:23:55Z"
  },
  "com.noriworks.gm": {
   "meta_pages": [
@@ -1824,12 +1825,14 @@
     "MOCA"
    ],
    "domains": [],
-   "candidates": 8,
-   "previews": 0,
-   "failed": 0,
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
    "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-09T00:20:48Z"
  },
  "com.kakaogames.odin": {
   "meta_pages": [],
@@ -2197,8 +2200,8 @@
   "google_log": {
    "meta": [
     "Cutie Sort: 고양이 분류 퍼즐:0",
-    "Cutie Sort:6991",
-    "CutieSort:6991",
+    "Cutie Sort:6817",
+    "CutieSort:6817",
     "고양이 분류 퍼즐:0",
     "고양이분류퍼즐:0",
     "Cutie Sort 고양이 분류 퍼즐:0",
@@ -2210,24 +2213,14 @@
     "LADANETA PTE. LTD."
    ],
    "domains": [],
-   "candidates": 1,
-   "error": "소재 미리보기 2건 중 2건 실패 (일시 차단일 수 있음)",
-   "previews": 2,
-   "failed": 2,
-   "checked": [
-    {
-     "name": "LADANETA PTE. LTD.",
-     "region": "SG",
-     "from": "이름 'LADANETA'",
-     "recent": 2,
-     "previews": 2,
-     "failed": 2,
-     "hit": false
-    }
-   ]
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-02T00:17:48Z"
+  "rematched_at": "2026-12-09T00:18:57Z"
  },
  "com.dreamgames.royalkingdom": {
   "meta_pages": [],
@@ -3869,5 +3862,109 @@
    ]
   },
   "ver": 2
+ },
+ "com.krlqs.google": {
+  "meta_pages": [
+   "1387216461144738"
+  ],
+  "google": [
+   {
+    "id": "AR12738555009147338753",
+    "name": "EFUN COMPANY LIMITED",
+    "by": "이름 'Efun' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6821798238",
+  "meta_by": "검색어 '드래곤W: 금기의 마법' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-09T00:15:55Z",
+  "google_log": {
+   "meta": [
+    "드래곤W: 금기의 마법:72"
+   ],
+   "names": [
+    "Efun",
+    "Efun Company",
+    "EFUN COMPANY LIMITED",
+    "Efun Mobile",
+    "Efun Mobile Company Limited",
+    "드래곤W: 금기의 마법"
+   ],
+   "domains": [],
+   "candidates": 8,
+   "previews": 58,
+   "failed": 9,
+   "checked": [
+    {
+     "name": "EFUN COMPANY LIMITED",
+     "region": "HK",
+     "from": "이름 'Efun'",
+     "recent": 381,
+     "previews": 10,
+     "failed": 1,
+     "hit": true
+    },
+    {
+     "name": "EFUN COMPANY LIMITED",
+     "region": "HK",
+     "from": "이름 'Efun'",
+     "recent": 48,
+     "previews": 48,
+     "failed": 8,
+     "hit": false
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.grandgames.magicsort": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-09T00:20:19Z",
+  "google_log": {
+   "meta": [
+    "매직 정렬! (Magic Sort !):0",
+    "매직 정렬!:0",
+    "매직정렬!:0",
+    "Grand Games A.Ş.:50001"
+   ],
+   "names": [
+    "Grand Games A.Ş",
+    "Grand Games A.Ş.",
+    "GRAND GAMES OYUN VE YAZILIM ANONIM SIRKETI"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
+   "checked": []
+  }
+ },
+ "com.nexon.nsc.maplem": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "1133463693",
+  "meta_by": "",
+  "matched_at": "2026-12-09T00:27:24Z",
+  "google_log": {
+   "meta": [
+    "메이플스토리M:13",
+    "NEXON Company:523"
+   ],
+   "names": [
+    "NEXON",
+    "NEXON Company",
+    "Nexon Korea",
+    "Nexon Korea Corporation"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
+   "checked": []
+  }
  }
 }

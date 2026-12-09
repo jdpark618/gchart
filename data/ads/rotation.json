@@ -1,5 +1,4 @@
 {
- "day": "2026-12-09",
  "top5": {
   "com.sesisoft.cheonsangbim2.google": {
    "name": "천상비M2",
@@ -98,6 +97,89 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-09",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-09",
+ "rotation": {
+  "com.krlqs.google": {
+   "name": "드래곤W: 금기의 마법",
+   "pkg": "com.krlqs.google",
+   "publisher": "Efun Company",
+   "ranks": {},
+   "date": "2026-12-09",
+   "chart": "popular"
+  },
+  "com.CircleGames.TidyRoom": {
+   "name": "방 정리하기!",
+   "pkg": "com.CircleGames.TidyRoom",
+   "publisher": "Circle Games Teknoloji A.Ş.",
+   "ranks": {},
+   "date": "2026-12-09",
+   "chart": "popular"
+  },
+  "sort.casual.color.cat.puzzle.match": {
+   "name": "Cutie Sort: 고양이 분류 퍼즐",
+   "pkg": "sort.casual.color.cat.puzzle.match",
+   "publisher": "Ladaneta Games",
+   "ranks": {},
+   "date": "2026-12-09",
+   "chart": "popular"
+  },
+  "com.grandgames.magicsort": {
+   "name": "매직 정렬!  (Magic Sort !)",
+   "pkg": "com.grandgames.magicsort",
+   "publisher": "Grand Games A.Ş.",
+   "ranks": {},
+   "date": "2026-12-09",
+   "chart": "popular"
+  },
+  "com.noriworks.kg": {
+   "name": "국민 고스톱",
+   "pkg": "com.noriworks.kg",
+   "publisher": "Noriworks",
+   "ranks": {},
+   "date": "2026-12-09",
+   "chart": "popular"
+  },
+  "com.nexon.ma": {
+   "name": "메이플 키우기",
+   "pkg": "com.nexon.ma",
+   "publisher": "NEXON Company",
+   "ranks": {},
+   "date": "2026-12-09",
+   "chart": "sales"
+  },
+  "com.lycq.kr.and": {
+   "name": "미르의 전설2: 레볼루션",
+   "pkg": "com.lycq.kr.and",
+   "publisher": "Xsoga Game",
+   "ranks": {},
+   "date": "2026-12-09",
+   "chart": "sales"
+  },
+  "com.dreamgames.royalkingdom": {
+   "name": "로얄 킹덤 (Royal Kingdom)",
+   "pkg": "com.dreamgames.royalkingdom",
+   "publisher": "Dream Games, Ltd.",
+   "ranks": {},
+   "date": "2026-12-09",
+   "chart": "sales"
+  },
+  "com.nexon.nsc.maplem": {
+   "name": "메이플스토리M",
+   "pkg": "com.nexon.nsc.maplem",
+   "publisher": "NEXON Company",
+   "ranks": {},
+   "date": "2026-12-09",
+   "chart": "sales"
+  },
+  "com.gamedots.seasideescape": {
+   "name": "씨사이드 익스케이프: 합성 & 스토리 게임",
+   "pkg": "com.gamedots.seasideescape",
+   "publisher": "Microfun Limited",
+   "ranks": {},
    "date": "2026-12-09",
    "chart": "sales"
   }
