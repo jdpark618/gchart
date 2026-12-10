@@ -15,7 +15,7 @@
 "ss:ananta-20270115": "https://wraybnpceumksrsjqfuh.supabase.co/storage/v1/object/public/game-images/game-ananta-20270115.webp",
 "ss:sol-enchant-server-infinity-20261202": "https://wraybnpceumksrsjqfuh.supabase.co/storage/v1/object/public/game-images/game-sol-enchant-episode01-genesis-20260826.webp",
 "ss:honkai-nexus-anima-2026": "https://wraybnpceumksrsjqfuh.supabase.co/storage/v1/object/public/game-images/game-honkai-nexus-anima-2026.webp",
-"ss:dark-eden-r-playworks-2026": "https://upload3.inven.co.kr/upload/2026/10/23/data/i1980222451072833.png",
+"ss:dark-eden-r-playworks-2026": "https://wraybnpceumksrsjqfuh.supabase.co/storage/v1/object/public/game-images/game-dark-eden-r-playworks-2026.webp",
 "ss:lineage-m-q3-reboot-server-2026": "https://wraybnpceumksrsjqfuh.supabase.co/storage/v1/object/public/game-images/game-lineage-m-q3-reboot-server-2026.webp",
 "ss:lineage-w-5th-anniversary-ashur-20261104": "https://wraybnpceumksrsjqfuh.supabase.co/storage/v1/object/public/game-images/game-lineage-w-magsa-renewal-20260924.webp",
 "ss:raven2-server-maha-20261118": "https://wraybnpceumksrsjqfuh.supabase.co/storage/v1/object/public/game-images/game-raven2-server-zero-20260527.webp",
@@ -30,5 +30,6 @@
 "iv:1006": "https://upload3.inven.co.kr/upload/2026/11/20/data/i1775709586808861.jpg",
 "iv:1007": "https://upload3.inven.co.kr/upload/2026/11/20/data/i1290385969341972.jpg",
 "iv:1008": "https://upload3.inven.co.kr/upload/2026/11/20/data/i1539913702365263.jpg",
-"ss:architect-hyper-boost-server-20261209": "https://wraybnpceumksrsjqfuh.supabase.co/storage/v1/object/public/game-images/game-architect-twisted-paradise-part1-20260701.webp"
+"ss:architect-hyper-boost-server-20261209": "https://wraybnpceumksrsjqfuh.supabase.co/storage/v1/object/public/game-images/game-architect-twisted-paradise-part1-20260701.webp",
+"iv:1010": "https://upload3.inven.co.kr/upload/2026/12/08/data/i1325540618986668.jpg"
 }
