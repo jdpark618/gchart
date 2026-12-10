@@ -14,12 +14,12 @@
   "tracked_at": "2026-12-10T00:23:32Z",
   "days": 0,
   "meta_live": 0,
-  "google_live": 78,
+  "google_live": 81,
   "meta_new7": 0,
   "google_new7": 0,
   "meta": 0,
   "meta_total": 0,
-  "google": 193
+  "google": 194
  },
  {
   "pkg": "com.percent.aos.cooptd",
@@ -1355,12 +1355,12 @@
   "tracked_at": "2026-12-03T00:18:01Z",
   "days": 0,
   "meta_live": 0,
-  "google_live": 41,
+  "google_live": 40,
   "meta_new7": 0,
-  "google_new7": 9,
+  "google_new7": 10,
   "meta": 0,
   "meta_total": 0,
-  "google": 46
+  "google": 48
  },
  {
   "pkg": "com.highbrow.games.dvo",
