@@ -1,4 +1,5 @@
 {
+ "day": "2026-12-10",
  "top5": {
   "com.sesisoft.cheonsangbim2.google": {
    "name": "천상비M2",
@@ -7,17 +8,27 @@
    "ranks": {
     "popular": 1
    },
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "chart": "popular"
   },
-  "com.moayong.google": {
-   "name": "모아용: SSS급 영웅 지급 중!",
-   "pkg": "com.moayong.google",
-   "publisher": "엔트릴게임즈",
+  "com.zozicgames.kingswordidle": {
+   "name": "왕검 키우기 : 방치형 RPG",
+   "pkg": "com.zozicgames.kingswordidle",
+   "publisher": "Zozic Games Inc.",
    "ranks": {
     "popular": 2
    },
-   "date": "2026-12-09",
+   "date": "2026-12-10",
+   "chart": "popular"
+  },
+  "com.mobirix.hamdoku": {
+   "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
+   "pkg": "com.mobirix.hamdoku",
+   "publisher": "mobirix",
+   "ranks": {
+    "popular": 3
+   },
+   "date": "2026-12-10",
    "chart": "popular"
   },
   "com.nebula.rotaterings": {
@@ -25,19 +36,9 @@
    "pkg": "com.nebula.rotaterings",
    "publisher": "Nebula  Studio",
    "ranks": {
-    "popular": 3
-   },
-   "date": "2026-12-09",
-   "chart": "popular"
-  },
-  "com.gamespark.topking.gp": {
-   "name": "탑 로드",
-   "pkg": "com.gamespark.topking.gp",
-   "publisher": "GAME SPARK PTE. LTD.",
-   "ranks": {
     "popular": 4
    },
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "chart": "popular"
   },
   "com.noriworks.gm": {
@@ -47,7 +48,7 @@
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "chart": "popular"
   },
   "com.kakaogames.dokkaebi": {
@@ -57,17 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-09",
-   "chart": "sales"
-  },
-  "com.ncsoft.lineagem19": {
-   "name": "리니지M",
-   "pkg": "com.ncsoft.lineagem19",
-   "publisher": "NC Corporation",
-   "ranks": {
-    "sales": 2
-   },
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "chart": "sales"
   },
   "com.com2us.es.android.google.kr.normal": {
@@ -75,19 +66,19 @@
    "pkg": "com.com2us.es.android.google.kr.normal",
    "publisher": "Com2uS",
    "ranks": {
-    "sales": 3
+    "sales": 2
    },
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "chart": "sales"
   },
-  "com.HoYoverse.Nap": {
-   "name": "젠레스 존 제로",
-   "pkg": "com.HoYoverse.Nap",
-   "publisher": "COGNOSPHERE PTE. LTD.",
+  "com.ncsoft.lineagem19": {
+   "name": "리니지M",
+   "pkg": "com.ncsoft.lineagem19",
+   "publisher": "NC Corporation",
    "ranks": {
-    "sales": 4
+    "sales": 3
    },
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "chart": "sales"
   },
   "com.nexon.overgeared": {
@@ -95,92 +86,19 @@
    "pkg": "com.nexon.overgeared",
    "publisher": "NEXON Company",
    "ranks": {
+    "sales": 4
+   },
+   "date": "2026-12-10",
+   "chart": "sales"
+  },
+  "com.gof.global": {
+   "name": "WOS: 화이트아웃 서바이벌",
+   "pkg": "com.gof.global",
+   "publisher": "Century Games PTE. LTD.",
+   "ranks": {
     "sales": 5
    },
-   "date": "2026-12-09",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-09",
- "rotation": {
-  "com.krlqs.google": {
-   "name": "드래곤W: 금기의 마법",
-   "pkg": "com.krlqs.google",
-   "publisher": "Efun Company",
-   "ranks": {},
-   "date": "2026-12-09",
-   "chart": "popular"
-  },
-  "com.CircleGames.TidyRoom": {
-   "name": "방 정리하기!",
-   "pkg": "com.CircleGames.TidyRoom",
-   "publisher": "Circle Games Teknoloji A.Ş.",
-   "ranks": {},
-   "date": "2026-12-09",
-   "chart": "popular"
-  },
-  "sort.casual.color.cat.puzzle.match": {
-   "name": "Cutie Sort: 고양이 분류 퍼즐",
-   "pkg": "sort.casual.color.cat.puzzle.match",
-   "publisher": "Ladaneta Games",
-   "ranks": {},
-   "date": "2026-12-09",
-   "chart": "popular"
-  },
-  "com.grandgames.magicsort": {
-   "name": "매직 정렬!  (Magic Sort !)",
-   "pkg": "com.grandgames.magicsort",
-   "publisher": "Grand Games A.Ş.",
-   "ranks": {},
-   "date": "2026-12-09",
-   "chart": "popular"
-  },
-  "com.noriworks.kg": {
-   "name": "국민 고스톱",
-   "pkg": "com.noriworks.kg",
-   "publisher": "Noriworks",
-   "ranks": {},
-   "date": "2026-12-09",
-   "chart": "popular"
-  },
-  "com.nexon.ma": {
-   "name": "메이플 키우기",
-   "pkg": "com.nexon.ma",
-   "publisher": "NEXON Company",
-   "ranks": {},
-   "date": "2026-12-09",
-   "chart": "sales"
-  },
-  "com.lycq.kr.and": {
-   "name": "미르의 전설2: 레볼루션",
-   "pkg": "com.lycq.kr.and",
-   "publisher": "Xsoga Game",
-   "ranks": {},
-   "date": "2026-12-09",
-   "chart": "sales"
-  },
-  "com.dreamgames.royalkingdom": {
-   "name": "로얄 킹덤 (Royal Kingdom)",
-   "pkg": "com.dreamgames.royalkingdom",
-   "publisher": "Dream Games, Ltd.",
-   "ranks": {},
-   "date": "2026-12-09",
-   "chart": "sales"
-  },
-  "com.nexon.nsc.maplem": {
-   "name": "메이플스토리M",
-   "pkg": "com.nexon.nsc.maplem",
-   "publisher": "NEXON Company",
-   "ranks": {},
-   "date": "2026-12-09",
-   "chart": "sales"
-  },
-  "com.gamedots.seasideescape": {
-   "name": "씨사이드 익스케이프: 합성 & 스토리 게임",
-   "pkg": "com.gamedots.seasideescape",
-   "publisher": "Microfun Limited",
-   "ranks": {},
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "chart": "sales"
   }
  }

@@ -3966,5 +3966,49 @@
    "failed": null,
    "checked": []
   }
+ },
+ "com.zozicgames.kingswordidle": {
+  "meta_pages": [
+   "1305307196009868"
+  ],
+  "google": [
+   {
+    "id": "AR10997188633840058369",
+    "name": "주식회사 조직게임즈",
+    "by": "이름 '조직게임즈' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6779879945",
+  "meta_by": "검색어 '왕검 키우기' → 광고 링크의 iOS 앱 ID",
+  "matched_at": "2026-12-10T00:10:53Z",
+  "google_log": {
+   "meta": [
+    "왕검 키우기 : 방치형 RPG:0",
+    "왕검 키우기:83"
+   ],
+   "names": [
+    "Zozic Games",
+    "Zozic Games Inc.",
+    "조직게임즈",
+    "주식회사 조직게임즈",
+    "왕검 키우기"
+   ],
+   "domains": [],
+   "candidates": 1,
+   "previews": 10,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "주식회사 조직게임즈",
+     "region": "KR",
+     "from": "이름 '조직게임즈'",
+     "recent": 13,
+     "previews": 10,
+     "failed": 0,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2
  }
 }
