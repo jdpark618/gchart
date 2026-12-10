@@ -1,5 +1,181 @@
 [
  {
+  "pkg": "com.playrix.gardenscapes",
+  "name": "꿈의 정원 (Gardenscapes)",
+  "publisher": "Playrix",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Playrix"
+  ],
+  "tracked_at": "2026-12-10T00:23:32Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 78,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 193
+ },
+ {
+  "pkg": "com.percent.aos.cooptd",
+  "name": "협타디: 협동 타워 디펜스",
+  "publisher": "Supermagic",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Coop TD",
+   "Coop-TD",
+   "슈퍼매직 주식회사"
+  ],
+  "tracked_at": "2026-12-10T00:22:52Z",
+  "days": 0,
+  "meta_live": 80,
+  "google_live": 11,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 154,
+  "meta_total": 500,
+  "google": 22
+ },
+ {
+  "pkg": "com.nhnent.pokerclassic",
+  "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
+  "publisher": "NHN Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-10T00:22:41Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.percent.aos.luckydefense",
+  "name": "운빨존많겜",
+  "publisher": "111%",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-11-26",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "111퍼센트 주식회사"
+  ],
+  "tracked_at": "2026-12-10T00:22:15Z",
+  "days": 3,
+  "meta_live": 0,
+  "google_live": 9,
+  "meta_new7": 0,
+  "google_new7": 1,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 17
+ },
+ {
+  "pkg": "com.proximabeta.nikke",
+  "name": "승리의 여신: 니케",
+  "publisher": "Level Infinite",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-11-26",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-10T00:20:13Z",
+  "days": 18,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 59,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "find.tidy.house.sort.puzzle.game",
+  "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
+  "publisher": "Shycheese",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-10T00:19:52Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.mocacorp.sudoku",
+  "name": "스도쿠",
+  "publisher": "Moca",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Easybrain Ltd"
+  ],
+  "tracked_at": "2026-12-10T00:19:23Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 2
+ },
+ {
+  "pkg": "com.superpixel.undyinghero",
+  "name": "불사용사 키우기 : 신규 서버 오픈!",
+  "publisher": "SUPERBOX Inc",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "(주)슈퍼박스"
+  ],
+  "tracked_at": "2026-12-10T00:18:19Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 9,
+  "meta_new7": 0,
+  "google_new7": 1,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 13
+ },
+ {
   "pkg": "com.gof.global",
   "name": "WOS: 화이트아웃 서바이벌",
   "publisher": "Century Games PTE. LTD.",
@@ -1165,72 +1341,6 @@
   "google": 53
  },
  {
-  "pkg": "com.proximabeta.nikke",
-  "name": "승리의 여신: 니케",
-  "publisher": "Level Infinite",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-26",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-03T00:22:05Z",
-  "days": 18,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 59,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.percent.aos.luckydefense",
-  "name": "운빨존많겜",
-  "publisher": "111%",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-11-26",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "111퍼센트 주식회사"
-  ],
-  "tracked_at": "2026-12-03T00:21:39Z",
-  "days": 3,
-  "meta_live": 0,
-  "google_live": 8,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 16
- },
- {
-  "pkg": "com.nhnent.pokerclassic",
-  "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
-  "publisher": "NHN Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-03T00:20:12Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
   "pkg": "com.fc.electronic.repair.shop.simulator",
   "name": "코지 리페어: 힐링 수리점",
   "publisher": "FALCON GAMES",
@@ -1274,28 +1384,6 @@
   "meta": 69,
   "meta_total": 69,
   "google": 67
- },
- {
-  "pkg": "com.mocacorp.sudoku",
-  "name": "스도쿠",
-  "publisher": "Moca",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Easybrain Ltd"
-  ],
-  "tracked_at": "2026-12-03T00:16:46Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 2
  },
  {
   "pkg": "com.newleapsoft.zszz.g",
@@ -1386,30 +1474,6 @@
   "meta": 30,
   "meta_total": 30,
   "google": 1
- },
- {
-  "pkg": "com.percent.aos.cooptd",
-  "name": "협타디: 협동 타워 디펜스",
-  "publisher": "Supermagic",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Coop TD",
-   "Coop-TD",
-   "슈퍼매직 주식회사"
-  ],
-  "tracked_at": "2026-12-01T00:16:47Z",
-  "days": 0,
-  "meta_live": 82,
-  "google_live": 8,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 139,
-  "meta_total": 492,
-  "google": 19
  },
  {
   "pkg": "com.davestudio.mika",
@@ -1750,28 +1814,6 @@
   "meta": 35,
   "meta_total": 35,
   "google": 12
- },
- {
-  "pkg": "com.playrix.gardenscapes",
-  "name": "꿈의 정원 (Gardenscapes)",
-  "publisher": "Playrix",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Playrix"
-  ],
-  "tracked_at": "2026-11-24T16:14:56Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 94,
-  "meta_new7": 0,
-  "google_new7": 2,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 177
  },
  {
   "pkg": "com.mainquest.sgidle",

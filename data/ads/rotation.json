@@ -1,5 +1,4 @@
 {
- "day": "2026-12-10",
  "top5": {
   "com.sesisoft.cheonsangbim2.google": {
    "name": "천상비M2",
@@ -98,6 +97,73 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-10",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-10",
+ "rotation": {
+  "com.superpixel.undyinghero": {
+   "name": "불사용사 키우기 : 신규 서버 오픈!",
+   "pkg": "com.superpixel.undyinghero",
+   "publisher": "SUPERBOX Inc",
+   "ranks": {},
+   "date": "2026-12-10",
+   "chart": "popular"
+  },
+  "com.mocacorp.sudoku": {
+   "name": "스도쿠",
+   "pkg": "com.mocacorp.sudoku",
+   "publisher": "Moca",
+   "ranks": {},
+   "date": "2026-12-10",
+   "chart": "popular"
+  },
+  "find.tidy.house.sort.puzzle.game": {
+   "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
+   "pkg": "find.tidy.house.sort.puzzle.game",
+   "publisher": "Shycheese",
+   "ranks": {},
+   "date": "2026-12-10",
+   "chart": "popular"
+  },
+  "com.proximabeta.nikke": {
+   "name": "승리의 여신: 니케",
+   "pkg": "com.proximabeta.nikke",
+   "publisher": "Level Infinite",
+   "ranks": {},
+   "date": "2026-12-10",
+   "chart": "sales"
+  },
+  "com.percent.aos.luckydefense": {
+   "name": "운빨존많겜",
+   "pkg": "com.percent.aos.luckydefense",
+   "publisher": "111%",
+   "ranks": {},
+   "date": "2026-12-10",
+   "chart": "sales"
+  },
+  "com.nhnent.pokerclassic": {
+   "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
+   "pkg": "com.nhnent.pokerclassic",
+   "publisher": "NHN Corp.",
+   "ranks": {},
+   "date": "2026-12-10",
+   "chart": "sales"
+  },
+  "com.percent.aos.cooptd": {
+   "name": "협타디: 협동 타워 디펜스",
+   "pkg": "com.percent.aos.cooptd",
+   "publisher": "Supermagic",
+   "ranks": {},
+   "date": "2026-12-10",
+   "chart": "sales"
+  },
+  "com.playrix.gardenscapes": {
+   "name": "꿈의 정원 (Gardenscapes)",
+   "pkg": "com.playrix.gardenscapes",
+   "publisher": "Playrix",
+   "ranks": {},
    "date": "2026-12-10",
    "chart": "sales"
   }

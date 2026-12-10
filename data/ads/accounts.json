@@ -7,7 +7,7 @@
   "ios": "1585915174",
   "meta_by": "검색어 '승리의 여신: 니케' → 광고 링크의 iOS 앱 ID",
   "matched_at": "2026-11-06T01:40:59Z",
-  "rematched_at": "2026-11-21T23:41:23Z",
+  "rematched_at": "2026-12-10T00:20:13Z",
   "google_log": {
    "meta": [],
    "names": [
@@ -20,26 +20,26 @@
     "nikke-kr.com"
    ],
    "candidates": 11,
-   "error": "소재 미리보기 242건 중 118건 실패 (일시 차단일 수 있음)",
-   "previews": 242,
-   "failed": 118,
+   "error": "소재 미리보기 243건 중 106건 실패 (일시 차단일 수 있음)",
+   "previews": 243,
+   "failed": 106,
    "checked": [
     {
      "name": "Proxima Beta Pte. Limited",
      "region": "SG",
      "from": "이름 'PROXIMA BETA'",
-     "recent": 236,
-     "previews": 189,
-     "failed": 111,
+     "recent": 241,
+     "previews": 197,
+     "failed": 60,
      "hit": false
     },
     {
      "name": "PROXIMA BETA PTE. LIMITED",
      "region": "SG",
      "from": "이름 'PROXIMA BETA'",
-     "recent": 48,
-     "previews": 48,
-     "failed": 2,
+     "recent": 41,
+     "previews": 41,
+     "failed": 41,
      "hit": false
     },
     {
@@ -1000,9 +1000,9 @@
   "matched_at": "2026-11-19T00:58:14Z",
   "google_log": {
    "meta": [
-    "스도쿠:231",
+    "스도쿠:211",
     "스도쿠 - 클래식 로직 퍼즐 게임:0",
-    "Moca:33022"
+    "Moca:32474"
    ],
    "names": [
     "Moca",
@@ -1016,7 +1016,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-11-26T10:14:51Z"
+  "rematched_at": "2026-12-10T00:19:23Z"
  },
  "com.mergegames.gossipharbor": {
   "meta_pages": [],
@@ -1515,7 +1515,7 @@
   "matched_at": "2026-11-21T00:31:52Z",
   "google_log": {
    "meta": [
-    "운빨존많겜:1",
+    "운빨존많겜:4",
     "111%:50001"
    ],
    "names": [
@@ -1531,7 +1531,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-03T00:21:39Z"
+  "rematched_at": "2026-12-10T00:22:15Z"
  },
  "com.dragonheart.spearknightrpg2": {
   "meta_pages": [
@@ -4008,6 +4008,73 @@
      "hit": true
     }
    ]
+  },
+  "ver": 2
+ },
+ "com.superpixel.undyinghero": {
+  "meta_pages": [],
+  "google": [
+   {
+    "id": "AR10576281512414543873",
+    "name": "(주)슈퍼박스",
+    "by": "이름 '슈퍼박스' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6758293735",
+  "meta_by": "",
+  "matched_at": "2026-12-10T00:18:19Z",
+  "google_log": {
+   "meta": [
+    "불사용사 키우기 : 신규 서버 오픈!:0",
+    "불사용사 키우기:0",
+    "불사용사키우기:0",
+    "신규 서버 오픈!:85",
+    "신규서버오픈!:2",
+    "불사용사 키우기 신규 서버 오픈!:0",
+    "SUPERBOX Inc:0"
+   ],
+   "names": [
+    "SUPERBOX",
+    "SUPERBOX Inc",
+    "슈퍼박스",
+    "SUPERBOX. Inc"
+   ],
+   "domains": [],
+   "candidates": 2,
+   "previews": 10,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "(주)슈퍼박스",
+     "region": "KR",
+     "from": "이름 '슈퍼박스'",
+     "recent": 36,
+     "previews": 10,
+     "failed": 0,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "find.tidy.house.sort.puzzle.game": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-10T00:19:52Z",
+  "google_log": {
+   "meta": [],
+   "names": [
+    "Shycheese",
+    "SUPLIFE",
+    "SUPLIFE PTE. LTD."
+   ],
+   "domains": [],
+   "candidates": 0,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
   },
   "ver": 2
  }
