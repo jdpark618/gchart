@@ -2277,18 +2277,14 @@
   "meta_by": "검색어 '열혈강호: 넥스트' → 광고 링크의 Play 패키지",
   "matched_at": "2026-11-24T16:14:09Z",
   "google_log": {
-   "meta": [
-    "열혈강호: 넥스트:24"
-   ],
+   "meta": [],
    "names": [
     "Kingnet Technology",
     "Kingnet Technology Limited",
     "Kingnet Technology (HK)",
     "Kingnet Technology (HK) Limited",
     "HONGKONG FAME CHAMPION TRADING CO",
-    "HONGKONG FAME CHAMPION TRADING CO., LIMITED",
-    "열혈강호: 넥스트",
-    "열혈강호: NEXT"
+    "HONGKONG FAME CHAMPION TRADING CO., LIMITED"
    ],
    "domains": [],
    "candidates": 0,
@@ -2296,7 +2292,8 @@
    "failed": 0,
    "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-11T00:16:27Z"
  },
  "com.playrix.gardenscapes": {
   "meta_pages": [],
@@ -2794,41 +2791,63 @@
   "meta_pages": [
    "1309780722223004"
   ],
-  "google": [],
+  "google": [
+   {
+    "id": "AR10689762244956258305",
+    "name": "주식회사 게임듀오",
+    "by": "이름 '게임듀오' → 소재에 패키지/iOS ID"
+   }
+  ],
   "ios": "6802933822",
   "meta_by": "검색어 '일랜시아 모바일' → 광고 링크의 Play 패키지",
   "matched_at": "2026-11-27T00:17:27Z",
   "google_log": {
-   "meta": [
-    "일랜시아 모바일:45"
-   ],
+   "meta": [],
    "names": [
     "Gameduo",
     "게임듀오",
     "주식회사 게임듀오",
     "Game Duo",
-    "Game Duo Co.,Ltd.",
-    "Elancia Mobile"
+    "Game Duo Co.,Ltd."
    ],
    "domains": [
     "gameduo.net"
    ],
    "candidates": 3,
-   "previews": 302,
+   "previews": 38,
    "failed": 0,
    "checked": [
     {
      "name": "주식회사 게임듀오",
      "region": "KR",
      "from": "이름 '게임듀오'",
-     "recent": 619,
-     "previews": 302,
+     "recent": 735,
+     "previews": 29,
+     "failed": 0,
+     "hit": true
+    },
+    {
+     "name": "주식회사 게임듀오",
+     "region": "KR",
+     "from": "이름 '게임듀오'",
+     "recent": 8,
+     "previews": 8,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "Game Duo Co., Ltd.",
+     "region": "KR",
+     "from": "이름 'Game Duo Co.,Ltd.'",
+     "recent": 1,
+     "previews": 1,
      "failed": 0,
      "hit": false
     }
    ]
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-11T00:12:34Z"
  },
  "com.phs.global": {
   "meta_pages": [],
@@ -2841,10 +2860,10 @@
     "라스트 어사일럼: 페스트:0",
     "라스트 어사일럼:0",
     "라스트어사일럼:0",
-    "페스트:353",
+    "페스트:352",
     "라스트 어사일럼 페스트:0",
     "라스트어사일럼페스트:0",
-    "37GAMES GLOBAL:3321"
+    "37GAMES GLOBAL:3222"
    ],
    "names": [
     "37GAMES GLOBAL",
@@ -2859,7 +2878,8 @@
    "failed": 0,
    "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-11T00:17:52Z"
  },
  "com.com2us.futurecpb.android.google.global.normal": {
   "meta_pages": [],

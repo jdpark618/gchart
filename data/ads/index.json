@@ -1,5 +1,142 @@
 [
  {
+  "pkg": "com.phs.global",
+  "name": "라스트 어사일럼: 페스트",
+  "publisher": "37GAMES GLOBAL",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-11T00:17:52Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.rxjhglkr.gp",
+  "name": "열혈강호: 넥스트",
+  "publisher": "Kingnet Technology Limited",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "열혈강호: NEXT",
+   "열혈강호: 넥스트"
+  ],
+  "tracked_at": "2026-12-11T00:16:27Z",
+  "days": 0,
+  "meta_live": 48,
+  "google_live": 0,
+  "meta_new7": 26,
+  "google_new7": 0,
+  "meta": 137,
+  "meta_total": 80,
+  "google": 0
+ },
+ {
+  "pkg": "com.run.tower.defense",
+  "name": "킹샷:Kingshot",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-11-27",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD.",
+   "Kingshot"
+  ],
+  "tracked_at": "2026-12-11T00:15:45Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 42,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 31,
+  "meta_total": 5101,
+  "google": 51
+ },
+ {
+  "pkg": "com.dreamgames.royalmatch",
+  "name": "로얄 매치 Royal Match",
+  "publisher": "Dream Games, Ltd.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Dream Games Publishing Ltd"
+  ],
+  "tracked_at": "2026-12-11T00:15:29Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 35,
+  "meta_new7": 0,
+  "google_new7": 2,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 50
+ },
+ {
+  "pkg": "net.gameduo.el",
+  "name": "일랜시아 모바일",
+  "publisher": "Gameduo",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "Elancia Mobile",
+   "주식회사 게임듀오"
+  ],
+  "tracked_at": "2026-12-11T00:12:34Z",
+  "days": 0,
+  "meta_live": 32,
+  "google_live": 17,
+  "meta_new7": 32,
+  "google_new7": 1,
+  "meta": 103,
+  "meta_total": 119,
+  "google": 43
+ },
+ {
+  "pkg": "com.roblox.client",
+  "name": "로블록스 (Roblox)",
+  "publisher": "Roblox Corporation",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "ROBLOX Corporation"
+  ],
+  "tracked_at": "2026-12-11T00:12:15Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 29,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 50
+ },
+ {
   "pkg": "com.mergegames.gossipharbor",
   "name": "가십하버: 합성 & 스토리 게임",
   "publisher": "Microfun Limited",
@@ -1248,98 +1385,6 @@
   "google": 17
  },
  {
-  "pkg": "com.dreamgames.royalmatch",
-  "name": "로얄 매치 Royal Match",
-  "publisher": "Dream Games, Ltd.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Dream Games Publishing Ltd"
-  ],
-  "tracked_at": "2026-12-04T00:16:27Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 32,
-  "meta_new7": 0,
-  "google_new7": 4,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 47
- },
- {
-  "pkg": "com.run.tower.defense",
-  "name": "킹샷:Kingshot",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-27",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD.",
-   "Kingshot"
-  ],
-  "tracked_at": "2026-12-04T00:15:51Z",
-  "days": 1,
-  "meta_live": 0,
-  "google_live": 38,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 30,
-  "meta_total": 5142,
-  "google": 47
- },
- {
-  "pkg": "com.roblox.client",
-  "name": "로블록스 (Roblox)",
-  "publisher": "Roblox Corporation",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "ROBLOX Corporation"
-  ],
-  "tracked_at": "2026-12-04T00:15:21Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 15,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 36
- },
- {
-  "pkg": "net.gameduo.el",
-  "name": "일랜시아 모바일",
-  "publisher": "Gameduo",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Elancia Mobile"
-  ],
-  "tracked_at": "2026-12-04T00:14:52Z",
-  "days": 0,
-  "meta_live": 38,
-  "google_live": 0,
-  "meta_new7": 38,
-  "google_new7": 0,
-  "meta": 71,
-  "meta_total": 79,
-  "google": 0
- },
- {
   "pkg": "com.zjcs.android.kr",
   "name": "소드 x 스태프: 전생슬 콜라보",
   "publisher": "BOLTRAY GAMES",
@@ -1431,29 +1476,6 @@
   "google_new7": 0,
   "meta": 0,
   "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.rxjhglkr.gp",
-  "name": "열혈강호: 넥스트",
-  "publisher": "Kingnet Technology Limited",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "열혈강호: NEXT",
-   "열혈강호: 넥스트"
-  ],
-  "tracked_at": "2026-12-02T00:22:04Z",
-  "days": 0,
-  "meta_live": 54,
-  "google_live": 0,
-  "meta_new7": 25,
-  "google_new7": 0,
-  "meta": 99,
-  "meta_total": 84,
   "google": 0
  },
  {
@@ -1721,26 +1743,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 7
- },
- {
-  "pkg": "com.phs.global",
-  "name": "라스트 어사일럼: 페스트",
-  "publisher": "37GAMES GLOBAL",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-27T00:19:33Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "group.theorigin.themaxlevelreturner",
