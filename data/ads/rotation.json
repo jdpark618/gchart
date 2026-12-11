@@ -1,23 +1,34 @@
 {
+ "day": "2026-12-11",
  "top5": {
-  "com.sesisoft.cheonsangbim2.google": {
-   "name": "천상비M2",
-   "pkg": "com.sesisoft.cheonsangbim2.google",
-   "publisher": "Sesisoft",
-   "ranks": {
-    "popular": 1
-   },
-   "date": "2026-12-10",
-   "chart": "popular"
-  },
   "com.zozicgames.kingswordidle": {
    "name": "왕검 키우기 : 방치형 RPG",
    "pkg": "com.zozicgames.kingswordidle",
    "publisher": "Zozic Games Inc.",
    "ranks": {
+    "popular": 1
+   },
+   "date": "2026-12-11",
+   "chart": "popular"
+  },
+  "com.sesisoft.cheonsangbim2.google": {
+   "name": "천상비M2",
+   "pkg": "com.sesisoft.cheonsangbim2.google",
+   "publisher": "Sesisoft",
+   "ranks": {
     "popular": 2
    },
-   "date": "2026-12-10",
+   "date": "2026-12-11",
+   "chart": "popular"
+  },
+  "com.cookapps.roaddefense": {
+   "name": "매드덕스: 로그라이크 디펜스",
+   "pkg": "com.cookapps.roaddefense",
+   "publisher": "Purplecow games",
+   "ranks": {
+    "popular": 3
+   },
+   "date": "2026-12-11",
    "chart": "popular"
   },
   "com.mobirix.hamdoku": {
@@ -25,29 +36,19 @@
    "pkg": "com.mobirix.hamdoku",
    "publisher": "mobirix",
    "ranks": {
-    "popular": 3
-   },
-   "date": "2026-12-10",
-   "chart": "popular"
-  },
-  "com.nebula.rotaterings": {
-   "name": "로테이트 링스 (Rotate Rings)",
-   "pkg": "com.nebula.rotaterings",
-   "publisher": "Nebula  Studio",
-   "ranks": {
     "popular": 4
    },
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "chart": "popular"
   },
-  "com.noriworks.gm": {
-   "name": "고스톱M : 데이터 필요없는 맞고 게임",
-   "pkg": "com.noriworks.gm",
-   "publisher": "Noriworks",
+  "com.superpixel.undyinghero": {
+   "name": "불사용사 키우기 : 신규 서버 오픈!",
+   "pkg": "com.superpixel.undyinghero",
+   "publisher": "SUPERBOX Inc",
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "chart": "popular"
   },
   "com.kakaogames.dokkaebi": {
@@ -57,7 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "chart": "sales"
   },
   "com.com2us.es.android.google.kr.normal": {
@@ -67,7 +68,7 @@
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "chart": "sales"
   },
   "com.ncsoft.lineagem19": {
@@ -77,7 +78,7 @@
    "ranks": {
     "sales": 3
    },
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "chart": "sales"
   },
   "com.nexon.overgeared": {
@@ -87,84 +88,17 @@
    "ranks": {
     "sales": 4
    },
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "chart": "sales"
   },
-  "com.gof.global": {
-   "name": "WOS: 화이트아웃 서바이벌",
-   "pkg": "com.gof.global",
-   "publisher": "Century Games PTE. LTD.",
+  "com.mergegames.gossipharbor": {
+   "name": "가십하버: 합성 & 스토리 게임",
+   "pkg": "com.mergegames.gossipharbor",
+   "publisher": "Microfun Limited",
    "ranks": {
     "sales": 5
    },
-   "date": "2026-12-10",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-10",
- "rotation": {
-  "com.superpixel.undyinghero": {
-   "name": "불사용사 키우기 : 신규 서버 오픈!",
-   "pkg": "com.superpixel.undyinghero",
-   "publisher": "SUPERBOX Inc",
-   "ranks": {},
-   "date": "2026-12-10",
-   "chart": "popular"
-  },
-  "com.mocacorp.sudoku": {
-   "name": "스도쿠",
-   "pkg": "com.mocacorp.sudoku",
-   "publisher": "Moca",
-   "ranks": {},
-   "date": "2026-12-10",
-   "chart": "popular"
-  },
-  "find.tidy.house.sort.puzzle.game": {
-   "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
-   "pkg": "find.tidy.house.sort.puzzle.game",
-   "publisher": "Shycheese",
-   "ranks": {},
-   "date": "2026-12-10",
-   "chart": "popular"
-  },
-  "com.proximabeta.nikke": {
-   "name": "승리의 여신: 니케",
-   "pkg": "com.proximabeta.nikke",
-   "publisher": "Level Infinite",
-   "ranks": {},
-   "date": "2026-12-10",
-   "chart": "sales"
-  },
-  "com.percent.aos.luckydefense": {
-   "name": "운빨존많겜",
-   "pkg": "com.percent.aos.luckydefense",
-   "publisher": "111%",
-   "ranks": {},
-   "date": "2026-12-10",
-   "chart": "sales"
-  },
-  "com.nhnent.pokerclassic": {
-   "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
-   "pkg": "com.nhnent.pokerclassic",
-   "publisher": "NHN Corp.",
-   "ranks": {},
-   "date": "2026-12-10",
-   "chart": "sales"
-  },
-  "com.percent.aos.cooptd": {
-   "name": "협타디: 협동 타워 디펜스",
-   "pkg": "com.percent.aos.cooptd",
-   "publisher": "Supermagic",
-   "ranks": {},
-   "date": "2026-12-10",
-   "chart": "sales"
-  },
-  "com.playrix.gardenscapes": {
-   "name": "꿈의 정원 (Gardenscapes)",
-   "pkg": "com.playrix.gardenscapes",
-   "publisher": "Playrix",
-   "ranks": {},
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "chart": "sales"
   }
  }

@@ -1051,7 +1051,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-11-28T00:15:27Z"
+  "rematched_at": "2026-12-11T00:11:19Z"
  },
  "com.run.tower.defense": {
   "meta_pages": [
@@ -4075,6 +4075,61 @@
    "previews": 0,
    "failed": 0,
    "checked": []
+  },
+  "ver": 2
+ },
+ "com.cookapps.roaddefense": {
+  "meta_pages": [],
+  "google": [
+   {
+    "id": "AR00964283560259223553",
+    "name": "(주)쿡앱스",
+    "by": "도메인→이름 '쿡앱스' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-11T00:07:20Z",
+  "google_log": {
+   "meta": [
+    "매드덕스: 로그라이크 디펜스:0",
+    "매드덕스:0",
+    "로그라이크 디펜스:262",
+    "로그라이크디펜스:1",
+    "매드덕스 로그라이크 디펜스:0",
+    "매드덕스로그라이크디펜스:0",
+    "Purplecow games:0"
+   ],
+   "names": [
+    "Purplecow games",
+    "퍼플카우게임즈"
+   ],
+   "domains": [
+    "cookapps.com"
+   ],
+   "candidates": 2,
+   "previews": 70,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "(주) 쿡앱스",
+     "region": "",
+     "from": "도메인 'cookapps.com'",
+     "recent": 67,
+     "previews": 67,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "(주)쿡앱스",
+     "region": "KR",
+     "from": "도메인→이름 '쿡앱스'",
+     "recent": 3,
+     "previews": 3,
+     "failed": 0,
+     "hit": true
+    }
+   ]
   },
   "ver": 2
  }

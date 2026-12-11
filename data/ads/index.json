@@ -1,5 +1,251 @@
 [
  {
+  "pkg": "com.mergegames.gossipharbor",
+  "name": "가십하버: 합성 & 스토리 게임",
+  "publisher": "Microfun Limited",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "Microfun Limited"
+  ],
+  "tracked_at": "2026-12-11T00:11:19Z",
+  "days": 3,
+  "meta_live": 0,
+  "google_live": 23,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 28
+ },
+ {
+  "pkg": "com.nexon.overgeared",
+  "name": "템빨: 오버기어드",
+  "publisher": "NEXON Company",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "넥슨모바일"
+  ],
+  "tracked_at": "2026-12-11T00:10:45Z",
+  "days": 12,
+  "meta_live": 28,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 49,
+  "meta_total": 49,
+  "google": 0
+ },
+ {
+  "pkg": "com.ncsoft.lineagem19",
+  "name": "리니지M",
+  "publisher": "NC Corporation",
+  "charts": {
+   "sales": 3
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "리니지M",
+   "주식회사 엔씨"
+  ],
+  "tracked_at": "2026-12-11T00:10:19Z",
+  "days": 17,
+  "meta_live": 5,
+  "google_live": 5,
+  "meta_new7": 2,
+  "google_new7": 2,
+  "meta": 19,
+  "meta_total": 2,
+  "google": 73
+ },
+ {
+  "pkg": "com.com2us.es.android.google.kr.normal",
+  "name": "제우스: 오만의 신",
+  "publisher": "Com2uS",
+  "charts": {
+   "sales": 2
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주) 컴투스"
+  ],
+  "tracked_at": "2026-12-11T00:09:11Z",
+  "days": 32,
+  "meta_live": 0,
+  "google_live": 6,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 136,
+  "meta_total": 0,
+  "google": 59
+ },
+ {
+  "pkg": "com.kakaogames.dokkaebi",
+  "name": "도깨비의세계",
+  "publisher": "Kakao Games Corp.",
+  "charts": {
+   "sales": 1
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 카카오게임즈"
+  ],
+  "tracked_at": "2026-12-11T00:08:55Z",
+  "days": 33,
+  "meta_live": 0,
+  "google_live": 18,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 61
+ },
+ {
+  "pkg": "com.superpixel.undyinghero",
+  "name": "불사용사 키우기 : 신규 서버 오픈!",
+  "publisher": "SUPERBOX Inc",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "(주)슈퍼박스"
+  ],
+  "tracked_at": "2026-12-11T00:08:41Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 8,
+  "meta_new7": 0,
+  "google_new7": 1,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 13
+ },
+ {
+  "pkg": "com.mobirix.hamdoku",
+  "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
+  "publisher": "mobirix",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Mobirix-en",
+   "주식회사 모비릭스"
+  ],
+  "tracked_at": "2026-12-11T00:08:07Z",
+  "days": 2,
+  "meta_live": 33,
+  "google_live": 13,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 43,
+  "meta_total": 195,
+  "google": 21
+ },
+ {
+  "pkg": "com.cookapps.roaddefense",
+  "name": "매드덕스: 로그라이크 디펜스",
+  "publisher": "Purplecow games",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "(주)쿡앱스"
+  ],
+  "tracked_at": "2026-12-11T00:07:20Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 1,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 2
+ },
+ {
+  "pkg": "com.sesisoft.cheonsangbim2.google",
+  "name": "천상비M2",
+  "publisher": "Sesisoft",
+  "charts": {
+   "popular": 2
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "주식회사 세시소프트",
+   "천상비M2"
+  ],
+  "tracked_at": "2026-12-11T00:06:46Z",
+  "days": 3,
+  "meta_live": 24,
+  "google_live": 39,
+  "meta_new7": 24,
+  "google_new7": 39,
+  "meta": 24,
+  "meta_total": 24,
+  "google": 52
+ },
+ {
+  "pkg": "com.zozicgames.kingswordidle",
+  "name": "왕검 키우기 : 방치형 RPG",
+  "publisher": "Zozic Games Inc.",
+  "charts": {
+   "popular": 1
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "왕검 키우기",
+   "주식회사 조직게임즈"
+  ],
+  "tracked_at": "2026-12-11T00:06:11Z",
+  "days": 2,
+  "meta_live": 39,
+  "google_live": 12,
+  "meta_new7": 1,
+  "google_new7": 4,
+  "meta": 39,
+  "meta_total": 83,
+  "google": 14
+ },
+ {
   "pkg": "com.playrix.gardenscapes",
   "name": "꿈의 정원 (Gardenscapes)",
   "publisher": "Playrix",
@@ -154,28 +400,6 @@
   "google": 2
  },
  {
-  "pkg": "com.superpixel.undyinghero",
-  "name": "불사용사 키우기 : 신규 서버 오픈!",
-  "publisher": "SUPERBOX Inc",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "(주)슈퍼박스"
-  ],
-  "tracked_at": "2026-12-10T00:18:19Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 9,
-  "meta_new7": 0,
-  "google_new7": 1,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 13
- },
- {
   "pkg": "com.gof.global",
   "name": "WOS: 화이트아웃 서바이벌",
   "publisher": "Century Games PTE. LTD.",
@@ -199,104 +423,6 @@
   "meta": 78,
   "meta_total": 158,
   "google": 124
- },
- {
-  "pkg": "com.nexon.overgeared",
-  "name": "템빨: 오버기어드",
-  "publisher": "NEXON Company",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-10",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "넥슨모바일"
-  ],
-  "tracked_at": "2026-12-10T00:15:36Z",
-  "days": 11,
-  "meta_live": 28,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 49,
-  "meta_total": 49,
-  "google": 0
- },
- {
-  "pkg": "com.ncsoft.lineagem19",
-  "name": "리니지M",
-  "publisher": "NC Corporation",
-  "charts": {
-   "sales": 3
-  },
-  "rank_date": "2026-12-10",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "리니지M",
-   "주식회사 엔씨"
-  ],
-  "tracked_at": "2026-12-10T00:14:39Z",
-  "days": 16,
-  "meta_live": 5,
-  "google_live": 5,
-  "meta_new7": 2,
-  "google_new7": 2,
-  "meta": 19,
-  "meta_total": 2,
-  "google": 73
- },
- {
-  "pkg": "com.com2us.es.android.google.kr.normal",
-  "name": "제우스: 오만의 신",
-  "publisher": "Com2uS",
-  "charts": {
-   "sales": 2
-  },
-  "rank_date": "2026-12-10",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주) 컴투스"
-  ],
-  "tracked_at": "2026-12-10T00:13:33Z",
-  "days": 31,
-  "meta_live": 0,
-  "google_live": 6,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 136,
-  "meta_total": 0,
-  "google": 59
- },
- {
-  "pkg": "com.kakaogames.dokkaebi",
-  "name": "도깨비의세계",
-  "publisher": "Kakao Games Corp.",
-  "charts": {
-   "sales": 1
-  },
-  "rank_date": "2026-12-10",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 카카오게임즈"
-  ],
-  "tracked_at": "2026-12-10T00:13:17Z",
-  "days": 32,
-  "meta_live": 0,
-  "google_live": 18,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 61
  },
  {
   "pkg": "com.noriworks.gm",
@@ -343,81 +469,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.mobirix.hamdoku",
-  "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
-  "publisher": "mobirix",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-12-10",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Mobirix-en",
-   "주식회사 모비릭스"
-  ],
-  "tracked_at": "2026-12-10T00:11:39Z",
-  "days": 1,
-  "meta_live": 32,
-  "google_live": 13,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 42,
-  "meta_total": 195,
-  "google": 21
- },
- {
-  "pkg": "com.zozicgames.kingswordidle",
-  "name": "왕검 키우기 : 방치형 RPG",
-  "publisher": "Zozic Games Inc.",
-  "charts": {
-   "popular": 2
-  },
-  "rank_date": "2026-12-10",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "왕검 키우기",
-   "주식회사 조직게임즈"
-  ],
-  "tracked_at": "2026-12-10T00:10:53Z",
-  "days": 1,
-  "meta_live": 36,
-  "google_live": 8,
-  "meta_new7": 0,
-  "google_new7": 2,
-  "meta": 36,
-  "meta_total": 82,
-  "google": 10
- },
- {
-  "pkg": "com.sesisoft.cheonsangbim2.google",
-  "name": "천상비M2",
-  "publisher": "Sesisoft",
-  "charts": {
-   "popular": 1
-  },
-  "rank_date": "2026-12-10",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "주식회사 세시소프트",
-   "천상비M2"
-  ],
-  "tracked_at": "2026-12-10T00:09:49Z",
-  "days": 2,
-  "meta_live": 24,
-  "google_live": 34,
-  "meta_new7": 24,
-  "google_new7": 34,
-  "meta": 24,
-  "meta_total": 24,
-  "google": 47
  },
  {
   "pkg": "com.gamedots.seasideescape",
@@ -1173,31 +1224,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 1
- },
- {
-  "pkg": "com.mergegames.gossipharbor",
-  "name": "가십하버: 합성 & 스토리 게임",
-  "publisher": "Microfun Limited",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-21",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "Microfun Limited"
-  ],
-  "tracked_at": "2026-12-05T00:14:45Z",
-  "days": 2,
-  "meta_live": 0,
-  "google_live": 25,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 28
  },
  {
   "pkg": "com.kurogame.wutheringwaves.global",
