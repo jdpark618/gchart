@@ -111,7 +111,7 @@
   "google_new7": 1,
   "meta": 103,
   "meta_total": 119,
-  "google": 43
+  "google": 49
  },
  {
   "pkg": "com.roblox.client",
@@ -1426,12 +1426,12 @@
   "tracked_at": "2026-12-03T00:18:01Z",
   "days": 0,
   "meta_live": 0,
-  "google_live": 41,
+  "google_live": 46,
   "meta_new7": 0,
-  "google_new7": 10,
+  "google_new7": 11,
   "meta": 0,
   "meta_total": 0,
-  "google": 48
+  "google": 49
  },
  {
   "pkg": "com.highbrow.games.dvo",
