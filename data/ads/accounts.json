@@ -1128,7 +1128,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-11-27T00:21:16Z"
+  "rematched_at": "2026-12-12T00:13:06Z"
  },
  "com.rabbithole.cardofdemonslayer": {
   "meta_pages": [],
@@ -4176,6 +4176,77 @@
    ],
    "domains": [],
    "candidates": 2,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
+ },
+ "com.elementagames.silverpalace.google": {
+  "meta_pages": [
+   "1590221787498553"
+  ],
+  "google": [
+   {
+    "id": "AR15778262553194397697",
+    "name": "上海乐元素世界科技有限公司",
+    "by": "도메인 'elementagames.com' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6758292278",
+  "meta_by": "검색어 '실버 팰리스' → 광고 링크의 iOS 앱 ID",
+  "matched_at": "2026-12-12T00:10:50Z",
+  "google_log": {
+   "meta": [
+    "실버 팰리스:52"
+   ],
+   "names": [
+    "Elementa Games",
+    "ELEMENTA GAMES PTE. LTD.",
+    "메이드 협회"
+   ],
+   "domains": [
+    "elementagames.com"
+   ],
+   "candidates": 3,
+   "previews": 10,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "上海乐元素世界科技有限公司",
+     "region": "",
+     "from": "도메인 'elementagames.com'",
+     "recent": 18,
+     "previews": 10,
+     "failed": 0,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.nebula.arrows": {
+  "meta_pages": [
+   "1101899046350719",
+   "1184513331409872"
+  ],
+  "google": [],
+  "ios": "6776522053",
+  "meta_by": "검색어 'GOGO! Blast' → 광고 링크의 iOS 앱 ID",
+  "matched_at": "2026-12-12T00:11:39Z",
+  "google_log": {
+   "meta": [
+    "GOGO! Blast:2317"
+   ],
+   "names": [
+    "Nebula Studio",
+    "HURELAX",
+    "HURELAX PTE. LTD.",
+    "GOGO Blast-IOS",
+    "GOGO Blast"
+   ],
+   "domains": [],
+   "candidates": 7,
    "previews": 0,
    "failed": 0,
    "checked": []

@@ -1,5 +1,114 @@
 [
  {
+  "pkg": "com.ProjectMoon.LimbusCompany",
+  "name": "Limbus Company",
+  "publisher": "Project Moon",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-12T00:13:06Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.riotgames.league.teamfighttactics",
+  "name": "전략적 팀 전투: 리그 오브 레전드 전략 게임",
+  "publisher": "Riot Games, Inc",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "전략적 팀 전투"
+  ],
+  "tracked_at": "2026-12-12T00:12:45Z",
+  "days": 0,
+  "meta_live": 4,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 4,
+  "meta_total": 4,
+  "google": 0
+ },
+ {
+  "pkg": "com.netmarble.sol",
+  "name": "SOL: enchant",
+  "publisher": "Netmarble",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "넷마블"
+  ],
+  "tracked_at": "2026-12-12T00:12:21Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 1,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 1
+ },
+ {
+  "pkg": "com.nebula.arrows",
+  "name": "GOGO! Blast",
+  "publisher": "Nebula  Studio",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "GOGO Blast"
+  ],
+  "tracked_at": "2026-12-12T00:11:39Z",
+  "days": 0,
+  "meta_live": 13,
+  "google_live": 0,
+  "meta_new7": 13,
+  "google_new7": 0,
+  "meta": 13,
+  "meta_total": 13,
+  "google": 0
+ },
+ {
+  "pkg": "com.elementagames.silverpalace.google",
+  "name": "실버 팰리스",
+  "publisher": "Elementa Games",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "上海乐元素世界科技有限公司",
+   "메이드 협회"
+  ],
+  "tracked_at": "2026-12-12T00:10:50Z",
+  "days": 0,
+  "meta_live": 30,
+  "google_live": 12,
+  "meta_new7": 30,
+  "google_new7": 2,
+  "meta": 30,
+  "meta_total": 52,
+  "google": 12
+ },
+ {
   "pkg": "com.mergegames.gossipharbor",
   "name": "가십하버: 합성 & 스토리 게임",
   "publisher": "Microfun Limited",
@@ -1341,50 +1450,6 @@
   "google": 0
  },
  {
-  "pkg": "com.riotgames.league.teamfighttactics",
-  "name": "전략적 팀 전투: 리그 오브 레전드 전략 게임",
-  "publisher": "Riot Games, Inc",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Beatpella House"
-  ],
-  "tracked_at": "2026-12-05T00:16:44Z",
-  "days": 0,
-  "meta_live": 4,
-  "google_live": 0,
-  "meta_new7": 4,
-  "google_new7": 0,
-  "meta": 4,
-  "meta_total": 4,
-  "google": 0
- },
- {
-  "pkg": "com.netmarble.sol",
-  "name": "SOL: enchant",
-  "publisher": "Netmarble",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "넷마블"
-  ],
-  "tracked_at": "2026-12-05T00:15:02Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 1,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 1
- },
- {
   "pkg": "com.kurogame.wutheringwaves.global",
   "name": "명조:워더링 웨이브",
   "publisher": "HK KURO GAMES LIMITED",
@@ -1715,26 +1780,6 @@
   ],
   "aliases": [],
   "tracked_at": "2026-11-28T00:16:00Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.ProjectMoon.LimbusCompany",
-  "name": "Limbus Company",
-  "publisher": "Project Moon",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-27T00:21:16Z",
   "days": 0,
   "meta_live": 0,
   "google_live": 0,

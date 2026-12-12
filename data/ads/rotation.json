@@ -1,5 +1,4 @@
 {
- "day": "2026-12-12",
  "top5": {
   "com.zozicgames.kingswordidle": {
    "name": "왕검 키우기 : 방치형 RPG",
@@ -98,6 +97,49 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-12",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-12",
+ "rotation": {
+  "com.elementagames.silverpalace.google": {
+   "name": "실버 팰리스",
+   "pkg": "com.elementagames.silverpalace.google",
+   "publisher": "Elementa Games",
+   "ranks": {},
+   "date": "2026-12-12",
+   "chart": "popular"
+  },
+  "com.nebula.arrows": {
+   "name": "GOGO! Blast",
+   "pkg": "com.nebula.arrows",
+   "publisher": "Nebula  Studio",
+   "ranks": {},
+   "date": "2026-12-12",
+   "chart": "popular"
+  },
+  "com.netmarble.sol": {
+   "name": "SOL: enchant",
+   "pkg": "com.netmarble.sol",
+   "publisher": "Netmarble",
+   "ranks": {},
+   "date": "2026-12-12",
+   "chart": "sales"
+  },
+  "com.riotgames.league.teamfighttactics": {
+   "name": "전략적 팀 전투: 리그 오브 레전드 전략 게임",
+   "pkg": "com.riotgames.league.teamfighttactics",
+   "publisher": "Riot Games, Inc",
+   "ranks": {},
+   "date": "2026-12-12",
+   "chart": "sales"
+  },
+  "com.ProjectMoon.LimbusCompany": {
+   "name": "Limbus Company",
+   "pkg": "com.ProjectMoon.LimbusCompany",
+   "publisher": "Project Moon",
+   "ranks": {},
    "date": "2026-12-12",
    "chart": "sales"
   }
