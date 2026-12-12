@@ -1,4 +1,5 @@
 {
+ "day": "2026-12-12",
  "top5": {
   "com.zozicgames.kingswordidle": {
    "name": "왕검 키우기 : 방치형 RPG",
@@ -7,17 +8,7 @@
    "ranks": {
     "popular": 1
    },
-   "date": "2026-12-11",
-   "chart": "popular"
-  },
-  "com.sesisoft.cheonsangbim2.google": {
-   "name": "천상비M2",
-   "pkg": "com.sesisoft.cheonsangbim2.google",
-   "publisher": "Sesisoft",
-   "ranks": {
-    "popular": 2
-   },
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "chart": "popular"
   },
   "com.cookapps.roaddefense": {
@@ -25,19 +16,29 @@
    "pkg": "com.cookapps.roaddefense",
    "publisher": "Purplecow games",
    "ranks": {
-    "popular": 3
+    "popular": 2
    },
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "chart": "popular"
   },
-  "com.mobirix.hamdoku": {
-   "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
-   "pkg": "com.mobirix.hamdoku",
-   "publisher": "mobirix",
+  "com.blackhammer.ember": {
+   "name": "잔불의 기사 키우기: 방치형 RPG",
+   "pkg": "com.blackhammer.ember",
+   "publisher": "Black Hammer",
+   "ranks": {
+    "popular": 3
+   },
+   "date": "2026-12-12",
+   "chart": "popular"
+  },
+  "com.sesisoft.cheonsangbim2.google": {
+   "name": "천상비M2",
+   "pkg": "com.sesisoft.cheonsangbim2.google",
+   "publisher": "Sesisoft",
    "ranks": {
     "popular": 4
    },
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "chart": "popular"
   },
   "com.superpixel.undyinghero": {
@@ -47,7 +48,7 @@
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "chart": "popular"
   },
   "com.kakaogames.dokkaebi": {
@@ -57,7 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "chart": "sales"
   },
   "com.com2us.es.android.google.kr.normal": {
@@ -67,7 +68,7 @@
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "chart": "sales"
   },
   "com.ncsoft.lineagem19": {
@@ -77,7 +78,7 @@
    "ranks": {
     "sales": 3
    },
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "chart": "sales"
   },
   "com.nexon.overgeared": {
@@ -87,7 +88,7 @@
    "ranks": {
     "sales": 4
    },
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "chart": "sales"
   },
   "com.mergegames.gossipharbor": {
@@ -97,58 +98,7 @@
    "ranks": {
     "sales": 5
    },
-   "date": "2026-12-11",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-11",
- "rotation": {
-  "com.roblox.client": {
-   "name": "로블록스 (Roblox)",
-   "pkg": "com.roblox.client",
-   "publisher": "Roblox Corporation",
-   "ranks": {},
-   "date": "2026-12-11",
-   "chart": "popular"
-  },
-  "net.gameduo.el": {
-   "name": "일랜시아 모바일",
-   "pkg": "net.gameduo.el",
-   "publisher": "Gameduo",
-   "ranks": {},
-   "date": "2026-12-11",
-   "chart": "sales"
-  },
-  "com.dreamgames.royalmatch": {
-   "name": "로얄 매치 Royal Match",
-   "pkg": "com.dreamgames.royalmatch",
-   "publisher": "Dream Games, Ltd.",
-   "ranks": {},
-   "date": "2026-12-11",
-   "chart": "sales"
-  },
-  "com.run.tower.defense": {
-   "name": "킹샷:Kingshot",
-   "pkg": "com.run.tower.defense",
-   "publisher": "Century Games PTE. LTD.",
-   "ranks": {},
-   "date": "2026-12-11",
-   "chart": "sales"
-  },
-  "com.rxjhglkr.gp": {
-   "name": "열혈강호: 넥스트",
-   "pkg": "com.rxjhglkr.gp",
-   "publisher": "Kingnet Technology Limited",
-   "ranks": {},
-   "date": "2026-12-11",
-   "chart": "sales"
-  },
-  "com.phs.global": {
-   "name": "라스트 어사일럼: 페스트",
-   "pkg": "com.phs.global",
-   "publisher": "37GAMES GLOBAL",
-   "ranks": {},
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "chart": "sales"
   }
  }

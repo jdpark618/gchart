@@ -4152,5 +4152,34 @@
    ]
   },
   "ver": 2
+ },
+ "com.blackhammer.ember": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "6817170871",
+  "meta_by": "",
+  "matched_at": "2026-12-12T00:06:24Z",
+  "google_log": {
+   "meta": [
+    "잔불의 기사 키우기: 방치형 RPG:0",
+    "잔불의 기사 키우기:0",
+    "잔불의기사키우기:0",
+    "방치형 RPG:804",
+    "방치형RPG:804",
+    "잔불의 기사 키우기 방치형 RPG:0",
+    "Black Hammer:50001"
+   ],
+   "names": [
+    "Black Hammer",
+    "Blackhammer",
+    "donghwan kim"
+   ],
+   "domains": [],
+   "candidates": 2,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
  }
 }
