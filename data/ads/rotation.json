@@ -1,13 +1,24 @@
 {
+ "day": "2026-12-13",
  "top5": {
+  "com.blackhammer.ember": {
+   "name": "잔불의 기사 키우기: 방치형 RPG",
+   "pkg": "com.blackhammer.ember",
+   "publisher": "Black Hammer",
+   "ranks": {
+    "popular": 1
+   },
+   "date": "2026-12-13",
+   "chart": "popular"
+  },
   "com.zozicgames.kingswordidle": {
    "name": "왕검 키우기 : 방치형 RPG",
    "pkg": "com.zozicgames.kingswordidle",
    "publisher": "Zozic Games Inc.",
    "ranks": {
-    "popular": 1
+    "popular": 2
    },
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "chart": "popular"
   },
   "com.cookapps.roaddefense": {
@@ -15,19 +26,19 @@
    "pkg": "com.cookapps.roaddefense",
    "publisher": "Purplecow games",
    "ranks": {
-    "popular": 2
-   },
-   "date": "2026-12-12",
-   "chart": "popular"
-  },
-  "com.blackhammer.ember": {
-   "name": "잔불의 기사 키우기: 방치형 RPG",
-   "pkg": "com.blackhammer.ember",
-   "publisher": "Black Hammer",
-   "ranks": {
     "popular": 3
    },
-   "date": "2026-12-12",
+   "date": "2026-12-13",
+   "chart": "popular"
+  },
+  "com.nebula.rotaterings": {
+   "name": "로테이트 링스 (Rotate Rings)",
+   "pkg": "com.nebula.rotaterings",
+   "publisher": "Nebula  Studio",
+   "ranks": {
+    "popular": 4
+   },
+   "date": "2026-12-13",
    "chart": "popular"
   },
   "com.sesisoft.cheonsangbim2.google": {
@@ -35,19 +46,9 @@
    "pkg": "com.sesisoft.cheonsangbim2.google",
    "publisher": "Sesisoft",
    "ranks": {
-    "popular": 4
-   },
-   "date": "2026-12-12",
-   "chart": "popular"
-  },
-  "com.superpixel.undyinghero": {
-   "name": "불사용사 키우기 : 신규 서버 오픈!",
-   "pkg": "com.superpixel.undyinghero",
-   "publisher": "SUPERBOX Inc",
-   "ranks": {
     "popular": 5
    },
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "chart": "popular"
   },
   "com.kakaogames.dokkaebi": {
@@ -57,7 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "chart": "sales"
   },
   "com.com2us.es.android.google.kr.normal": {
@@ -67,7 +68,7 @@
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "chart": "sales"
   },
   "com.ncsoft.lineagem19": {
@@ -77,7 +78,7 @@
    "ranks": {
     "sales": 3
    },
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "chart": "sales"
   },
   "com.nexon.overgeared": {
@@ -87,60 +88,17 @@
    "ranks": {
     "sales": 4
    },
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "chart": "sales"
   },
-  "com.mergegames.gossipharbor": {
-   "name": "가십하버: 합성 & 스토리 게임",
-   "pkg": "com.mergegames.gossipharbor",
-   "publisher": "Microfun Limited",
+  "com.gof.global": {
+   "name": "WOS: 화이트아웃 서바이벌",
+   "pkg": "com.gof.global",
+   "publisher": "Century Games PTE. LTD.",
    "ranks": {
     "sales": 5
    },
-   "date": "2026-12-12",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-12",
- "rotation": {
-  "com.elementagames.silverpalace.google": {
-   "name": "실버 팰리스",
-   "pkg": "com.elementagames.silverpalace.google",
-   "publisher": "Elementa Games",
-   "ranks": {},
-   "date": "2026-12-12",
-   "chart": "popular"
-  },
-  "com.nebula.arrows": {
-   "name": "GOGO! Blast",
-   "pkg": "com.nebula.arrows",
-   "publisher": "Nebula  Studio",
-   "ranks": {},
-   "date": "2026-12-12",
-   "chart": "popular"
-  },
-  "com.netmarble.sol": {
-   "name": "SOL: enchant",
-   "pkg": "com.netmarble.sol",
-   "publisher": "Netmarble",
-   "ranks": {},
-   "date": "2026-12-12",
-   "chart": "sales"
-  },
-  "com.riotgames.league.teamfighttactics": {
-   "name": "전략적 팀 전투: 리그 오브 레전드 전략 게임",
-   "pkg": "com.riotgames.league.teamfighttactics",
-   "publisher": "Riot Games, Inc",
-   "ranks": {},
-   "date": "2026-12-12",
-   "chart": "sales"
-  },
-  "com.ProjectMoon.LimbusCompany": {
-   "name": "Limbus Company",
-   "pkg": "com.ProjectMoon.LimbusCompany",
-   "publisher": "Project Moon",
-   "ranks": {},
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "chart": "sales"
   }
  }
