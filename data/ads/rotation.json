@@ -1,5 +1,4 @@
 {
- "day": "2026-12-13",
  "top5": {
   "com.blackhammer.ember": {
    "name": "잔불의 기사 키우기: 방치형 RPG",
@@ -98,6 +97,25 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-13",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-13",
+ "rotation": {
+  "com.playstrom.keycap": {
+   "name": "마이 키캡 — 힐링 클리커",
+   "pkg": "com.playstrom.keycap",
+   "publisher": "SayGames Ltd",
+   "ranks": {},
+   "date": "2026-12-13",
+   "chart": "popular"
+  },
+  "com.fun.lastwar.gp": {
+   "name": "라스트 워: 서바이벌",
+   "pkg": "com.fun.lastwar.gp",
+   "publisher": "FUNFLY PTE. LTD.",
+   "ranks": {},
    "date": "2026-12-13",
    "chart": "sales"
   }

@@ -1743,7 +1743,7 @@
     "라스트 워: 서바이벌:0",
     "라스트 워:1",
     "라스트워:0",
-    "서바이벌:2120",
+    "서바이벌:2234",
     "라스트 워 서바이벌:0",
     "라스트워서바이벌:0",
     "FUNFLY PTE. LTD.:0"
@@ -1753,13 +1753,14 @@
     "FUNFLY PTE. LTD."
    ],
    "domains": [],
-   "candidates": 2,
-   "previews": 0,
-   "failed": 0,
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-11-29T00:19:31Z"
+  "rematched_at": "2026-12-13T00:10:59Z"
  },
  "com.mobirix.hamdoku": {
   "meta_pages": [
@@ -4250,6 +4251,40 @@
    "previews": 0,
    "failed": 0,
    "checked": []
+  },
+  "ver": 2
+ },
+ "com.playstrom.keycap": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-13T00:09:48Z",
+  "google_log": {
+   "meta": [
+    "마이 키캡 — 힐링 클리커:0",
+    "마이키캡—힐링클리커:0",
+    "SayGames Ltd:50001"
+   ],
+   "names": [
+    "SayGames",
+    "SayGames Ltd"
+   ],
+   "domains": [],
+   "candidates": 1,
+   "previews": 300,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "Saygames LTD",
+     "region": "CY",
+     "from": "이름 'SayGames'",
+     "recent": 1500,
+     "previews": 300,
+     "failed": 0,
+     "hit": false
+    }
+   ]
   },
   "ver": 2
  }

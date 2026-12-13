@@ -1,5 +1,45 @@
 [
  {
+  "pkg": "com.fun.lastwar.gp",
+  "name": "라스트 워: 서바이벌",
+  "publisher": "FUNFLY PTE. LTD.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-13T00:10:59Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.playstrom.keycap",
+  "name": "마이 키캡 — 힐링 클리커",
+  "publisher": "SayGames Ltd",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-13T00:09:48Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.gof.global",
   "name": "WOS: 화이트아웃 서바이벌",
   "publisher": "Century Games PTE. LTD.",
@@ -1305,26 +1345,6 @@
   "aliases": [],
   "tracked_at": "2026-12-07T00:05:46Z",
   "days": 5,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.fun.lastwar.gp",
-  "name": "라스트 워: 서바이벌",
-  "publisher": "FUNFLY PTE. LTD.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-06T00:15:36Z",
-  "days": 0,
   "meta_live": 0,
   "google_live": 0,
   "meta_new7": 0,
