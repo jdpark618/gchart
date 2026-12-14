@@ -113,10 +113,10 @@
   "meta_by": "",
   "matched_at": "2026-11-06T01:40:59Z",
   "ver": 2,
-  "rematched_at": "2026-12-07T00:08:01Z",
+  "rematched_at": "2026-12-14T00:16:24Z",
   "google_log": {
    "meta": [
-    "도깨비의세계:2",
+    "도깨비의세계:1",
     "Kakao Games Corp.:0"
    ],
    "names": [
@@ -1604,7 +1604,7 @@
     "nexon.com",
     "nexon.co.jp"
    ],
-   "candidates": 22,
+   "candidates": 23,
    "previews": 302,
    "failed": 0,
    "checked": [
@@ -1612,8 +1612,8 @@
      "name": "Nexon Korea",
      "region": "KR",
      "from": "이름 'NEXON'",
-     "recent": 1408,
-     "previews": 204,
+     "recent": 1493,
+     "previews": 210,
      "failed": 0,
      "hit": false
     },
@@ -1621,8 +1621,8 @@
      "name": "Nexon Korea Co., Ltd.",
      "region": "KR",
      "from": "이름 'Nexon Korea'",
-     "recent": 86,
-     "previews": 86,
+     "recent": 89,
+     "previews": 89,
      "failed": 0,
      "hit": false
     },
@@ -1639,15 +1639,15 @@
      "name": "(주)넥슨코리아",
      "region": "",
      "from": "도메인 'nexon.com'",
-     "recent": 669,
-     "previews": 12,
+     "recent": 975,
+     "previews": 3,
      "failed": 0,
      "hit": false
     }
    ]
   },
   "ver": 2,
-  "rematched_at": "2026-12-07T00:10:05Z"
+  "rematched_at": "2026-12-14T00:18:16Z"
  },
  "com.blockblast.lite": {
   "meta_pages": [
@@ -3222,9 +3222,9 @@
   "matched_at": "2026-12-02T00:19:05Z",
   "google_log": {
    "meta": [
-    "방 정리하기!:1157",
+    "방 정리하기!:1152",
     "방정리하기!:0",
-    "Circle Games Teknoloji A.Ş.:0"
+    "Circle Games Teknoloji A.Ş.:None"
    ],
    "names": [
     "Circle Games Teknoloji A.Ş",
@@ -3237,7 +3237,8 @@
    "failed": 0,
    "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-14T00:14:39Z"
  },
  "com.abocado.honeydew": {
   "meta_pages": [
