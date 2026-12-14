@@ -1,5 +1,70 @@
 [
  {
+  "pkg": "com.nexon.fmk",
+  "name": "FC 모바일",
+  "publisher": "NEXON Company",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "EA Sports FC Mobile KR",
+   "Nexon Korea"
+  ],
+  "tracked_at": "2026-12-14T00:23:47Z",
+  "days": 0,
+  "meta_live": 22,
+  "google_live": 0,
+  "meta_new7": 22,
+  "google_new7": 0,
+  "meta": 22,
+  "meta_total": 22,
+  "google": 6
+ },
+ {
+  "pkg": "com.nhnent.Qpoker",
+  "name": "한게임 포커",
+  "publisher": "NHN Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-14T00:22:25Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.kakaogames.odin",
+  "name": "오딘: 발할라 라이징",
+  "publisher": "Kakao Games Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Kakao Games Co."
+  ],
+  "tracked_at": "2026-12-14T00:21:45Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 13,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 19
+ },
+ {
   "pkg": "com.mergegames.gossipharbor",
   "name": "가십하버: 합성 & 스토리 게임",
   "publisher": "Microfun Limited",
@@ -1223,70 +1288,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 120
- },
- {
-  "pkg": "com.nexon.fmk",
-  "name": "FC 모바일",
-  "publisher": "NEXON Company",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Nexon Korea"
-  ],
-  "tracked_at": "2026-12-07T00:17:20Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 6
- },
- {
-  "pkg": "com.kakaogames.odin",
-  "name": "오딘: 발할라 라이징",
-  "publisher": "Kakao Games Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Kakao Games Co."
-  ],
-  "tracked_at": "2026-12-07T00:15:29Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 13,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 19
- },
- {
-  "pkg": "com.nhnent.Qpoker",
-  "name": "한게임 포커",
-  "publisher": "NHN Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-07T00:14:11Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "puzzle.yarn.sort.craze",

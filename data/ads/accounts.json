@@ -1849,11 +1849,11 @@
   "matched_at": "2026-11-23T00:03:22Z",
   "google_log": {
    "meta": [
-    "오딘: 발할라 라이징:0",
-    "오딘:8",
-    "발할라 라이징:0",
+    "오딘: 발할라 라이징:14",
+    "오딘:2093",
+    "발할라 라이징:14",
     "발할라라이징:0",
-    "오딘 발할라 라이징:0",
+    "오딘 발할라 라이징:14",
     "오딘발할라라이징:0",
     "Kakao Games Corp.:0"
    ],
@@ -1868,7 +1868,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-07T00:15:29Z"
+  "rematched_at": "2026-12-14T00:21:45Z"
  },
  "com.nhnent.Qpoker": {
   "meta_pages": [],
@@ -1892,9 +1892,8 @@
     "nhn.com"
    ],
    "candidates": 20,
-   "error": "소재 미리보기 45건 중 16건 실패 (일시 차단일 수 있음)",
-   "previews": 45,
-   "failed": 16,
+   "previews": 44,
+   "failed": 0,
    "checked": [
     {
      "name": "NHN",
@@ -1902,15 +1901,15 @@
      "from": "이름 'NHN'",
      "recent": 1,
      "previews": 1,
-     "failed": 1,
+     "failed": 0,
      "hit": false
     },
     {
      "name": "엔에이치엔 주식회사",
      "region": "KR",
      "from": "이름 '엔에이치엔'",
-     "recent": 6,
-     "previews": 0,
+     "recent": 10,
+     "previews": 1,
      "failed": 0,
      "hit": false
     },
@@ -1920,16 +1919,16 @@
      "from": "이름 '엔에이치엔'",
      "recent": 9,
      "previews": 9,
-     "failed": 9,
+     "failed": 0,
      "hit": false
     },
     {
      "name": "NHNAD",
      "region": "KR",
      "from": "이름 'NHN'",
-     "recent": 126,
-     "previews": 14,
-     "failed": 6,
+     "recent": 115,
+     "previews": 10,
+     "failed": 0,
      "hit": false
     },
     {
@@ -1954,8 +1953,8 @@
      "name": "엔에이치엔데이터",
      "region": "KR",
      "from": "이름 '엔에이치엔'",
-     "recent": 5,
-     "previews": 0,
+     "recent": 8,
+     "previews": 1,
      "failed": 0,
      "hit": false
     },
@@ -1973,7 +1972,7 @@
      "region": "KR",
      "from": "이름 '엔에이치엔'",
      "recent": 21,
-     "previews": 15,
+     "previews": 16,
      "failed": 0,
      "hit": false
     },
@@ -1989,7 +1988,7 @@
    ]
   },
   "ver": 2,
-  "rematched_at": "2026-12-07T00:14:11Z"
+  "rematched_at": "2026-12-14T00:22:25Z"
  },
  "group.theorigin.themaxlevelreturner": {
   "meta_pages": [
@@ -3035,7 +3034,9 @@
   "ver": 2
  },
  "com.nexon.fmk": {
-  "meta_pages": [],
+  "meta_pages": [
+   "100770809318686"
+  ],
   "google": [
    {
     "id": "AR13330680495021752321",
@@ -3044,19 +3045,18 @@
    }
   ],
   "ios": "1478371252",
-  "meta_by": "",
+  "meta_by": "검색어 'FC 모바일' → 광고 링크의 iOS 앱 ID",
   "matched_at": "2026-11-28T00:22:04Z",
   "google_log": {
    "meta": [
-    "FC 모바일:9",
-    "FC모바일:9",
-    "NEXON Company:523"
+    "FC 모바일:30"
    ],
    "names": [
     "NEXON",
     "NEXON Company",
     "Nexon Korea",
-    "Nexon Korea Corporation"
+    "Nexon Korea Corporation",
+    "EA Sports FC Mobile KR"
    ],
    "domains": [],
    "candidates": 0,
@@ -3065,7 +3065,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-07T00:17:20Z"
+  "rematched_at": "2026-12-14T00:23:47Z"
  },
  "gridplus.busjam.carpuzzle": {
   "meta_pages": [],

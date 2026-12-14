@@ -1,5 +1,4 @@
 {
- "day": "2026-12-14",
  "top5": {
   "com.blackhammer.ember": {
    "name": "잔불의 기사 키우기: 방치형 RPG",
@@ -98,6 +97,33 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-14",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-14",
+ "rotation": {
+  "com.kakaogames.odin": {
+   "name": "오딘: 발할라 라이징",
+   "pkg": "com.kakaogames.odin",
+   "publisher": "Kakao Games Corp.",
+   "ranks": {},
+   "date": "2026-12-14",
+   "chart": "sales"
+  },
+  "com.nhnent.Qpoker": {
+   "name": "한게임 포커",
+   "pkg": "com.nhnent.Qpoker",
+   "publisher": "NHN Corp.",
+   "ranks": {},
+   "date": "2026-12-14",
+   "chart": "sales"
+  },
+  "com.nexon.fmk": {
+   "name": "FC 모바일",
+   "pkg": "com.nexon.fmk",
+   "publisher": "NEXON Company",
+   "ranks": {},
    "date": "2026-12-14",
    "chart": "sales"
   }
