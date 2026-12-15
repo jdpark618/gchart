@@ -1,10 +1,11 @@
 """3단계 보충 추적 (11/19): TOP5 · 순번 추적(daily_top5.py)이 끝난 뒤 다른 GitHub 서버(다른 IP)에서 Google 소재만 이어서 받는다.
 대상 = 저장된 결과에 아직 열지 못한 Google 미리보기가 남은 게임 (한도로 넘긴 것 deferred · 실패 failed · 요청 제한으로 멈춘 blocked).
+  단, 오늘 TOP5 · 순번 게임과 마지막 추적 3일 안의 게임만 (12/15).
 순서: 오늘 TOP5 · 순번에서 조회한 게임 → 그 밖의 게임 (매출 → 인기 순위 순). Meta 와 순위 정보는 건드리지 않음 (ad_track.py --google-only).
 한도: 미리보기 게임당 300건 · 이번 실행 600건. 게임 사이 쉬기는 앞 단계와 같고, 요청 제한에 막히면 그날 보충은 거기서 멈춤 (남은 것은 다음 날 보충에서).
 수집 로그: data/runlog/<날짜>/ads_fill.json (서버 IP 포함 → 앞 단계와 다른 IP 였는지 확인)."""
 import json, os, subprocess, sys, time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -28,7 +29,13 @@ def left_of(p):
 
 # Google 조회 자체가 오류(차단 등)로 끝난 게임 (11/26): 남은 미리보기 수를 모르므로 따로 표시해 대상에 넣음
 pending = lambda p: bool(load(os.path.join(ADS, f'{p}.json'), {}).get('google', {}).get('pending'))
-todo = [x for x in index if accounts.get(x['pkg'], {}).get('google') and (left_of(x['pkg']) or pending(x['pkg']))]
+# 12/15: 최근 추적한 게임만 (오늘 TOP5 · 순번 + 마지막 추적 3일 안). 차트에서 빠진 게임은 여러 앱을 돌리는 광고주면 새 소재가 끝없이 쌓여
+#   (코지 리페어: 12/03 한 번 조회 뒤 하루 600건씩 13일 · 새 소재 4%) 보충이 끝나지 않고 Google 요청 제한만 부름. 다시 추적되면 그날부터 다시 보충
+RECENT = (datetime.now(timezone.utc) - timedelta(days=3)).strftime('%Y-%m-%dT%H:%M:%S')
+recent = lambda x: x['pkg'] in today or str(x.get('tracked_at', '')) >= RECENT
+todo = [x for x in index if recent(x) and accounts.get(x['pkg'], {}).get('google') and (left_of(x['pkg']) or pending(x['pkg']))]
+old = [x['name'] for x in index if not recent(x) and accounts.get(x['pkg'], {}).get('google') and (left_of(x['pkg']) or pending(x['pkg']))]
+if old: print(f'추적 3일 지나 보충 안 함 {len(old)}개:', ', '.join(old), flush=True)
 todo.sort(key=lambda x: (x['pkg'] not in today, today.index(x['pkg']) if x['pkg'] in today else 0, min(rank('sales', x['pkg']), rank('popular', x['pkg']) + 1000)))
 ip = os.environ.get('RUNNER_IP', '알 수 없음')
 print(f'보충 추적 대상 {len(todo)}개 (서버 IP {ip}):', ', '.join(f"{x['name']}({'조회 실패' if pending(x['pkg']) else left_of(x['pkg'])})" for x in todo), flush=True)
