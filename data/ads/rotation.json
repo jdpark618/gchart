@@ -1,5 +1,4 @@
 {
- "day": "2026-12-15",
  "top5": {
   "com.blackhammer.ember": {
    "name": "잔불의 기사 키우기: 방치형 RPG",
@@ -98,6 +97,33 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-15",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-15",
+ "rotation": {
+  "com.mocacorp.block": {
+   "name": "블록게임",
+   "pkg": "com.mocacorp.block",
+   "publisher": "Moca",
+   "ranks": {},
+   "date": "2026-12-15",
+   "chart": "popular"
+  },
+  "com.kakaogames.umamusume": {
+   "name": "우마무스메 프리티 더비",
+   "pkg": "com.kakaogames.umamusume",
+   "publisher": "Kakao Games Corp.",
+   "ranks": {},
+   "date": "2026-12-15",
+   "chart": "sales"
+  },
+  "com.fatmerge.global": {
+   "name": "테이스티 트레블: 합성 게임",
+   "pkg": "com.fatmerge.global",
+   "publisher": "Century Games PTE. LTD.",
+   "ranks": {},
    "date": "2026-12-15",
    "chart": "sales"
   }

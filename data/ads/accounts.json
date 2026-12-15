@@ -917,8 +917,8 @@
   "matched_at": "2026-11-18T07:33:05Z",
   "google_log": {
    "meta": [
-    "블록게임:2",
-    "Moca:32087"
+    "블록게임:0",
+    "Moca:32209"
    ],
    "names": [
     "Moca"
@@ -942,7 +942,7 @@
    ]
   },
   "ver": 2,
-  "rematched_at": "2026-12-02T00:16:30Z"
+  "rematched_at": "2026-12-15T00:11:33Z"
  },
  "com.gamespark.topking.gp": {
   "meta_pages": [
@@ -4283,6 +4283,69 @@
      "recent": 1500,
      "previews": 300,
      "failed": 0,
+     "hit": false
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.kakaogames.umamusume": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "1616108452",
+  "meta_by": "",
+  "matched_at": "2026-12-15T00:12:40Z",
+  "google_log": {
+   "meta": [
+    "우마무스메 프리티 더비:1",
+    "우마무스메프리티더비:0",
+    "Kakao Games Corp.:0"
+   ],
+   "names": [
+    "Kakao Games",
+    "Kakao Games Corp."
+   ],
+   "domains": [
+    "kakaogames.com"
+   ],
+   "candidates": 5,
+   "previews": 252,
+   "failed": 12,
+   "checked": [
+    {
+     "name": "Kakao Games Co., Ltd.",
+     "region": "KR",
+     "from": "이름 'Kakao Games'",
+     "recent": 19,
+     "previews": 18,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "주식회사 카카오게임즈",
+     "region": "",
+     "from": "도메인 'kakaogames.com'",
+     "recent": 113,
+     "previews": 111,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "카카오게임즈",
+     "region": "",
+     "from": "도메인 'kakaogames.com'",
+     "recent": 28,
+     "previews": 24,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "주식회사 카카오게임즈",
+     "region": "KR",
+     "from": "도메인→이름 '카카오게임즈'",
+     "recent": 172,
+     "previews": 99,
+     "failed": 12,
      "hit": false
     }
    ]
