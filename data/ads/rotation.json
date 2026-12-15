@@ -1,4 +1,5 @@
 {
+ "day": "2026-12-15",
  "top5": {
   "com.blackhammer.ember": {
    "name": "잔불의 기사 키우기: 방치형 RPG",
@@ -7,7 +8,17 @@
    "ranks": {
     "popular": 1
    },
-   "date": "2026-12-14",
+   "date": "2026-12-15",
+   "chart": "popular"
+  },
+  "com.playstrom.keycap": {
+   "name": "마이 키캡 — 힐링 클리커",
+   "pkg": "com.playstrom.keycap",
+   "publisher": "SayGames Ltd",
+   "ranks": {
+    "popular": 2
+   },
+   "date": "2026-12-15",
    "chart": "popular"
   },
   "com.zozicgames.kingswordidle": {
@@ -15,9 +26,9 @@
    "pkg": "com.zozicgames.kingswordidle",
    "publisher": "Zozic Games Inc.",
    "ranks": {
-    "popular": 2
+    "popular": 3
    },
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "chart": "popular"
   },
   "com.nebula.rotaterings": {
@@ -25,9 +36,9 @@
    "pkg": "com.nebula.rotaterings",
    "publisher": "Nebula  Studio",
    "ranks": {
-    "popular": 3
+    "popular": 4
    },
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "chart": "popular"
   },
   "com.CircleGames.TidyRoom": {
@@ -35,19 +46,9 @@
    "pkg": "com.CircleGames.TidyRoom",
    "publisher": "Circle Games Teknoloji A.Ş.",
    "ranks": {
-    "popular": 4
-   },
-   "date": "2026-12-14",
-   "chart": "popular"
-  },
-  "com.cookapps.roaddefense": {
-   "name": "매드덕스: 로그라이크 디펜스",
-   "pkg": "com.cookapps.roaddefense",
-   "publisher": "Purplecow games",
-   "ranks": {
     "popular": 5
    },
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "chart": "popular"
   },
   "com.kakaogames.dokkaebi": {
@@ -57,7 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "chart": "sales"
   },
   "com.com2us.es.android.google.kr.normal": {
@@ -67,7 +68,17 @@
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-14",
+   "date": "2026-12-15",
+   "chart": "sales"
+  },
+  "com.gof.global": {
+   "name": "WOS: 화이트아웃 서바이벌",
+   "pkg": "com.gof.global",
+   "publisher": "Century Games PTE. LTD.",
+   "ranks": {
+    "sales": 3
+   },
+   "date": "2026-12-15",
    "chart": "sales"
   },
   "com.ncsoft.lineagem19": {
@@ -75,9 +86,9 @@
    "pkg": "com.ncsoft.lineagem19",
    "publisher": "NC Corporation",
    "ranks": {
-    "sales": 3
+    "sales": 4
    },
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "chart": "sales"
   },
   "com.nexon.overgeared": {
@@ -85,46 +96,9 @@
    "pkg": "com.nexon.overgeared",
    "publisher": "NEXON Company",
    "ranks": {
-    "sales": 4
-   },
-   "date": "2026-12-14",
-   "chart": "sales"
-  },
-  "com.mergegames.gossipharbor": {
-   "name": "가십하버: 합성 & 스토리 게임",
-   "pkg": "com.mergegames.gossipharbor",
-   "publisher": "Microfun Limited",
-   "ranks": {
     "sales": 5
    },
-   "date": "2026-12-14",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-14",
- "rotation": {
-  "com.kakaogames.odin": {
-   "name": "오딘: 발할라 라이징",
-   "pkg": "com.kakaogames.odin",
-   "publisher": "Kakao Games Corp.",
-   "ranks": {},
-   "date": "2026-12-14",
-   "chart": "sales"
-  },
-  "com.nhnent.Qpoker": {
-   "name": "한게임 포커",
-   "pkg": "com.nhnent.Qpoker",
-   "publisher": "NHN Corp.",
-   "ranks": {},
-   "date": "2026-12-14",
-   "chart": "sales"
-  },
-  "com.nexon.fmk": {
-   "name": "FC 모바일",
-   "pkg": "com.nexon.fmk",
-   "publisher": "NEXON Company",
-   "ranks": {},
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "chart": "sales"
   }
  }
