@@ -1,5 +1,236 @@
 [
  {
+  "pkg": "com.miHoYo.GenshinImpact",
+  "name": "원신",
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "COGNOSPHERE PTE. LTD."
+  ],
+  "tracked_at": "2026-12-16T00:24:33Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 41,
+  "meta_new7": 0,
+  "google_new7": 8,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 41
+ },
+ {
+  "pkg": "com.HoYoverse.Nap",
+  "name": "젠레스 존 제로",
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "COGNOSPHERE PTE. LTD."
+  ],
+  "tracked_at": "2026-12-16T00:23:13Z",
+  "days": 6,
+  "meta_live": 0,
+  "google_live": 312,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 47,
+  "meta_total": 0,
+  "google": 355
+ },
+ {
+  "pkg": "com.dreamgames.royalkingdom",
+  "name": "로얄 킹덤 (Royal Kingdom)",
+  "publisher": "Dream Games, Ltd.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Dream Games Publishing Ltd"
+  ],
+  "tracked_at": "2026-12-16T00:22:44Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 18,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 26
+ },
+ {
+  "pkg": "com.lycq.kr.and",
+  "name": "미르의 전설2: 레볼루션",
+  "publisher": "Xsoga Game",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-11-25",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "미르의 전설2: 레볼루션M",
+   "미르의전설2‑게임채널",
+   "미르의전설2‑공식게임"
+  ],
+  "tracked_at": "2026-12-16T00:21:37Z",
+  "days": 8,
+  "meta_live": 84,
+  "google_live": 0,
+  "meta_new7": 80,
+  "google_new7": 0,
+  "meta": 767,
+  "meta_total": 219,
+  "google": 0
+ },
+ {
+  "pkg": "com.nexon.ma",
+  "name": "메이플 키우기",
+  "publisher": "NEXON Company",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-02",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주)넥슨코리아",
+   "메이플 키우기"
+  ],
+  "tracked_at": "2026-12-16T00:20:24Z",
+  "days": 10,
+  "meta_live": 0,
+  "google_live": 35,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 8,
+  "meta_total": 143,
+  "google": 135
+ },
+ {
+  "pkg": "com.mocacorp.tile",
+  "name": "타일 킹 - 트리플 매치",
+  "publisher": "Moca",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-16T00:19:54Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.wlxq.kr.gp",
+  "name": "이 용병단 머지: 디펜스",
+  "publisher": "DREAM CASTLE LIMITED",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "BLUE PLANET JOY LIMITED",
+   "이 용병단 머지 : 디펜스",
+   "이 용병단 머지 TD",
+   "이 용병단 머지: 디펜스"
+  ],
+  "tracked_at": "2026-12-16T00:18:29Z",
+  "days": 0,
+  "meta_live": 138,
+  "google_live": 19,
+  "meta_new7": 139,
+  "google_new7": 23,
+  "meta": 139,
+  "meta_total": 809,
+  "google": 25
+ },
+ {
+  "pkg": "sort.casual.color.cat.puzzle.match",
+  "name": "Cutie Sort: 고양이 분류 퍼즐",
+  "publisher": "Ladaneta Games",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-16T00:18:18Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.grandgames.magicsort",
+  "name": "매직 정렬!  (Magic Sort !)",
+  "publisher": "Grand Games A.Ş.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-16T00:17:10Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.gamespark.topking.gp",
+  "name": "탑 로드",
+  "publisher": "GAME SPARK PTE. LTD.",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "GAME SPARK PTE. LTD.",
+   "TOP LORDS",
+   "Top Lords"
+  ],
+  "tracked_at": "2026-12-16T00:16:16Z",
+  "days": 4,
+  "meta_live": 43,
+  "google_live": 8,
+  "meta_new7": 15,
+  "google_new7": 0,
+  "meta": 77,
+  "meta_total": 45,
+  "google": 11
+ },
+ {
   "pkg": "com.mergegames.gossipharbor",
   "name": "가십하버: 합성 & 스토리 게임",
   "publisher": "Microfun Limited",
@@ -997,80 +1228,6 @@
   "google": 0
  },
  {
-  "pkg": "com.dreamgames.royalkingdom",
-  "name": "로얄 킹덤 (Royal Kingdom)",
-  "publisher": "Dream Games, Ltd.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Dream Games Publishing Ltd"
-  ],
-  "tracked_at": "2026-12-09T00:25:50Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 17,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 26
- },
- {
-  "pkg": "com.lycq.kr.and",
-  "name": "미르의 전설2: 레볼루션",
-  "publisher": "Xsoga Game",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-11-25",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "미르의 전설2: 레볼루션M",
-   "미르의전설2‑게임채널",
-   "미르의전설2‑공식게임"
-  ],
-  "tracked_at": "2026-12-09T00:23:55Z",
-  "days": 8,
-  "meta_live": 106,
-  "google_live": 0,
-  "meta_new7": 92,
-  "google_new7": 0,
-  "meta": 685,
-  "meta_total": 265,
-  "google": 0
- },
- {
-  "pkg": "com.nexon.ma",
-  "name": "메이플 키우기",
-  "publisher": "NEXON Company",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-02",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주)넥슨코리아",
-   "메이플 키우기"
-  ],
-  "tracked_at": "2026-12-09T00:22:10Z",
-  "days": 10,
-  "meta_live": 0,
-  "google_live": 40,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 8,
-  "meta_total": 176,
-  "google": 135
- },
- {
   "pkg": "com.noriworks.kg",
   "name": "국민 고스톱",
   "publisher": "Noriworks",
@@ -1081,46 +1238,6 @@
   ],
   "aliases": [],
   "tracked_at": "2026-12-09T00:20:48Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.grandgames.magicsort",
-  "name": "매직 정렬!  (Magic Sort !)",
-  "publisher": "Grand Games A.Ş.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-09T00:20:19Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "sort.casual.color.cat.puzzle.match",
-  "name": "Cutie Sort: 고양이 분류 퍼즐",
-  "publisher": "Ladaneta Games",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-09T00:18:57Z",
   "days": 0,
   "meta_live": 0,
   "google_live": 0,
@@ -1152,56 +1269,6 @@
   "meta": 45,
   "meta_total": 72,
   "google": 19
- },
- {
-  "pkg": "com.HoYoverse.Nap",
-  "name": "젠레스 존 제로",
-  "publisher": "COGNOSPHERE PTE. LTD.",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-09",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "COGNOSPHERE PTE. LTD."
-  ],
-  "tracked_at": "2026-12-09T00:13:15Z",
-  "days": 6,
-  "meta_live": 30,
-  "google_live": 281,
-  "meta_new7": 2,
-  "google_new7": 32,
-  "meta": 47,
-  "meta_total": 0,
-  "google": 321
- },
- {
-  "pkg": "com.gamespark.topking.gp",
-  "name": "탑 로드",
-  "publisher": "GAME SPARK PTE. LTD.",
-  "charts": {
-   "popular": 4
-  },
-  "rank_date": "2026-12-09",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "GAME SPARK PTE. LTD.",
-   "TOP LORDS",
-   "Top Lords"
-  ],
-  "tracked_at": "2026-12-09T00:10:22Z",
-  "days": 4,
-  "meta_live": 40,
-  "google_live": 8,
-  "meta_new7": 4,
-  "google_new7": 0,
-  "meta": 62,
-  "meta_total": 41,
-  "google": 10
  },
  {
   "pkg": "com.moayong.google",

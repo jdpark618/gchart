@@ -1,5 +1,4 @@
 {
- "day": "2026-12-16",
  "top5": {
   "com.chopchop.greatSwordRPG": {
    "name": "대검키우기",
@@ -98,6 +97,89 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-16",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-16",
+ "rotation": {
+  "com.gamespark.topking.gp": {
+   "name": "탑 로드",
+   "pkg": "com.gamespark.topking.gp",
+   "publisher": "GAME SPARK PTE. LTD.",
+   "ranks": {},
+   "date": "2026-12-16",
+   "chart": "popular"
+  },
+  "com.grandgames.magicsort": {
+   "name": "매직 정렬!  (Magic Sort !)",
+   "pkg": "com.grandgames.magicsort",
+   "publisher": "Grand Games A.Ş.",
+   "ranks": {},
+   "date": "2026-12-16",
+   "chart": "popular"
+  },
+  "sort.casual.color.cat.puzzle.match": {
+   "name": "Cutie Sort: 고양이 분류 퍼즐",
+   "pkg": "sort.casual.color.cat.puzzle.match",
+   "publisher": "Ladaneta Games",
+   "ranks": {},
+   "date": "2026-12-16",
+   "chart": "popular"
+  },
+  "com.wlxq.kr.gp": {
+   "name": "이 용병단 머지: 디펜스",
+   "pkg": "com.wlxq.kr.gp",
+   "publisher": "DREAM CASTLE LIMITED",
+   "ranks": {},
+   "date": "2026-12-16",
+   "chart": "popular"
+  },
+  "com.mocacorp.tile": {
+   "name": "타일 킹 - 트리플 매치",
+   "pkg": "com.mocacorp.tile",
+   "publisher": "Moca",
+   "ranks": {},
+   "date": "2026-12-16",
+   "chart": "popular"
+  },
+  "com.nexon.ma": {
+   "name": "메이플 키우기",
+   "pkg": "com.nexon.ma",
+   "publisher": "NEXON Company",
+   "ranks": {},
+   "date": "2026-12-16",
+   "chart": "sales"
+  },
+  "com.lycq.kr.and": {
+   "name": "미르의 전설2: 레볼루션",
+   "pkg": "com.lycq.kr.and",
+   "publisher": "Xsoga Game",
+   "ranks": {},
+   "date": "2026-12-16",
+   "chart": "sales"
+  },
+  "com.dreamgames.royalkingdom": {
+   "name": "로얄 킹덤 (Royal Kingdom)",
+   "pkg": "com.dreamgames.royalkingdom",
+   "publisher": "Dream Games, Ltd.",
+   "ranks": {},
+   "date": "2026-12-16",
+   "chart": "sales"
+  },
+  "com.HoYoverse.Nap": {
+   "name": "젠레스 존 제로",
+   "pkg": "com.HoYoverse.Nap",
+   "publisher": "COGNOSPHERE PTE. LTD.",
+   "ranks": {},
+   "date": "2026-12-16",
+   "chart": "sales"
+  },
+  "com.miHoYo.GenshinImpact": {
+   "name": "원신",
+   "pkg": "com.miHoYo.GenshinImpact",
+   "publisher": "COGNOSPHERE PTE. LTD.",
+   "ranks": {},
    "date": "2026-12-16",
    "chart": "sales"
   }

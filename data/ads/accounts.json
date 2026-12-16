@@ -2239,7 +2239,7 @@
     "로얄 킹덤 (Royal Kingdom):0",
     "로얄 킹덤:0",
     "로얄킹덤:0",
-    "Dream Games, Ltd.:601"
+    "Dream Games, Ltd.:661"
    ],
    "names": [
     "Dream Games",
@@ -2250,22 +2250,13 @@
     "Dream Games Dijital Teknolojiler A.S."
    ],
    "domains": [],
-   "candidates": 1,
-   "previews": 10,
-   "failed": 0,
-   "checked": [
-    {
-     "name": "Dream Games Publishing Ltd",
-     "region": "GB",
-     "from": "이름 'Dream Games'",
-     "recent": 82,
-     "previews": 10,
-     "failed": 0,
-     "hit": true
-    }
-   ]
+   "candidates": 0,
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-16T00:22:44Z"
  },
  "com.rxjhglkr.gp": {
   "meta_pages": [
@@ -3958,11 +3949,12 @@
    ],
    "domains": [],
    "candidates": 0,
-   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
-   "previews": null,
-   "failed": null,
+   "previews": 0,
+   "failed": 0,
    "checked": []
-  }
+  },
+  "ver": 2,
+  "rematched_at": "2026-12-16T00:17:10Z"
  },
  "com.nexon.nsc.maplem": {
   "meta_pages": [],
@@ -4387,6 +4379,185 @@
      "previews": 8,
      "failed": 0,
      "hit": true
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.wlxq.kr.gp": {
+  "meta_pages": [
+   "1262784443574988",
+   "1416734728184256",
+   "1373363619198153"
+  ],
+  "google": [
+   {
+    "id": "AR16355982727347961857",
+    "name": "BLUE PLANET JOY LIMITED",
+    "by": "도메인 'hkdreamcastle.com' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6800986372",
+  "meta_by": "검색어 '이 용병단 머지: 디펜스' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-16T00:18:29Z",
+  "google_log": {
+   "meta": [
+    "이 용병단 머지: 디펜스:745"
+   ],
+   "names": [
+    "DREAM CASTLE",
+    "DREAM CASTLE LIMITED",
+    "이 용병단 머지: 디펜스",
+    "이 용병단 머지 TD",
+    "이 용병단 머지 : 디펜스"
+   ],
+   "domains": [
+    "hkdreamcastle.com"
+   ],
+   "candidates": 2,
+   "previews": 10,
+   "failed": 6,
+   "checked": [
+    {
+     "name": "BLUE PLANET JOY LIMITED",
+     "region": "",
+     "from": "도메인 'hkdreamcastle.com'",
+     "recent": 55,
+     "previews": 10,
+     "failed": 6,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.mocacorp.tile": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-16T00:19:54Z",
+  "google_log": {
+   "meta": [
+    "타일 킹 - 트리플 매치:0",
+    "타일킹-트리플매치:0",
+    "타일 킹:1",
+    "타일킹:0",
+    "Moca:32234"
+   ],
+   "names": [
+    "Moca"
+   ],
+   "domains": [
+    "moca.org"
+   ],
+   "candidates": 9,
+   "previews": 0,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "The Museum of Contemporary Art",
+     "region": "",
+     "from": "도메인 'moca.org'",
+     "recent": 1,
+     "previews": 0,
+     "failed": 0,
+     "hit": false
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.miHoYo.GenshinImpact": {
+  "meta_pages": [],
+  "google": [
+   {
+    "id": "AR11938981451824889857",
+    "name": "COGNOSPHERE PTE. LTD.",
+    "by": "이름 'COGNOSPHERE' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "1517783697",
+  "meta_by": "",
+  "matched_at": "2026-12-16T00:24:33Z",
+  "google_log": {
+   "meta": [
+    "원신:65",
+    "COGNOSPHERE PTE. LTD.:0"
+   ],
+   "names": [
+    "COGNOSPHERE",
+    "COGNOSPHERE PTE. LTD."
+   ],
+   "domains": [
+    "hoyoverse.com"
+   ],
+   "candidates": 11,
+   "previews": 80,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "COGNOSPHERE PTE. LTD",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 1,
+     "previews": 0,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "COGNOSPHERE PTE. LTD.",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 1500,
+     "previews": 9,
+     "failed": 0,
+     "hit": true
+    },
+    {
+     "name": "COGNOSPHERE PTE. LTD.",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 44,
+     "previews": 44,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "COGNOSPHERE PTE. LTD.",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 25,
+     "previews": 25,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "COGNOSPHERE PTE. LTD.",
+     "region": "SG",
+     "from": "이름 'COGNOSPHERE'",
+     "recent": 2,
+     "previews": 0,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "WEI SUN",
+     "region": "",
+     "from": "도메인 'hoyoverse.com'",
+     "recent": 1,
+     "previews": 1,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "Ampverse Digital Co.,Ltd",
+     "region": "",
+     "from": "도메인 'hoyoverse.com'",
+     "recent": 1,
+     "previews": 1,
+     "failed": 0,
+     "hit": false
     }
    ]
   },
