@@ -4351,5 +4351,45 @@
    ]
   },
   "ver": 2
+ },
+ "com.chopchop.greatSwordRPG": {
+  "meta_pages": [],
+  "google": [
+   {
+    "id": "AR14907297405232742401",
+    "name": "(주)촙촙게임즈",
+    "by": "이름 '촙촙게임즈' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6806240746",
+  "meta_by": "",
+  "matched_at": "2026-12-16T00:10:28Z",
+  "google_log": {
+   "meta": [
+    "대검키우기:0",
+    "ChopChopGames:50001"
+   ],
+   "names": [
+    "ChopChopGames",
+    "촙촙게임즈",
+    "chopchop games"
+   ],
+   "domains": [],
+   "candidates": 1,
+   "previews": 8,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "(주)촙촙게임즈",
+     "region": "KR",
+     "from": "이름 '촙촙게임즈'",
+     "recent": 8,
+     "previews": 8,
+     "failed": 0,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2
  }
 }

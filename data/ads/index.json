@@ -1,5 +1,245 @@
 [
  {
+  "pkg": "com.mergegames.gossipharbor",
+  "name": "가십하버: 합성 & 스토리 게임",
+  "publisher": "Microfun Limited",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "Microfun Limited"
+  ],
+  "tracked_at": "2026-12-16T00:15:38Z",
+  "days": 6,
+  "meta_live": 0,
+  "google_live": 23,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 29
+ },
+ {
+  "pkg": "com.ncsoft.lineagem19",
+  "name": "리니지M",
+  "publisher": "NC Corporation",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 엔씨"
+  ],
+  "tracked_at": "2026-12-16T00:14:36Z",
+  "days": 22,
+  "meta_live": 2,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 19,
+  "meta_total": 0,
+  "google": 73
+ },
+ {
+  "pkg": "com.gof.global",
+  "name": "WOS: 화이트아웃 서바이벌",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {
+   "sales": 3
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD.",
+   "Whiteout Survival"
+  ],
+  "tracked_at": "2026-12-16T00:14:03Z",
+  "days": 26,
+  "meta_live": 17,
+  "google_live": 26,
+  "meta_new7": 22,
+  "google_new7": 4,
+  "meta": 100,
+  "meta_total": 181,
+  "google": 130
+ },
+ {
+  "pkg": "com.com2us.es.android.google.kr.normal",
+  "name": "제우스: 오만의 신",
+  "publisher": "Com2uS",
+  "charts": {
+   "sales": 2
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주) 컴투스"
+  ],
+  "tracked_at": "2026-12-16T00:13:00Z",
+  "days": 37,
+  "meta_live": 0,
+  "google_live": 6,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 136,
+  "meta_total": 0,
+  "google": 59
+ },
+ {
+  "pkg": "com.kakaogames.dokkaebi",
+  "name": "도깨비의세계",
+  "publisher": "Kakao Games Corp.",
+  "charts": {
+   "sales": 1
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 카카오게임즈"
+  ],
+  "tracked_at": "2026-12-16T00:12:29Z",
+  "days": 38,
+  "meta_live": 0,
+  "google_live": 18,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 61
+ },
+ {
+  "pkg": "com.zozicgames.kingswordidle",
+  "name": "왕검 키우기 : 방치형 RPG",
+  "publisher": "Zozic Games Inc.",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "왕검 키우기",
+   "주식회사 조직게임즈"
+  ],
+  "tracked_at": "2026-12-16T00:11:57Z",
+  "days": 7,
+  "meta_live": 42,
+  "google_live": 20,
+  "meta_new7": 9,
+  "google_new7": 11,
+  "meta": 55,
+  "meta_total": 100,
+  "google": 22
+ },
+ {
+  "pkg": "com.blackhammer.ember",
+  "name": "잔불의 기사 키우기: 방치형 RPG",
+  "publisher": "Black Hammer",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-16T00:11:46Z",
+  "days": 5,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.playstrom.keycap",
+  "name": "마이 키캡 — 힐링 클리커",
+  "publisher": "SayGames Ltd",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-16T00:11:36Z",
+  "days": 2,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.elementagames.silverpalace.google",
+  "name": "실버 팰리스",
+  "publisher": "Elementa Games",
+  "charts": {
+   "popular": 2
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "上海乐元素世界科技有限公司",
+   "메이드 협회"
+  ],
+  "tracked_at": "2026-12-16T00:11:00Z",
+  "days": 1,
+  "meta_live": 30,
+  "google_live": 4,
+  "meta_new7": 39,
+  "google_new7": 4,
+  "meta": 39,
+  "meta_total": 155,
+  "google": 15
+ },
+ {
+  "pkg": "com.chopchop.greatSwordRPG",
+  "name": "대검키우기",
+  "publisher": "ChopChopGames",
+  "charts": {
+   "popular": 1
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "(주)촙촙게임즈"
+  ],
+  "tracked_at": "2026-12-16T00:10:28Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 1,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 8
+ },
+ {
   "pkg": "com.fatmerge.global",
   "name": "테이스티 트레블: 합성 게임",
   "publisher": "Century Games PTE. LTD.",
@@ -89,104 +329,6 @@
   "google": 0
  },
  {
-  "pkg": "com.ncsoft.lineagem19",
-  "name": "리니지M",
-  "publisher": "NC Corporation",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-15",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "리니지M",
-   "주식회사 엔씨"
-  ],
-  "tracked_at": "2026-12-15T00:09:43Z",
-  "days": 21,
-  "meta_live": 2,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 2,
-  "meta": 19,
-  "meta_total": 2,
-  "google": 73
- },
- {
-  "pkg": "com.gof.global",
-  "name": "WOS: 화이트아웃 서바이벌",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {
-   "sales": 3
-  },
-  "rank_date": "2026-12-15",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD.",
-   "Whiteout Survival"
-  ],
-  "tracked_at": "2026-12-15T00:08:53Z",
-  "days": 25,
-  "meta_live": 28,
-  "google_live": 26,
-  "meta_new7": 22,
-  "google_new7": 5,
-  "meta": 100,
-  "meta_total": 181,
-  "google": 130
- },
- {
-  "pkg": "com.com2us.es.android.google.kr.normal",
-  "name": "제우스: 오만의 신",
-  "publisher": "Com2uS",
-  "charts": {
-   "sales": 2
-  },
-  "rank_date": "2026-12-15",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주) 컴투스"
-  ],
-  "tracked_at": "2026-12-15T00:07:40Z",
-  "days": 36,
-  "meta_live": 0,
-  "google_live": 6,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 136,
-  "meta_total": 0,
-  "google": 59
- },
- {
-  "pkg": "com.kakaogames.dokkaebi",
-  "name": "도깨비의세계",
-  "publisher": "Kakao Games Corp.",
-  "charts": {
-   "sales": 1
-  },
-  "rank_date": "2026-12-15",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 카카오게임즈"
-  ],
-  "tracked_at": "2026-12-15T00:07:24Z",
-  "days": 37,
-  "meta_live": 0,
-  "google_live": 18,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 61
- },
- {
   "pkg": "com.CircleGames.TidyRoom",
   "name": "방 정리하기!",
   "publisher": "Circle Games Teknoloji A.Ş.",
@@ -222,75 +364,6 @@
   "aliases": [],
   "tracked_at": "2026-12-15T00:07:01Z",
   "days": 6,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.zozicgames.kingswordidle",
-  "name": "왕검 키우기 : 방치형 RPG",
-  "publisher": "Zozic Games Inc.",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-12-15",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "왕검 키우기",
-   "주식회사 조직게임즈"
-  ],
-  "tracked_at": "2026-12-15T00:06:29Z",
-  "days": 6,
-  "meta_live": 54,
-  "google_live": 20,
-  "meta_new7": 14,
-  "google_new7": 12,
-  "meta": 55,
-  "meta_total": 95,
-  "google": 22
- },
- {
-  "pkg": "com.playstrom.keycap",
-  "name": "마이 키캡 — 힐링 클리커",
-  "publisher": "SayGames Ltd",
-  "charts": {
-   "popular": 2
-  },
-  "rank_date": "2026-12-15",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-15T00:06:17Z",
-  "days": 1,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.blackhammer.ember",
-  "name": "잔불의 기사 키우기: 방치형 RPG",
-  "publisher": "Black Hammer",
-  "charts": {
-   "popular": 1
-  },
-  "rank_date": "2026-12-15",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-15T00:06:06Z",
-  "days": 4,
   "meta_live": 0,
   "google_live": 0,
   "meta_new7": 0,
@@ -363,31 +436,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 19
- },
- {
-  "pkg": "com.mergegames.gossipharbor",
-  "name": "가십하버: 합성 & 스토리 게임",
-  "publisher": "Microfun Limited",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-12-14",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "Microfun Limited"
-  ],
-  "tracked_at": "2026-12-14T00:20:58Z",
-  "days": 5,
-  "meta_live": 0,
-  "google_live": 23,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 28
  },
  {
   "pkg": "com.cookapps.roaddefense",
@@ -543,29 +591,6 @@
   "meta": 13,
   "meta_total": 13,
   "google": 0
- },
- {
-  "pkg": "com.elementagames.silverpalace.google",
-  "name": "실버 팰리스",
-  "publisher": "Elementa Games",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "上海乐元素世界科技有限公司",
-   "메이드 협회"
-  ],
-  "tracked_at": "2026-12-12T00:10:50Z",
-  "days": 0,
-  "meta_live": 30,
-  "google_live": 12,
-  "meta_new7": 30,
-  "google_new7": 2,
-  "meta": 30,
-  "meta_total": 52,
-  "google": 12
  },
  {
   "pkg": "com.superpixel.undyinghero",
