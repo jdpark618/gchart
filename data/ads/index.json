@@ -1,5 +1,203 @@
 [
  {
+  "pkg": "com.playrix.gardenscapes",
+  "name": "꿈의 정원 (Gardenscapes)",
+  "publisher": "Playrix",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Playrix"
+  ],
+  "tracked_at": "2026-12-17T00:22:42Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 194
+ },
+ {
+  "pkg": "com.percent.aos.luckydefense",
+  "name": "운빨존많겜",
+  "publisher": "111%",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-11-26",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "111퍼센트 주식회사"
+  ],
+  "tracked_at": "2026-12-17T00:21:07Z",
+  "days": 3,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 17
+ },
+ {
+  "pkg": "com.nhnent.pokerclassic",
+  "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
+  "publisher": "NHN Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-17T00:19:58Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.proximabeta.nikke",
+  "name": "승리의 여신: 니케",
+  "publisher": "Level Infinite",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-11-26",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-17T00:18:59Z",
+  "days": 18,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 59,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.oakever.meowdoku",
+  "name": "Meowdoku: 두뇌 퍼즐 게임",
+  "publisher": "Oakever Games",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Meowdoku"
+  ],
+  "tracked_at": "2026-12-17T00:17:27Z",
+  "days": 0,
+  "meta_live": 61,
+  "google_live": 0,
+  "meta_new7": 35,
+  "google_new7": 0,
+  "meta": 61,
+  "meta_total": 1510,
+  "google": 0
+ },
+ {
+  "pkg": "com.playworks.aos.darkedenr",
+  "name": "다크에덴R",
+  "publisher": "Playworks. Corporation",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "다크에덴R"
+  ],
+  "tracked_at": "2026-12-17T00:17:00Z",
+  "days": 0,
+  "meta_live": 4,
+  "google_live": 0,
+  "meta_new7": 4,
+  "google_new7": 0,
+  "meta": 4,
+  "meta_total": 4,
+  "google": 0
+ },
+ {
+  "pkg": "com.mocacorp.sudoku",
+  "name": "스도쿠",
+  "publisher": "Moca",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Easybrain Ltd"
+  ],
+  "tracked_at": "2026-12-17T00:16:47Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 2
+ },
+ {
+  "pkg": "com.noriworks.gm",
+  "name": "고스톱M : 데이터 필요없는 맞고 게임",
+  "publisher": "Noriworks",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2026-12-10",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Noriworks"
+  ],
+  "tracked_at": "2026-12-17T00:15:37Z",
+  "days": 6,
+  "meta_live": 8,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 8,
+  "meta_total": 8,
+  "google": 0
+ },
+ {
+  "pkg": "find.tidy.house.sort.puzzle.game",
+  "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
+  "publisher": "Shycheese",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-17T00:15:26Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.elementagames.silverpalace.google",
   "name": "실버 팰리스",
   "publisher": "Elementa Games",
@@ -1033,28 +1231,6 @@
   "google": 21
  },
  {
-  "pkg": "com.playrix.gardenscapes",
-  "name": "꿈의 정원 (Gardenscapes)",
-  "publisher": "Playrix",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Playrix"
-  ],
-  "tracked_at": "2026-12-10T00:23:32Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 81,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 194
- },
- {
   "pkg": "com.percent.aos.cooptd",
   "name": "협타디: 협동 타워 디펜스",
   "publisher": "Supermagic",
@@ -1077,138 +1253,6 @@
   "meta": 154,
   "meta_total": 500,
   "google": 22
- },
- {
-  "pkg": "com.nhnent.pokerclassic",
-  "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
-  "publisher": "NHN Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-10T00:22:41Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.percent.aos.luckydefense",
-  "name": "운빨존많겜",
-  "publisher": "111%",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-11-26",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "111퍼센트 주식회사"
-  ],
-  "tracked_at": "2026-12-10T00:22:15Z",
-  "days": 3,
-  "meta_live": 0,
-  "google_live": 9,
-  "meta_new7": 0,
-  "google_new7": 1,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 17
- },
- {
-  "pkg": "com.proximabeta.nikke",
-  "name": "승리의 여신: 니케",
-  "publisher": "Level Infinite",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-26",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-10T00:20:13Z",
-  "days": 18,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 59,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "find.tidy.house.sort.puzzle.game",
-  "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
-  "publisher": "Shycheese",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-10T00:19:52Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.mocacorp.sudoku",
-  "name": "스도쿠",
-  "publisher": "Moca",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Easybrain Ltd"
-  ],
-  "tracked_at": "2026-12-10T00:19:23Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 2
- },
- {
-  "pkg": "com.noriworks.gm",
-  "name": "고스톱M : 데이터 필요없는 맞고 게임",
-  "publisher": "Noriworks",
-  "charts": {
-   "popular": 5
-  },
-  "rank_date": "2026-12-10",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Noriworks"
-  ],
-  "tracked_at": "2026-12-10T00:12:25Z",
-  "days": 6,
-  "meta_live": 8,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 8,
-  "meta_total": 8,
-  "google": 0
  },
  {
   "pkg": "com.gamedots.seasideescape",
@@ -2108,26 +2152,6 @@
   "aliases": [],
   "tracked_at": "2026-11-24T16:07:41Z",
   "days": 6,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.oakever.meowdoku",
-  "name": "Meowdoku: 두뇌 퍼즐 게임",
-  "publisher": "Oakever Games",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-24T01:59:03Z",
-  "days": 0,
   "meta_live": 0,
   "google_live": 0,
   "meta_new7": 0,

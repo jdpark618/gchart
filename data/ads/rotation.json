@@ -1,5 +1,4 @@
 {
- "day": "2026-12-17",
  "top5": {
   "com.chopchop.greatSwordRPG": {
    "name": "대검키우기",
@@ -98,6 +97,81 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-17",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-17",
+ "rotation": {
+  "find.tidy.house.sort.puzzle.game": {
+   "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
+   "pkg": "find.tidy.house.sort.puzzle.game",
+   "publisher": "Shycheese",
+   "ranks": {},
+   "date": "2026-12-17",
+   "chart": "popular"
+  },
+  "com.noriworks.gm": {
+   "name": "고스톱M : 데이터 필요없는 맞고 게임",
+   "pkg": "com.noriworks.gm",
+   "publisher": "Noriworks",
+   "ranks": {},
+   "date": "2026-12-17",
+   "chart": "popular"
+  },
+  "com.mocacorp.sudoku": {
+   "name": "스도쿠",
+   "pkg": "com.mocacorp.sudoku",
+   "publisher": "Moca",
+   "ranks": {},
+   "date": "2026-12-17",
+   "chart": "popular"
+  },
+  "com.playworks.aos.darkedenr": {
+   "name": "다크에덴R",
+   "pkg": "com.playworks.aos.darkedenr",
+   "publisher": "Playworks. Corporation",
+   "ranks": {},
+   "date": "2026-12-17",
+   "chart": "popular"
+  },
+  "com.oakever.meowdoku": {
+   "name": "Meowdoku: 두뇌 퍼즐 게임",
+   "pkg": "com.oakever.meowdoku",
+   "publisher": "Oakever Games",
+   "ranks": {},
+   "date": "2026-12-17",
+   "chart": "popular"
+  },
+  "com.proximabeta.nikke": {
+   "name": "승리의 여신: 니케",
+   "pkg": "com.proximabeta.nikke",
+   "publisher": "Level Infinite",
+   "ranks": {},
+   "date": "2026-12-17",
+   "chart": "sales"
+  },
+  "com.nhnent.pokerclassic": {
+   "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
+   "pkg": "com.nhnent.pokerclassic",
+   "publisher": "NHN Corp.",
+   "ranks": {},
+   "date": "2026-12-17",
+   "chart": "sales"
+  },
+  "com.percent.aos.luckydefense": {
+   "name": "운빨존많겜",
+   "pkg": "com.percent.aos.luckydefense",
+   "publisher": "111%",
+   "ranks": {},
+   "date": "2026-12-17",
+   "chart": "sales"
+  },
+  "com.playrix.gardenscapes": {
+   "name": "꿈의 정원 (Gardenscapes)",
+   "pkg": "com.playrix.gardenscapes",
+   "publisher": "Playrix",
+   "ranks": {},
    "date": "2026-12-17",
    "chart": "sales"
   }

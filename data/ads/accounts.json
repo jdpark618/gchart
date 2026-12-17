@@ -866,7 +866,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-03T00:15:37Z"
+  "rematched_at": "2026-12-17T00:15:37Z"
  },
  "com.standegg.teamdefense": {
   "meta_pages": [],
@@ -2041,22 +2041,20 @@
   "meta_by": "검색어 'Meowdoku' → 광고 링크의 Play 패키지",
   "matched_at": "2026-11-24T01:59:03Z",
   "google_log": {
-   "meta": [
-    "Meowdoku: 두뇌 퍼즐 게임:1",
-    "Meowdoku:1215"
-   ],
+   "meta": [],
    "names": [
     "Oakever Games",
-    "OAKEVER GAMES PTE. LTD.",
-    "Meowdoku"
+    "OAKEVER GAMES PTE. LTD."
    ],
    "domains": [],
    "candidates": 0,
-   "previews": 0,
-   "failed": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
    "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-17T00:17:27Z"
  },
  "com.smilegate.eclipse.stove.google": {
   "meta_pages": [
@@ -2536,98 +2534,14 @@
     "NHN Corp.",
     "엔에이치엔"
    ],
-   "domains": [
-    "hangame.com",
-    "nhn.com"
-   ],
-   "candidates": 20,
-   "previews": 46,
-   "failed": 0,
-   "checked": [
-    {
-     "name": "NHN",
-     "region": "KR",
-     "from": "이름 'NHN'",
-     "recent": 1,
-     "previews": 1,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "엔에이치엔 주식회사",
-     "region": "KR",
-     "from": "이름 '엔에이치엔'",
-     "recent": 8,
-     "previews": 2,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "엔에이치엔 주식회사",
-     "region": "KR",
-     "from": "이름 '엔에이치엔'",
-     "recent": 9,
-     "previews": 9,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "NHNAD",
-     "region": "KR",
-     "from": "이름 'NHN'",
-     "recent": 126,
-     "previews": 14,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "NHN KCP",
-     "region": "KR",
-     "from": "이름 'NHN'",
-     "recent": 4,
-     "previews": 4,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "엔에이치엔데이터",
-     "region": "KR",
-     "from": "이름 '엔에이치엔'",
-     "recent": 5,
-     "previews": 0,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "엔에이치엔데이터",
-     "region": "KR",
-     "from": "이름 '엔에이치엔'",
-     "recent": 1,
-     "previews": 1,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "엔에이치엔링크(주)",
-     "region": "KR",
-     "from": "이름 '엔에이치엔'",
-     "recent": 22,
-     "previews": 15,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "엔에이치엔클라우드 주식회사",
-     "region": "KR",
-     "from": "도메인→이름 '엔에이치엔클라우드'",
-     "recent": 2,
-     "previews": 0,
-     "failed": 0,
-     "hit": false
-    }
-   ]
+   "domains": [],
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
-  "rematched_at": "2026-12-03T00:20:12Z",
+  "rematched_at": "2026-12-17T00:19:58Z",
   "ver": 2
  },
  "com.gamedots.seasideescape": {
@@ -4596,5 +4510,32 @@
     }
    ]
   }
+ },
+ "com.playworks.aos.darkedenr": {
+  "meta_pages": [
+   "1402034119653349"
+  ],
+  "google": [],
+  "ios": "6806967283",
+  "meta_by": "검색어 '다크에덴R' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-17T00:17:00Z",
+  "google_log": {
+   "meta": [
+    "다크에덴R:4"
+   ],
+   "names": [
+    "Playworks",
+    "Playworks. Corporation",
+    "플레이웍스",
+    "플레이웍스 주식회사",
+    "다크에덴R"
+   ],
+   "domains": [],
+   "candidates": 5,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
  }
 }
