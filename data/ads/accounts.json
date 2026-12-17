@@ -3090,10 +3090,10 @@
   "matched_at": "2026-11-29T00:18:42Z",
   "google_log": {
    "meta": [
-    "로테이트 링스 (Rotate Rings):5",
-    "로테이트 링스:5",
-    "로테이트링스:19",
-    "Nebula  Studio:366"
+    "로테이트 링스 (Rotate Rings):0",
+    "로테이트 링스:0",
+    "로테이트링스:0",
+    "Nebula  Studio:369"
    ],
    "names": [
     "Nebula Studio",
@@ -3101,14 +3101,13 @@
     "HURELAX PTE. LTD."
    ],
    "domains": [],
-   "candidates": 0,
-   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
-   "previews": null,
-   "failed": null,
+   "candidates": 7,
+   "previews": 0,
+   "failed": 0,
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-08T00:08:11Z"
+  "rematched_at": "2026-12-17T00:08:16Z"
  },
  "com.epidgames.trickcalrevive": {
   "meta_pages": [],
@@ -4562,5 +4561,40 @@
    ]
   },
   "ver": 2
+ },
+ "com.storytaco.pc14mclient": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-17T00:07:30Z",
+  "google_log": {
+   "meta": [
+    "두근두근 경비 일기!:0",
+    "두근두근경비일기!:1",
+    "StoryTaco.Inc:2"
+   ],
+   "names": [
+    "StoryTaco",
+    "StoryTaco.Inc",
+    "스토리타코"
+   ],
+   "domains": [],
+   "candidates": 1,
+   "error": "소재 미리보기 2건 중 1건 실패 (일시 차단일 수 있음)",
+   "previews": 2,
+   "failed": 1,
+   "checked": [
+    {
+     "name": "주식회사 스토리타코",
+     "region": "KR",
+     "from": "이름 '스토리타코'",
+     "recent": 2,
+     "previews": 2,
+     "failed": 1,
+     "hit": false
+    }
+   ]
+  }
  }
 }
