@@ -87,6 +87,7 @@ def rank_only(g):
 
 
 skipped = ran = rematched = previews = used = last_open = gblock = 0
+noacc = {'Meta': [], 'Google': []}   # 12/17: 계정 없음은 매체별 한 줄로 (게임마다 줄을 쓰면 12줄 한도를 채워 뒤쪽 게임의 차단 경고가 잘렸음)
 for g in picks.values():
     before = load(ap, {}).get(g['pkg'])
     if g['pkg'] in recent:
@@ -114,7 +115,7 @@ for g in picks.values():
         msgs.append(['x', f'{n}: 추적 실패 (종료 코드 {rc})']); last_open = 0; continue
     m, gg = res.get('meta', {}), res.get('google', {})
     if m.get('error'): msgs.append(['x', f"{n}: Meta 오류 {m['error'][:80]}"])
-    elif any(l.get('skip') for l in m.get('log', [])): msgs.append(['w', f'{n}: Meta 계정 없음'])
+    elif any(l.get('skip') for l in m.get('log', [])): noacc['Meta'].append(n)
     rt = next((l for l in m.get('log', []) if l.get('retry')), None)
     if rt and rt.get('got', 1): msgs.append(['r', f"{n}: Meta 0건 → 30초 뒤 재시도 → {rt.get('got', len(m.get('ads', [])))}건"])
     elif rt: msgs.append(['w', f"{n}: Meta 재시도도 0건 → 저장된 소재 유지"])   # 11/25: 전엔 저장된 수를 재시도 결과처럼 보여 줌
@@ -130,7 +131,7 @@ for g in picks.values():
     elif 'Google 차단' in str(gg.get('error', '')): gblock += 1; msgs.append(['w', f'{n}: Google 차단 (3번 시도) → 보충 추적에서 다른 서버로'])
     elif gg.get('error'): msgs.append(['x', f"{n}: Google 오류 {gg['error'][:80]}"])
     if gg.get('advertisers') and not gg.get('error'): gblock = 0   # 실제로 Google 을 조회해 성공했을 때만 연속 차단을 끊음
-    elif not gg.get('advertisers'): msgs.append(['w', f'{n}: Google 계정 없음'])
+    elif not gg.get('advertisers'): noacc['Google'].append(n)
     cs = gg.get('candidates') or []
     left, first = sum(c.get('failed') or 0 for c in cs), sum(c.get('failedFirst') or 0 for c in cs)
     last_open = sum(c.get('opened') or 0 for c in cs); used += last_open
@@ -145,6 +146,7 @@ for g in picks.values():
     elif first: msgs.append(['r', f'{n}: Google 미리보기 {first}건 실패 → 재시도로 복구'])
     if gg.get('retry'): msgs.append(['r', f"{n}: Google 0건 → 30초 뒤 재시도 → {len(gg.get('ads', []))}건"])
 ok = not any(t == 'x' for t, _ in msgs)
+msgs += [['w', f'{k} 계정 없음 {len(v)}개', v] for k, v in noacc.items() if v]   # 세 번째 칸 = 게임 목록 (/admin 이 펼쳐서 보여 줌)
 head = ['o' if ok else 'x', f'{LABEL} {ran}개' + (f' · 6시간 안에 조회해 건너뜀 {skipped}' if skipped else '') + f" · Google 미리보기 {used}건 · 서버 IP {os.environ.get('RUNNER_IP', '알 수 없음')}"]
 order = {'x': 0, 'r': 1, 'w': 2, 'm': 3}
 runlog.add(CAT, '05:30' if STAGE == 'top5' else '이어서', START, ok, [head] + sorted(msgs, key=lambda x: order.get(x[0], 3)))

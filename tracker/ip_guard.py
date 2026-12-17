@@ -29,8 +29,8 @@ def used_ips():
         try: rec = json.load(open(os.path.join(ROOT, 'data', 'runlog', day, f'{cat}.json'), encoding='utf-8'))
         except Exception: continue
         for a in rec.get('attempts', []):
-            for _, t in a.get('msgs', []):
-                m = re.search(r'서버 IP ([0-9a-fA-F.:]+)', t)
+            for x in a.get('msgs', []):   # 12/17: 줄에 세 번째 칸(게임 목록)이 붙을 수 있음
+                m = re.search(r'서버 IP ([0-9a-fA-F.:]+)', str(x[1]))
                 if m: out.add(m.group(1))
     return out
 
