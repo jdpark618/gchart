@@ -14,12 +14,12 @@
   "tracked_at": "2026-12-17T00:22:42Z",
   "days": 0,
   "meta_live": 0,
-  "google_live": 0,
+  "google_live": 63,
   "meta_new7": 0,
-  "google_new7": 0,
+  "google_new7": 6,
   "meta": 0,
   "meta_total": 0,
-  "google": 194
+  "google": 201
  },
  {
   "pkg": "com.percent.aos.luckydefense",
@@ -38,12 +38,12 @@
   "tracked_at": "2026-12-17T00:21:07Z",
   "days": 3,
   "meta_live": 0,
-  "google_live": 0,
+  "google_live": 8,
   "meta_new7": 0,
-  "google_new7": 0,
+  "google_new7": 1,
   "meta": 0,
   "meta_total": 0,
-  "google": 17
+  "google": 18
  },
  {
   "pkg": "com.nhnent.pokerclassic",
