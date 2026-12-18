@@ -1,5 +1,211 @@
 [
  {
+  "pkg": "com.rxjhglkr.gp",
+  "name": "열혈강호: 넥스트",
+  "publisher": "Kingnet Technology Limited",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "열혈강호: NEXT",
+   "열혈강호: 넥스트"
+  ],
+  "tracked_at": "2026-12-18T00:24:33Z",
+  "days": 0,
+  "meta_live": 24,
+  "google_live": 0,
+  "meta_new7": 14,
+  "google_new7": 0,
+  "meta": 156,
+  "meta_total": 24,
+  "google": 0
+ },
+ {
+  "pkg": "com.nexon.devcat.mm",
+  "name": "마비노기 모바일",
+  "publisher": "NEXON Company",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "마비노기 모바일"
+  ],
+  "tracked_at": "2026-12-18T00:23:13Z",
+  "days": 0,
+  "meta_live": 38,
+  "google_live": 0,
+  "meta_new7": 38,
+  "google_new7": 0,
+  "meta": 38,
+  "meta_total": 61,
+  "google": 0
+ },
+ {
+  "pkg": "com.run.tower.defense",
+  "name": "킹샷:Kingshot",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-11-27",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD.",
+   "Kingshot"
+  ],
+  "tracked_at": "2026-12-18T00:22:06Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 41,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 32,
+  "meta_total": 4960,
+  "google": 51
+ },
+ {
+  "pkg": "net.gameduo.el",
+  "name": "일랜시아 모바일",
+  "publisher": "Gameduo",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "Elancia Mobile",
+   "주식회사 게임듀오"
+  ],
+  "tracked_at": "2026-12-18T00:21:35Z",
+  "days": 0,
+  "meta_live": 31,
+  "google_live": 9,
+  "meta_new7": 4,
+  "google_new7": 0,
+  "meta": 122,
+  "meta_total": 60,
+  "google": 50
+ },
+ {
+  "pkg": "com.dreamgames.royalmatch",
+  "name": "로얄 매치 Royal Match",
+  "publisher": "Dream Games, Ltd.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Dream Games Publishing Ltd"
+  ],
+  "tracked_at": "2026-12-18T00:21:21Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 35,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 50
+ },
+ {
+  "pkg": "com.noriworks.kg",
+  "name": "국민 고스톱",
+  "publisher": "Noriworks",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-18T00:20:19Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "puzzle.yarn.sort.craze",
+  "name": "Yarn Sort Craze!",
+  "publisher": "Brave Labs",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Brave HK Limited"
+  ],
+  "tracked_at": "2026-12-18T00:17:07Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 23,
+  "meta_new7": 0,
+  "google_new7": 8,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 27
+ },
+ {
+  "pkg": "com.mobirix.hamdoku",
+  "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
+  "publisher": "mobirix",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Mobirix-en",
+   "주식회사 모비릭스"
+  ],
+  "tracked_at": "2026-12-18T00:16:36Z",
+  "days": 2,
+  "meta_live": 31,
+  "google_live": 13,
+  "meta_new7": 2,
+  "google_new7": 0,
+  "meta": 48,
+  "meta_total": 200,
+  "google": 21
+ },
+ {
+  "pkg": "com.roblox.client",
+  "name": "로블록스 (Roblox)",
+  "publisher": "Roblox Corporation",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "ROBLOX Corporation"
+  ],
+  "tracked_at": "2026-12-18T00:16:05Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 35,
+  "meta_new7": 0,
+  "google_new7": 5,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 56
+ },
+ {
   "pkg": "com.nexon.ma",
   "name": "메이플 키우기",
   "publisher": "NEXON Company",
@@ -1093,148 +1299,6 @@
   "google": 0
  },
  {
-  "pkg": "com.rxjhglkr.gp",
-  "name": "열혈강호: 넥스트",
-  "publisher": "Kingnet Technology Limited",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "열혈강호: NEXT",
-   "열혈강호: 넥스트"
-  ],
-  "tracked_at": "2026-12-11T00:16:27Z",
-  "days": 0,
-  "meta_live": 48,
-  "google_live": 0,
-  "meta_new7": 26,
-  "google_new7": 0,
-  "meta": 137,
-  "meta_total": 80,
-  "google": 0
- },
- {
-  "pkg": "com.run.tower.defense",
-  "name": "킹샷:Kingshot",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-27",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD.",
-   "Kingshot"
-  ],
-  "tracked_at": "2026-12-11T00:15:45Z",
-  "days": 1,
-  "meta_live": 0,
-  "google_live": 42,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 31,
-  "meta_total": 5101,
-  "google": 51
- },
- {
-  "pkg": "com.dreamgames.royalmatch",
-  "name": "로얄 매치 Royal Match",
-  "publisher": "Dream Games, Ltd.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Dream Games Publishing Ltd"
-  ],
-  "tracked_at": "2026-12-11T00:15:29Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 35,
-  "meta_new7": 0,
-  "google_new7": 2,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 50
- },
- {
-  "pkg": "net.gameduo.el",
-  "name": "일랜시아 모바일",
-  "publisher": "Gameduo",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "Elancia Mobile",
-   "주식회사 게임듀오"
-  ],
-  "tracked_at": "2026-12-11T00:12:34Z",
-  "days": 0,
-  "meta_live": 32,
-  "google_live": 17,
-  "meta_new7": 32,
-  "google_new7": 1,
-  "meta": 103,
-  "meta_total": 119,
-  "google": 49
- },
- {
-  "pkg": "com.roblox.client",
-  "name": "로블록스 (Roblox)",
-  "publisher": "Roblox Corporation",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "ROBLOX Corporation"
-  ],
-  "tracked_at": "2026-12-11T00:12:15Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 29,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 50
- },
- {
-  "pkg": "com.mobirix.hamdoku",
-  "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
-  "publisher": "mobirix",
-  "charts": {
-   "popular": 4
-  },
-  "rank_date": "2026-12-11",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Mobirix-en",
-   "주식회사 모비릭스"
-  ],
-  "tracked_at": "2026-12-11T00:08:07Z",
-  "days": 2,
-  "meta_live": 33,
-  "google_live": 13,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 43,
-  "meta_total": 195,
-  "google": 21
- },
- {
   "pkg": "com.percent.aos.cooptd",
   "name": "협타디: 협동 타워 디펜스",
   "publisher": "Supermagic",
@@ -1289,26 +1353,6 @@
   ],
   "aliases": [],
   "tracked_at": "2026-12-09T00:27:24Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.noriworks.kg",
-  "name": "국민 고스톱",
-  "publisher": "Noriworks",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-09T00:20:48Z",
   "days": 0,
   "meta_live": 0,
   "google_live": 0,
@@ -1473,26 +1517,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 120
- },
- {
-  "pkg": "puzzle.yarn.sort.craze",
-  "name": "Yarn Sort Craze!",
-  "publisher": "Brave Labs",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-07T00:13:21Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "com.highbrow.games.tkr",

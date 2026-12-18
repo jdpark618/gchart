@@ -1,5 +1,4 @@
 {
- "day": "2026-12-18",
  "top5": {
   "com.storytaco.pc14mclient": {
    "name": "두근두근 경비 일기!",
@@ -98,6 +97,81 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-18",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-18",
+ "rotation": {
+  "com.roblox.client": {
+   "name": "로블록스 (Roblox)",
+   "pkg": "com.roblox.client",
+   "publisher": "Roblox Corporation",
+   "ranks": {},
+   "date": "2026-12-18",
+   "chart": "popular"
+  },
+  "com.mobirix.hamdoku": {
+   "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
+   "pkg": "com.mobirix.hamdoku",
+   "publisher": "mobirix",
+   "ranks": {},
+   "date": "2026-12-18",
+   "chart": "popular"
+  },
+  "puzzle.yarn.sort.craze": {
+   "name": "Yarn Sort Craze!",
+   "pkg": "puzzle.yarn.sort.craze",
+   "publisher": "Brave Labs",
+   "ranks": {},
+   "date": "2026-12-18",
+   "chart": "popular"
+  },
+  "com.noriworks.kg": {
+   "name": "국민 고스톱",
+   "pkg": "com.noriworks.kg",
+   "publisher": "Noriworks",
+   "ranks": {},
+   "date": "2026-12-18",
+   "chart": "popular"
+  },
+  "com.dreamgames.royalmatch": {
+   "name": "로얄 매치 Royal Match",
+   "pkg": "com.dreamgames.royalmatch",
+   "publisher": "Dream Games, Ltd.",
+   "ranks": {},
+   "date": "2026-12-18",
+   "chart": "sales"
+  },
+  "net.gameduo.el": {
+   "name": "일랜시아 모바일",
+   "pkg": "net.gameduo.el",
+   "publisher": "Gameduo",
+   "ranks": {},
+   "date": "2026-12-18",
+   "chart": "sales"
+  },
+  "com.run.tower.defense": {
+   "name": "킹샷:Kingshot",
+   "pkg": "com.run.tower.defense",
+   "publisher": "Century Games PTE. LTD.",
+   "ranks": {},
+   "date": "2026-12-18",
+   "chart": "sales"
+  },
+  "com.nexon.devcat.mm": {
+   "name": "마비노기 모바일",
+   "pkg": "com.nexon.devcat.mm",
+   "publisher": "NEXON Company",
+   "ranks": {},
+   "date": "2026-12-18",
+   "chart": "sales"
+  },
+  "com.rxjhglkr.gp": {
+   "name": "열혈강호: 넥스트",
+   "pkg": "com.rxjhglkr.gp",
+   "publisher": "Kingnet Technology Limited",
+   "ranks": {},
    "date": "2026-12-18",
    "chart": "sales"
   }

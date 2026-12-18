@@ -1229,9 +1229,9 @@
   "matched_at": "2026-11-20T01:08:00Z",
   "google_log": {
    "meta": [
-    "로블록스 (Roblox):9",
-    "로블록스(Roblox):9",
-    "로블록스:35",
+    "로블록스 (Roblox):6",
+    "로블록스(Roblox):6",
+    "로블록스:50",
     "Roblox Corporation:19"
    ],
    "names": [
@@ -1245,7 +1245,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-04T00:15:21Z"
+  "rematched_at": "2026-12-18T00:16:05Z"
  },
  "com.dreamgames.royalmatch": {
   "meta_pages": [],
@@ -1817,7 +1817,7 @@
   "matched_at": "2026-11-23T00:02:58Z",
   "google_log": {
    "meta": [
-    "국민 고스톱:0",
+    "국민 고스톱:1",
     "국민고스톱:0",
     "Noriworks:8"
    ],
@@ -1826,14 +1826,13 @@
     "MOCA"
    ],
    "domains": [],
-   "candidates": 0,
-   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
-   "previews": null,
-   "failed": null,
+   "candidates": 8,
+   "previews": 0,
+   "failed": 0,
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-09T00:20:48Z"
+  "rematched_at": "2026-12-18T00:20:19Z"
  },
  "com.kakaogames.odin": {
   "meta_pages": [],
@@ -3625,39 +3624,43 @@
   "meta_pages": [
    "1585312371337352"
   ],
-  "google": [],
+  "google": [
+   {
+    "id": "AR06391549706027139073",
+    "name": "Brave HK Limited",
+    "by": "이름 'Brave HK' → 소재에 패키지/iOS ID"
+   }
+  ],
   "ios": "6838203800",
   "meta_by": "검색어 'Yarn Sort Craze!' → 광고 링크의 Play 패키지",
   "matched_at": "2026-12-07T00:13:21Z",
   "google_log": {
-   "meta": [
-    "Yarn Sort Craze!:39"
-   ],
+   "meta": [],
    "names": [
     "Brave Labs",
     "Brave HK",
     "Brave HK Limited",
     "Superboost Soft",
-    "Superboost Soft Limited",
-    "Yarn Sort Craze"
+    "Superboost Soft Limited"
    ],
    "domains": [],
-   "candidates": 5,
-   "error": "소재 미리보기 300건 중 145건 실패 (일시 차단일 수 있음)",
-   "previews": 300,
-   "failed": 145,
+   "candidates": 4,
+   "previews": 20,
+   "failed": 0,
    "checked": [
     {
      "name": "Brave HK Limited",
      "region": "HK",
      "from": "이름 'Brave HK'",
-     "recent": 459,
-     "previews": 300,
-     "failed": 145,
-     "hit": false
+     "recent": 507,
+     "previews": 20,
+     "failed": 0,
+     "hit": true
     }
    ]
-  }
+  },
+  "ver": 2,
+  "rematched_at": "2026-12-18T00:17:07Z"
  },
  "com.cscmobi.livestream.idle.clicker": {
   "meta_pages": [
@@ -4536,6 +4539,73 @@
    "previews": 0,
    "failed": 0,
    "checked": []
+  },
+  "ver": 2
+ },
+ "com.nexon.devcat.mm": {
+  "meta_pages": [
+   "112667143602990"
+  ],
+  "google": [],
+  "ios": "1441742921",
+  "meta_by": "검색어 '마비노기 모바일' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-18T00:23:13Z",
+  "google_log": {
+   "meta": [
+    "마비노기 모바일:61"
+   ],
+   "names": [
+    "NEXON",
+    "NEXON Company",
+    "Nexon Korea",
+    "Nexon Korea Corporation",
+    "마비노기 모바일"
+   ],
+   "domains": [
+    "nexon.com",
+    "nexon.co.jp"
+   ],
+   "candidates": 23,
+   "previews": 301,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "Nexon Korea",
+     "region": "KR",
+     "from": "이름 'NEXON'",
+     "recent": 1348,
+     "previews": 209,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "Nexon Korea Co., Ltd.",
+     "region": "KR",
+     "from": "이름 'Nexon Korea'",
+     "recent": 86,
+     "previews": 86,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "NEXON Co. Ltd",
+     "region": "JP",
+     "from": "이름 'NEXON'",
+     "recent": 2,
+     "previews": 0,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "(주)넥슨코리아",
+     "region": "",
+     "from": "도메인 'nexon.com'",
+     "recent": 994,
+     "previews": 6,
+     "failed": 0,
+     "hit": false
+    }
+   ]
   },
   "ver": 2
  }
