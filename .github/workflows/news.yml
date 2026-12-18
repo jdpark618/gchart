@@ -33,7 +33,7 @@ jobs:
           [ -n "$rg" ] && rg="AWS $rg" || { rg=$(curl -sf -m 2 -H Metadata:true 'http://169.254.169.254/metadata/instance/compute/location?api-version=2021-02-01&format=text' || true); [ -n "$rg" ] && rg="Azure $rg"; }
           echo "서버 지역: ${rg:-알 수 없음}"; echo "region=$rg" >> "$GITHUB_OUTPUT"
           ua='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36'
-          code=$(curl -s -o /dev/null -m 12 -A "$ua" -w '%{http_code}' https://bbs.ruliweb.com/news/board/531 || true)
+          code=$(curl -s -o /dev/null -m 12 -A "$ua" -w '%{http_code}' https://bbs.ruliweb.com/news/531 || true)
           echo "루리웹 응답: ${code:-없음}"
           if [ "$code" != 200 ] && [ "$REDO" -lt 2 ]; then
             gh workflow run news.yml --ref main -f redo=$((REDO + 1)) && { echo "skip=1" >> "$GITHUB_OUTPUT"; echo "다른 서버로 다시 실행 요청 ($((REDO + 1))번째) · 이 실행은 여기서 끝"; }
