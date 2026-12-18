@@ -6,6 +6,8 @@ name: Game News (게임 뉴스)
 #        GitHub 예약은 하루 8번 중 2번 정도만 돌아서 뺌 (같이 두면 늦게 도는 중복 실행이 수집 로그에 섞임)
 on:
   workflow_dispatch:
+    inputs:
+      redo: { description: '다른 서버로 다시 실행한 횟수 (자동)', required: false, default: '0' }
 
 concurrency: { group: news, cancel-in-progress: false }
 permissions:
@@ -20,12 +22,30 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: python news.py
+      # 12/18: 루리웹은 GitHub 의 AWS 서버(us-west-2 · us-east-1)에서 오는 접속에 응답하지 않음 (40번 중 실패 14번이 모두 이 서버, 성공 26번은 모두 Azure).
+      #        같은 서버에서 다시 시도해도 소용없어서, 먼저 접속을 확인하고 안 되면 새 실행(= 다른 서버 배정)을 요청하고 이 실행은 끝냄. 최대 2번.
+      - name: 루리웹 접속 확인 (안 되는 서버면 다른 서버로 다시 실행)
+        id: probe
+        env: { GH_TOKEN: '${{ github.token }}', REDO: "${{ inputs.redo || '0' }}" }
+        run: |
+          tok=$(curl -sf -m 2 -X PUT -H 'X-aws-ec2-metadata-token-ttl-seconds: 60' http://169.254.169.254/latest/api/token || true)
+          rg=$(curl -sf -m 2 ${tok:+-H "X-aws-ec2-metadata-token: $tok"} http://169.254.169.254/latest/meta-data/placement/region || true)
+          [ -n "$rg" ] && rg="AWS $rg" || { rg=$(curl -sf -m 2 -H Metadata:true 'http://169.254.169.254/metadata/instance/compute/location?api-version=2021-02-01&format=text' || true); [ -n "$rg" ] && rg="Azure $rg"; }
+          echo "서버 지역: ${rg:-알 수 없음}"; echo "region=$rg" >> "$GITHUB_OUTPUT"
+          ua='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36'
+          code=$(curl -s -o /dev/null -m 12 -A "$ua" -w '%{http_code}' https://bbs.ruliweb.com/news/board/531 || true)
+          echo "루리웹 응답: ${code:-없음}"
+          if [ "$code" != 200 ] && [ "$REDO" -lt 2 ]; then
+            gh workflow run news.yml --ref main -f redo=$((REDO + 1)) && { echo "skip=1" >> "$GITHUB_OUTPUT"; echo "다른 서버로 다시 실행 요청 ($((REDO + 1))번째) · 이 실행은 여기서 끝"; }
+          fi
+      - if: steps.probe.outputs.skip != '1'
+        run: python news.py
+        env: { NEWS_REDO: "${{ inputs.redo || '0' }}", NEWS_REGION: '${{ steps.probe.outputs.region }}' }
       # 업계 뉴스 (12/02): MTN 서정근 기자 목록 · 09시 이후 첫 실행에서 하루 한 번 (mtn.py 안에서 판단) · 루리웹 실패와 무관하게 돎
-      - if: always()
+      - if: always() && steps.probe.outputs.skip != '1'
         run: python mtn.py
       - name: Save (바뀐 경우만)
-        if: always()
+        if: always() && steps.probe.outputs.skip != '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -37,7 +57,7 @@ jobs:
       # 마케팅 보충 호출 (11/26): GitHub 예약(15:00)은 몇 시간씩 밀려서, 정시에 도는 이 뉴스 실행(Cloud Scheduler)이 대신 부름
       # 15:40 · 21:40 실행에서만 · 못 받은 Google 소재(남은 미리보기 · 차단으로 조회 실패)가 있을 때만 Ad Tracker 를 stage=fill 로 실행
       - name: 마케팅 보충 필요하면 실행
-        if: always()
+        if: always() && steps.probe.outputs.skip != '1'
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           h=$(TZ=Asia/Seoul date +%H)

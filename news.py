@@ -124,6 +124,12 @@ def main():
     return fails, secn, added, fetched
 
 
+def redo_msgs():
+    """12/18: 루리웹이 응답하지 않는 서버(AWS)면 워크플로가 새 실행을 요청함 → 몇 번째 서버인지 · 서버 지역"""
+    n, rg = int(os.environ.get('NEWS_REDO') or 0), os.environ.get('NEWS_REGION', '')
+    return [['r', f'접속 안 되는 서버 → 다른 서버로 다시 실행 {n}회' + (f' · {rg}' if rg else '')]] if n else []
+
+
 def run():
     """수집 로그 (11/25): /admin 뉴스 줄. 3시간마다 도는 실행이 하루 파일의 attempts 에 차례로 쌓임"""
     sys.path.insert(0, ROOT); import runlog
@@ -135,7 +141,7 @@ def run():
         except SiteDown as e:
             if attempt == 1:
                 retried = str(e); print('루리웹 접속 실패 → 2분 30초 뒤 다시 시도:', e); time.sleep(150); continue
-            runlog.add('news', '3시간마다', start, False, [['x', f'루리웹 접속 실패 (2번 시도): {str(e)[:100]}']]); sys.exit(1)
+            runlog.add('news', '3시간마다', start, False, [['x', f'루리웹 접속 실패 (2번 시도): {str(e)[:100]}']] + redo_msgs()); sys.exit(1)
         except Exception as e:
             runlog.add('news', '3시간마다', start, False, [['x', f'수집 중단: {str(e)[:120]}']]); raise
     nm = {'m': '모바일', 'pc': 'PC', 'cs': '콘솔'}
@@ -144,6 +150,7 @@ def run():
     msgs += [['x', f] for f in fails]
     if retried:
         msgs.append(['m', '첫 접속 실패 → 다시 시도해 성공'])
+    msgs += redo_msgs()
     msgs.append(['m', '목록 ' + ' · '.join(f'{nm[k]} {secn.get(k, 0)}' for k in nm) + (f' · 제목 보충 {fetched}' if fetched else '')])
     runlog.add('news', '3시간마다', start, not fails, msgs)
     if fails: sys.exit(1)
