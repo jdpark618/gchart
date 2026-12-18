@@ -4495,9 +4495,8 @@
    ],
    "domains": [],
    "candidates": 1,
-   "error": "소재 미리보기 2건 중 1건 실패 (일시 차단일 수 있음)",
    "previews": 2,
-   "failed": 1,
+   "failed": 0,
    "checked": [
     {
      "name": "주식회사 스토리타코",
@@ -4505,11 +4504,13 @@
      "from": "이름 '스토리타코'",
      "recent": 2,
      "previews": 2,
-     "failed": 1,
+     "failed": 0,
      "hit": false
     }
    ]
-  }
+  },
+  "ver": 2,
+  "rematched_at": "2026-12-18T00:08:35Z"
  },
  "com.playworks.aos.darkedenr": {
   "meta_pages": [
