@@ -1,5 +1,242 @@
 [
  {
+  "pkg": "com.miHoYo.GenshinImpact",
+  "name": "원신",
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-12-19",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "COGNOSPHERE PTE. LTD."
+  ],
+  "tracked_at": "2026-12-19T00:12:55Z",
+  "days": 2,
+  "meta_live": 0,
+  "google_live": 95,
+  "meta_new7": 0,
+  "google_new7": 10,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 125
+ },
+ {
+  "pkg": "com.nexon.ma",
+  "name": "메이플 키우기",
+  "publisher": "NEXON Company",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-19",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주)넥슨코리아",
+   "메이플 키우기"
+  ],
+  "tracked_at": "2026-12-19T00:09:55Z",
+  "days": 12,
+  "meta_live": 0,
+  "google_live": 38,
+  "meta_new7": 0,
+  "google_new7": 11,
+  "meta": 8,
+  "meta_total": 202,
+  "google": 146
+ },
+ {
+  "pkg": "com.com2us.es.android.google.kr.normal",
+  "name": "제우스: 오만의 신",
+  "publisher": "Com2uS",
+  "charts": {
+   "sales": 3
+  },
+  "rank_date": "2026-12-19",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주) 컴투스"
+  ],
+  "tracked_at": "2026-12-19T00:08:54Z",
+  "days": 40,
+  "meta_live": 0,
+  "google_live": 1,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 136,
+  "meta_total": 0,
+  "google": 59
+ },
+ {
+  "pkg": "com.elementagames.silverpalace.google",
+  "name": "실버 팰리스",
+  "publisher": "Elementa Games",
+  "charts": {
+   "sales": 2
+  },
+  "rank_date": "2026-12-19",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "上海乐元素世界科技有限公司",
+   "메이드 협회"
+  ],
+  "tracked_at": "2026-12-19T00:08:24Z",
+  "days": 4,
+  "meta_live": 36,
+  "google_live": 5,
+  "meta_new7": 16,
+  "google_new7": 3,
+  "meta": 55,
+  "meta_total": 139,
+  "google": 16
+ },
+ {
+  "pkg": "com.kakaogames.dokkaebi",
+  "name": "도깨비의세계",
+  "publisher": "Kakao Games Corp.",
+  "charts": {
+   "sales": 1
+  },
+  "rank_date": "2026-12-19",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 카카오게임즈"
+  ],
+  "tracked_at": "2026-12-19T00:07:49Z",
+  "days": 41,
+  "meta_live": 0,
+  "google_live": 18,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 61
+ },
+ {
+  "pkg": "com.chopchop.greatSwordRPG",
+  "name": "대검키우기",
+  "publisher": "ChopChopGames",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2026-12-19",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "(주)촙촙게임즈"
+  ],
+  "tracked_at": "2026-12-19T00:07:35Z",
+  "days": 4,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 8
+ },
+ {
+  "pkg": "com.spcomes.hellotown",
+  "name": "헬로 타운 : 신입사원 머지 성공 스토리",
+  "publisher": "Springcomes",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-19",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-19T00:07:06Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.storytaco.pc14mclient",
+  "name": "두근두근 경비 일기!",
+  "publisher": "StoryTaco.Inc",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-12-19",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-19T00:06:55Z",
+  "days": 3,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.playworks.aos.darkedenr",
+  "name": "다크에덴R",
+  "publisher": "Playworks. Corporation",
+  "charts": {
+   "popular": 2
+  },
+  "rank_date": "2026-12-19",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "다크에덴R"
+  ],
+  "tracked_at": "2026-12-19T00:06:34Z",
+  "days": 2,
+  "meta_live": 4,
+  "google_live": 0,
+  "meta_new7": 4,
+  "google_new7": 0,
+  "meta": 4,
+  "meta_total": 4,
+  "google": 0
+ },
+ {
+  "pkg": "com.goldflowgames.wuxiaggl",
+  "name": "무협의세계",
+  "publisher": "GoldFlowGames",
+  "charts": {
+   "popular": 1
+  },
+  "rank_date": "2026-12-19",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-19T00:06:10Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.rxjhglkr.gp",
   "name": "열혈강호: 넥스트",
   "publisher": "Kingnet Technology Limited",
@@ -206,129 +443,6 @@
   "google": 56
  },
  {
-  "pkg": "com.nexon.ma",
-  "name": "메이플 키우기",
-  "publisher": "NEXON Company",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-12-18",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주)넥슨코리아",
-   "메이플 키우기"
-  ],
-  "tracked_at": "2026-12-18T00:15:12Z",
-  "days": 11,
-  "meta_live": 0,
-  "google_live": 37,
-  "meta_new7": 0,
-  "google_new7": 2,
-  "meta": 8,
-  "meta_total": 211,
-  "google": 137
- },
- {
-  "pkg": "com.miHoYo.GenshinImpact",
-  "name": "원신",
-  "publisher": "COGNOSPHERE PTE. LTD.",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-18",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "COGNOSPHERE PTE. LTD."
-  ],
-  "tracked_at": "2026-12-18T00:12:26Z",
-  "days": 1,
-  "meta_live": 0,
-  "google_live": 86,
-  "meta_new7": 0,
-  "google_new7": 3,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 117
- },
- {
-  "pkg": "com.elementagames.silverpalace.google",
-  "name": "실버 팰리스",
-  "publisher": "Elementa Games",
-  "charts": {
-   "sales": 3
-  },
-  "rank_date": "2026-12-18",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "上海乐元素世界科技有限公司",
-   "메이드 협회"
-  ],
-  "tracked_at": "2026-12-18T00:11:57Z",
-  "days": 3,
-  "meta_live": 42,
-  "google_live": 4,
-  "meta_new7": 12,
-  "google_new7": 2,
-  "meta": 50,
-  "meta_total": 156,
-  "google": 15
- },
- {
-  "pkg": "com.com2us.es.android.google.kr.normal",
-  "name": "제우스: 오만의 신",
-  "publisher": "Com2uS",
-  "charts": {
-   "sales": 2
-  },
-  "rank_date": "2026-12-18",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주) 컴투스"
-  ],
-  "tracked_at": "2026-12-18T00:10:54Z",
-  "days": 39,
-  "meta_live": 0,
-  "google_live": 3,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 136,
-  "meta_total": 0,
-  "google": 59
- },
- {
-  "pkg": "com.kakaogames.dokkaebi",
-  "name": "도깨비의세계",
-  "publisher": "Kakao Games Corp.",
-  "charts": {
-   "sales": 1
-  },
-  "rank_date": "2026-12-18",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 카카오게임즈"
-  ],
-  "tracked_at": "2026-12-18T00:10:38Z",
-  "days": 40,
-  "meta_live": 0,
-  "google_live": 18,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 61
- },
- {
   "pkg": "com.nebula.rotaterings",
   "name": "로테이트 링스 (Rotate Rings)",
   "publisher": "Nebula  Studio",
@@ -364,76 +478,6 @@
   "aliases": [],
   "tracked_at": "2026-12-18T00:10:16Z",
   "days": 4,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.playworks.aos.darkedenr",
-  "name": "다크에덴R",
-  "publisher": "Playworks. Corporation",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-12-18",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "다크에덴R"
-  ],
-  "tracked_at": "2026-12-18T00:09:53Z",
-  "days": 1,
-  "meta_live": 4,
-  "google_live": 0,
-  "meta_new7": 4,
-  "google_new7": 0,
-  "meta": 4,
-  "meta_total": 4,
-  "google": 0
- },
- {
-  "pkg": "com.chopchop.greatSwordRPG",
-  "name": "대검키우기",
-  "publisher": "ChopChopGames",
-  "charts": {
-   "popular": 2
-  },
-  "rank_date": "2026-12-18",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "(주)촙촙게임즈"
-  ],
-  "tracked_at": "2026-12-18T00:09:38Z",
-  "days": 3,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 8
- },
- {
-  "pkg": "com.storytaco.pc14mclient",
-  "name": "두근두근 경비 일기!",
-  "publisher": "StoryTaco.Inc",
-  "charts": {
-   "popular": 1
-  },
-  "rank_date": "2026-12-18",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-18T00:08:35Z",
-  "days": 2,
   "meta_live": 0,
   "google_live": 0,
   "meta_new7": 0,

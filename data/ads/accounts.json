@@ -4608,5 +4608,68 @@
    ]
   },
   "ver": 2
+ },
+ "com.goldflowgames.wuxiaggl": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-19T00:06:10Z",
+  "google_log": {
+   "meta": [
+    "무협의세계:0",
+    "GoldFlowGames:4263"
+   ],
+   "names": [
+    "GoldFlowGames",
+    "골드플로우게임즈"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
+ },
+ "com.spcomes.hellotown": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "6737850281",
+  "meta_by": "",
+  "matched_at": "2026-12-19T00:07:06Z",
+  "google_log": {
+   "meta": [
+    "헬로 타운 : 신입사원 머지 성공 스토리:0",
+    "헬로 타운:1",
+    "헬로타운:0",
+    "신입사원 머지 성공 스토리:0",
+    "신입사원머지성공스토리:0",
+    "헬로 타운 신입사원 머지 성공 스토리:0",
+    "Springcomes:0"
+   ],
+   "names": [
+    "Springcomes",
+    "스프링컴즈",
+    "주식회사 스프링컴즈",
+    "Springcomes Co., Ltd."
+   ],
+   "domains": [],
+   "candidates": 2,
+   "error": "소재 미리보기 6건 중 3건 실패 (일시 차단일 수 있음)",
+   "previews": 6,
+   "failed": 3,
+   "checked": [
+    {
+     "name": "주식회사 스프링컴즈",
+     "region": "KR",
+     "from": "이름 '스프링컴즈'",
+     "recent": 6,
+     "previews": 6,
+     "failed": 3,
+     "hit": false
+    }
+   ]
+  }
  }
 }

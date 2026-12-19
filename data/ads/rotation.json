@@ -1,23 +1,14 @@
 {
+ "day": "2026-12-19",
  "top5": {
-  "com.storytaco.pc14mclient": {
-   "name": "두근두근 경비 일기!",
-   "pkg": "com.storytaco.pc14mclient",
-   "publisher": "StoryTaco.Inc",
+  "com.goldflowgames.wuxiaggl": {
+   "name": "무협의세계",
+   "pkg": "com.goldflowgames.wuxiaggl",
+   "publisher": "GoldFlowGames",
    "ranks": {
     "popular": 1
    },
-   "date": "2026-12-18",
-   "chart": "popular"
-  },
-  "com.chopchop.greatSwordRPG": {
-   "name": "대검키우기",
-   "pkg": "com.chopchop.greatSwordRPG",
-   "publisher": "ChopChopGames",
-   "ranks": {
-    "popular": 2
-   },
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "chart": "popular"
   },
   "com.playworks.aos.darkedenr": {
@@ -25,29 +16,39 @@
    "pkg": "com.playworks.aos.darkedenr",
    "publisher": "Playworks. Corporation",
    "ranks": {
-    "popular": 3
+    "popular": 2
    },
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "chart": "popular"
   },
-  "com.CircleGames.TidyRoom": {
-   "name": "방 정리하기!",
-   "pkg": "com.CircleGames.TidyRoom",
-   "publisher": "Circle Games Teknoloji A.Ş.",
+  "com.storytaco.pc14mclient": {
+   "name": "두근두근 경비 일기!",
+   "pkg": "com.storytaco.pc14mclient",
+   "publisher": "StoryTaco.Inc",
+   "ranks": {
+    "popular": 3
+   },
+   "date": "2026-12-19",
+   "chart": "popular"
+  },
+  "com.spcomes.hellotown": {
+   "name": "헬로 타운 : 신입사원 머지 성공 스토리",
+   "pkg": "com.spcomes.hellotown",
+   "publisher": "Springcomes",
    "ranks": {
     "popular": 4
    },
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "chart": "popular"
   },
-  "com.nebula.rotaterings": {
-   "name": "로테이트 링스 (Rotate Rings)",
-   "pkg": "com.nebula.rotaterings",
-   "publisher": "Nebula  Studio",
+  "com.chopchop.greatSwordRPG": {
+   "name": "대검키우기",
+   "pkg": "com.chopchop.greatSwordRPG",
+   "publisher": "ChopChopGames",
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "chart": "popular"
   },
   "com.kakaogames.dokkaebi": {
@@ -57,17 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-18",
-   "chart": "sales"
-  },
-  "com.com2us.es.android.google.kr.normal": {
-   "name": "제우스: 오만의 신",
-   "pkg": "com.com2us.es.android.google.kr.normal",
-   "publisher": "Com2uS",
-   "ranks": {
-    "sales": 2
-   },
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "chart": "sales"
   },
   "com.elementagames.silverpalace.google": {
@@ -75,19 +66,19 @@
    "pkg": "com.elementagames.silverpalace.google",
    "publisher": "Elementa Games",
    "ranks": {
-    "sales": 3
+    "sales": 2
    },
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "chart": "sales"
   },
-  "com.miHoYo.GenshinImpact": {
-   "name": "원신",
-   "pkg": "com.miHoYo.GenshinImpact",
-   "publisher": "COGNOSPHERE PTE. LTD.",
+  "com.com2us.es.android.google.kr.normal": {
+   "name": "제우스: 오만의 신",
+   "pkg": "com.com2us.es.android.google.kr.normal",
+   "publisher": "Com2uS",
    "ranks": {
-    "sales": 4
+    "sales": 3
    },
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "chart": "sales"
   },
   "com.nexon.ma": {
@@ -95,84 +86,19 @@
    "pkg": "com.nexon.ma",
    "publisher": "NEXON Company",
    "ranks": {
+    "sales": 4
+   },
+   "date": "2026-12-19",
+   "chart": "sales"
+  },
+  "com.miHoYo.GenshinImpact": {
+   "name": "원신",
+   "pkg": "com.miHoYo.GenshinImpact",
+   "publisher": "COGNOSPHERE PTE. LTD.",
+   "ranks": {
     "sales": 5
    },
-   "date": "2026-12-18",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-18",
- "rotation": {
-  "com.roblox.client": {
-   "name": "로블록스 (Roblox)",
-   "pkg": "com.roblox.client",
-   "publisher": "Roblox Corporation",
-   "ranks": {},
-   "date": "2026-12-18",
-   "chart": "popular"
-  },
-  "com.mobirix.hamdoku": {
-   "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
-   "pkg": "com.mobirix.hamdoku",
-   "publisher": "mobirix",
-   "ranks": {},
-   "date": "2026-12-18",
-   "chart": "popular"
-  },
-  "puzzle.yarn.sort.craze": {
-   "name": "Yarn Sort Craze!",
-   "pkg": "puzzle.yarn.sort.craze",
-   "publisher": "Brave Labs",
-   "ranks": {},
-   "date": "2026-12-18",
-   "chart": "popular"
-  },
-  "com.noriworks.kg": {
-   "name": "국민 고스톱",
-   "pkg": "com.noriworks.kg",
-   "publisher": "Noriworks",
-   "ranks": {},
-   "date": "2026-12-18",
-   "chart": "popular"
-  },
-  "com.dreamgames.royalmatch": {
-   "name": "로얄 매치 Royal Match",
-   "pkg": "com.dreamgames.royalmatch",
-   "publisher": "Dream Games, Ltd.",
-   "ranks": {},
-   "date": "2026-12-18",
-   "chart": "sales"
-  },
-  "net.gameduo.el": {
-   "name": "일랜시아 모바일",
-   "pkg": "net.gameduo.el",
-   "publisher": "Gameduo",
-   "ranks": {},
-   "date": "2026-12-18",
-   "chart": "sales"
-  },
-  "com.run.tower.defense": {
-   "name": "킹샷:Kingshot",
-   "pkg": "com.run.tower.defense",
-   "publisher": "Century Games PTE. LTD.",
-   "ranks": {},
-   "date": "2026-12-18",
-   "chart": "sales"
-  },
-  "com.nexon.devcat.mm": {
-   "name": "마비노기 모바일",
-   "pkg": "com.nexon.devcat.mm",
-   "publisher": "NEXON Company",
-   "ranks": {},
-   "date": "2026-12-18",
-   "chart": "sales"
-  },
-  "com.rxjhglkr.gp": {
-   "name": "열혈강호: 넥스트",
-   "pkg": "com.rxjhglkr.gp",
-   "publisher": "Kingnet Technology Limited",
-   "ranks": {},
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "chart": "sales"
   }
  }
