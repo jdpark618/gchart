@@ -1,5 +1,50 @@
 [
  {
+  "pkg": "com.smilegate.eclipse.stove.google",
+  "name": "이클립스: 더 어웨이크닝",
+  "publisher": "Smilegate, Inc.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주)스마일게이트 메가포트 지점",
+   "이클립스: 더 어웨이크닝"
+  ],
+  "tracked_at": "2026-12-19T00:14:24Z",
+  "days": 0,
+  "meta_live": 31,
+  "google_live": 2,
+  "meta_new7": 31,
+  "google_new7": 7,
+  "meta": 32,
+  "meta_total": 32,
+  "google": 30
+ },
+ {
+  "pkg": "com.netmarble.sol",
+  "name": "SOL: enchant",
+  "publisher": "Netmarble",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "넷마블"
+  ],
+  "tracked_at": "2026-12-19T00:14:00Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 1,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 2
+ },
+ {
   "pkg": "com.miHoYo.GenshinImpact",
   "name": "원신",
   "publisher": "COGNOSPHERE PTE. LTD.",
@@ -1255,28 +1300,6 @@
   "google": 0
  },
  {
-  "pkg": "com.netmarble.sol",
-  "name": "SOL: enchant",
-  "publisher": "Netmarble",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "넷마블"
-  ],
-  "tracked_at": "2026-12-12T00:12:21Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 1,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 1
- },
- {
   "pkg": "com.nebula.arrows",
   "name": "GOGO! Blast",
   "publisher": "Nebula  Studio",
@@ -1472,29 +1495,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 10
- },
- {
-  "pkg": "com.smilegate.eclipse.stove.google",
-  "name": "이클립스: 더 어웨이크닝",
-  "publisher": "Smilegate, Inc.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주)스마일게이트 메가포트 지점",
-   "이클립스: 더 어웨이크닝"
-  ],
-  "tracked_at": "2026-12-08T00:18:53Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 1,
-  "meta_total": 1,
-  "google": 15
  },
  {
   "pkg": "com.block.juggle",

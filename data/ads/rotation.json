@@ -1,5 +1,4 @@
 {
- "day": "2026-12-19",
  "top5": {
   "com.goldflowgames.wuxiaggl": {
    "name": "무협의세계",
@@ -98,6 +97,25 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-19",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-19",
+ "rotation": {
+  "com.netmarble.sol": {
+   "name": "SOL: enchant",
+   "pkg": "com.netmarble.sol",
+   "publisher": "Netmarble",
+   "ranks": {},
+   "date": "2026-12-19",
+   "chart": "sales"
+  },
+  "com.smilegate.eclipse.stove.google": {
+   "name": "이클립스: 더 어웨이크닝",
+   "pkg": "com.smilegate.eclipse.stove.google",
+   "publisher": "Smilegate, Inc.",
+   "ranks": {},
    "date": "2026-12-19",
    "chart": "sales"
   }
