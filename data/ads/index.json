@@ -1,5 +1,47 @@
 [
  {
+  "pkg": "com.fun.lastwar.gp",
+  "name": "라스트 워: 서바이벌",
+  "publisher": "FUNFLY PTE. LTD.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-20T00:13:04Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.nebula.arrows",
+  "name": "GOGO! Blast",
+  "publisher": "Nebula  Studio",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "GOGO Blast"
+  ],
+  "tracked_at": "2026-12-20T00:11:49Z",
+  "days": 0,
+  "meta_live": 1,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 13,
+  "meta_total": 1,
+  "google": 0
+ },
+ {
   "pkg": "com.com2us.es.android.google.kr.normal",
   "name": "제우스: 오만의 신",
   "publisher": "Com2uS",
@@ -1213,26 +1255,6 @@
   "google": 2
  },
  {
-  "pkg": "com.fun.lastwar.gp",
-  "name": "라스트 워: 서바이벌",
-  "publisher": "FUNFLY PTE. LTD.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-13T00:10:59Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
   "pkg": "com.sesisoft.cheonsangbim2.google",
   "name": "천상비M2",
   "publisher": "Sesisoft",
@@ -1297,28 +1319,6 @@
   "google_new7": 0,
   "meta": 4,
   "meta_total": 4,
-  "google": 0
- },
- {
-  "pkg": "com.nebula.arrows",
-  "name": "GOGO! Blast",
-  "publisher": "Nebula  Studio",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "GOGO Blast"
-  ],
-  "tracked_at": "2026-12-12T00:11:39Z",
-  "days": 0,
-  "meta_live": 13,
-  "google_live": 0,
-  "meta_new7": 13,
-  "google_new7": 0,
-  "meta": 13,
-  "meta_total": 13,
   "google": 0
  },
  {

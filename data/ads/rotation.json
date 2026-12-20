@@ -1,5 +1,4 @@
 {
- "day": "2026-12-20",
  "top5": {
   "com.goldflowgames.wuxiaggl": {
    "name": "무협의세계",
@@ -98,6 +97,25 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-20",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-20",
+ "rotation": {
+  "com.nebula.arrows": {
+   "name": "GOGO! Blast",
+   "pkg": "com.nebula.arrows",
+   "publisher": "Nebula  Studio",
+   "ranks": {},
+   "date": "2026-12-20",
+   "chart": "popular"
+  },
+  "com.fun.lastwar.gp": {
+   "name": "라스트 워: 서바이벌",
+   "pkg": "com.fun.lastwar.gp",
+   "publisher": "FUNFLY PTE. LTD.",
+   "ranks": {},
    "date": "2026-12-20",
    "chart": "sales"
   }
