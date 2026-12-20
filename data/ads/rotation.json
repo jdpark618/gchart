@@ -1,4 +1,5 @@
 {
+ "day": "2026-12-20",
  "top5": {
   "com.goldflowgames.wuxiaggl": {
    "name": "무협의세계",
@@ -7,7 +8,7 @@
    "ranks": {
     "popular": 1
    },
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "chart": "popular"
   },
   "com.playworks.aos.darkedenr": {
@@ -17,17 +18,7 @@
    "ranks": {
     "popular": 2
    },
-   "date": "2026-12-19",
-   "chart": "popular"
-  },
-  "com.storytaco.pc14mclient": {
-   "name": "두근두근 경비 일기!",
-   "pkg": "com.storytaco.pc14mclient",
-   "publisher": "StoryTaco.Inc",
-   "ranks": {
-    "popular": 3
-   },
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "chart": "popular"
   },
   "com.spcomes.hellotown": {
@@ -35,19 +26,29 @@
    "pkg": "com.spcomes.hellotown",
    "publisher": "Springcomes",
    "ranks": {
-    "popular": 4
+    "popular": 3
    },
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "chart": "popular"
   },
-  "com.chopchop.greatSwordRPG": {
-   "name": "대검키우기",
-   "pkg": "com.chopchop.greatSwordRPG",
-   "publisher": "ChopChopGames",
+  "com.storytaco.pc14mclient": {
+   "name": "두근두근 경비 일기!",
+   "pkg": "com.storytaco.pc14mclient",
+   "publisher": "StoryTaco.Inc",
+   "ranks": {
+    "popular": 4
+   },
+   "date": "2026-12-20",
+   "chart": "popular"
+  },
+  "com.nebula.rotaterings": {
+   "name": "로테이트 링스 (Rotate Rings)",
+   "pkg": "com.nebula.rotaterings",
+   "publisher": "Nebula  Studio",
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "chart": "popular"
   },
   "com.kakaogames.dokkaebi": {
@@ -57,7 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "chart": "sales"
   },
   "com.elementagames.silverpalace.google": {
@@ -67,17 +68,7 @@
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-19",
-   "chart": "sales"
-  },
-  "com.com2us.es.android.google.kr.normal": {
-   "name": "제우스: 오만의 신",
-   "pkg": "com.com2us.es.android.google.kr.normal",
-   "publisher": "Com2uS",
-   "ranks": {
-    "sales": 3
-   },
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "chart": "sales"
   },
   "com.nexon.ma": {
@@ -85,9 +76,9 @@
    "pkg": "com.nexon.ma",
    "publisher": "NEXON Company",
    "ranks": {
-    "sales": 4
+    "sales": 3
    },
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "chart": "sales"
   },
   "com.miHoYo.GenshinImpact": {
@@ -95,28 +86,19 @@
    "pkg": "com.miHoYo.GenshinImpact",
    "publisher": "COGNOSPHERE PTE. LTD.",
    "ranks": {
-    "sales": 5
+    "sales": 4
    },
-   "date": "2026-12-19",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-19",
- "rotation": {
-  "com.netmarble.sol": {
-   "name": "SOL: enchant",
-   "pkg": "com.netmarble.sol",
-   "publisher": "Netmarble",
-   "ranks": {},
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "chart": "sales"
   },
-  "com.smilegate.eclipse.stove.google": {
-   "name": "이클립스: 더 어웨이크닝",
-   "pkg": "com.smilegate.eclipse.stove.google",
-   "publisher": "Smilegate, Inc.",
-   "ranks": {},
-   "date": "2026-12-19",
+  "com.com2us.es.android.google.kr.normal": {
+   "name": "제우스: 오만의 신",
+   "pkg": "com.com2us.es.android.google.kr.normal",
+   "publisher": "Com2uS",
+   "ranks": {
+    "sales": 5
+   },
+   "date": "2026-12-20",
    "chart": "sales"
   }
  }

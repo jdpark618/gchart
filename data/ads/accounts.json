@@ -4656,9 +4656,8 @@
    ],
    "domains": [],
    "candidates": 2,
-   "error": "소재 미리보기 6건 중 3건 실패 (일시 차단일 수 있음)",
    "previews": 6,
-   "failed": 3,
+   "failed": 0,
    "checked": [
     {
      "name": "주식회사 스프링컴즈",
@@ -4666,10 +4665,12 @@
      "from": "이름 '스프링컴즈'",
      "recent": 6,
      "previews": 6,
-     "failed": 3,
+     "failed": 0,
      "hit": false
     }
    ]
-  }
+  },
+  "ver": 2,
+  "rematched_at": "2026-12-20T00:06:43Z"
  }
 }
