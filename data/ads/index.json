@@ -1,5 +1,111 @@
 [
  {
+  "pkg": "com.gamedots.seasideescape",
+  "name": "씨사이드 익스케이프: 합성 & 스토리 게임",
+  "publisher": "Microfun Limited",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Microfun Limited"
+  ],
+  "tracked_at": "2026-12-21T00:15:38Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 13
+ },
+ {
+  "pkg": "com.nexon.fmk",
+  "name": "FC 모바일",
+  "publisher": "NEXON Company",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Nexon Korea"
+  ],
+  "tracked_at": "2026-12-21T00:14:16Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 22,
+  "meta_total": 0,
+  "google": 6
+ },
+ {
+  "pkg": "com.nhnent.Qpoker",
+  "name": "한게임 포커",
+  "publisher": "NHN Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-21T00:14:05Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.kakaogames.odin",
+  "name": "오딘: 발할라 라이징",
+  "publisher": "Kakao Games Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Kakao Games Co."
+  ],
+  "tracked_at": "2026-12-21T00:13:43Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 13,
+  "meta_new7": 0,
+  "google_new7": 4,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 23
+ },
+ {
+  "pkg": "com.lasertag.lightwars",
+  "name": "Light Wars AR: Laser Tag Party",
+  "publisher": "Sunbird Creative Labs LLC",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-21T00:13:02Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.nexon.overgeared",
   "name": "템빨: 오버기어드",
   "publisher": "NEXON Company",
@@ -1168,71 +1274,6 @@
   "google": 0
  },
  {
-  "pkg": "com.nexon.fmk",
-  "name": "FC 모바일",
-  "publisher": "NEXON Company",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "EA Sports FC Mobile KR",
-   "Nexon Korea"
-  ],
-  "tracked_at": "2026-12-14T00:23:47Z",
-  "days": 0,
-  "meta_live": 22,
-  "google_live": 0,
-  "meta_new7": 22,
-  "google_new7": 0,
-  "meta": 22,
-  "meta_total": 22,
-  "google": 6
- },
- {
-  "pkg": "com.nhnent.Qpoker",
-  "name": "한게임 포커",
-  "publisher": "NHN Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-14T00:22:25Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.kakaogames.odin",
-  "name": "오딘: 발할라 라이징",
-  "publisher": "Kakao Games Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Kakao Games Co."
-  ],
-  "tracked_at": "2026-12-14T00:21:45Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 13,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 19
- },
- {
   "pkg": "com.cookapps.roaddefense",
   "name": "매드덕스: 로그라이크 디펜스",
   "publisher": "Purplecow games",
@@ -1390,26 +1431,6 @@
   "meta": 154,
   "meta_total": 500,
   "google": 22
- },
- {
-  "pkg": "com.gamedots.seasideescape",
-  "name": "씨사이드 익스케이프: 합성 & 스토리 게임",
-  "publisher": "Microfun Limited",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-09T00:27:51Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "com.nexon.nsc.maplem",

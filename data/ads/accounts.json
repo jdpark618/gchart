@@ -2544,14 +2544,20 @@
  },
  "com.gamedots.seasideescape": {
   "meta_pages": [],
-  "google": [],
+  "google": [
+   {
+    "id": "AR08224262253239599105",
+    "name": "Microfun Limited",
+    "by": "이름 'Microfun' → 소재에 패키지/iOS ID"
+   }
+  ],
   "ios": "6443755785",
   "meta_by": "",
   "matched_at": "2026-11-26T00:26:56Z",
   "google_log": {
    "meta": [
     "씨사이드 익스케이프: 합성 & 스토리 게임:0",
-    "씨사이드 익스케이프:1",
+    "씨사이드 익스케이프:0",
     "씨사이드익스케이프:0",
     "합성 & 스토리 게임:0",
     "합성&스토리게임:0",
@@ -2563,12 +2569,32 @@
     "Microfun Limited"
    ],
    "domains": [],
-   "candidates": 0,
-   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
-   "previews": null,
-   "failed": null,
-   "checked": []
-  }
+   "candidates": 3,
+   "previews": 42,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "Microfun Limited",
+     "region": "HK",
+     "from": "이름 'Microfun'",
+     "recent": 22,
+     "previews": 22,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "Microfun Limited",
+     "region": "HK",
+     "from": "이름 'Microfun'",
+     "recent": 36,
+     "previews": 20,
+     "failed": 0,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2,
+  "rematched_at": "2026-12-21T00:15:38Z"
  },
  "com.davestudio.mika": {
   "meta_pages": [
@@ -4677,5 +4703,34 @@
   },
   "ver": 2,
   "rematched_at": "2026-12-20T00:06:43Z"
+ },
+ "com.lasertag.lightwars": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "6508168951",
+  "meta_by": "",
+  "matched_at": "2026-12-21T00:13:02Z",
+  "google_log": {
+   "meta": [
+    "Light Wars AR: Laser Tag Party:0",
+    "Light Wars AR:51",
+    "LightWarsAR:51",
+    "Laser Tag Party:209",
+    "Light Wars AR Laser Tag Party:0",
+    "Sunbird Creative Labs LLC:0"
+   ],
+   "names": [
+    "Sunbird Creative Labs",
+    "Sunbird Creative Labs LLC"
+   ],
+   "domains": [
+    "lasertag.com"
+   ],
+   "candidates": 1,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
  }
 }

@@ -1,5 +1,4 @@
 {
- "day": "2026-12-21",
  "top5": {
   "com.goldflowgames.wuxiaggl": {
    "name": "무협의세계",
@@ -98,6 +97,49 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-21",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-21",
+ "rotation": {
+  "com.lasertag.lightwars": {
+   "name": "Light Wars AR: Laser Tag Party",
+   "pkg": "com.lasertag.lightwars",
+   "publisher": "Sunbird Creative Labs LLC",
+   "ranks": {},
+   "date": "2026-12-21",
+   "chart": "popular"
+  },
+  "com.kakaogames.odin": {
+   "name": "오딘: 발할라 라이징",
+   "pkg": "com.kakaogames.odin",
+   "publisher": "Kakao Games Corp.",
+   "ranks": {},
+   "date": "2026-12-21",
+   "chart": "sales"
+  },
+  "com.nhnent.Qpoker": {
+   "name": "한게임 포커",
+   "pkg": "com.nhnent.Qpoker",
+   "publisher": "NHN Corp.",
+   "ranks": {},
+   "date": "2026-12-21",
+   "chart": "sales"
+  },
+  "com.nexon.fmk": {
+   "name": "FC 모바일",
+   "pkg": "com.nexon.fmk",
+   "publisher": "NEXON Company",
+   "ranks": {},
+   "date": "2026-12-21",
+   "chart": "sales"
+  },
+  "com.gamedots.seasideescape": {
+   "name": "씨사이드 익스케이프: 합성 & 스토리 게임",
+   "pkg": "com.gamedots.seasideescape",
+   "publisher": "Microfun Limited",
+   "ranks": {},
    "date": "2026-12-21",
    "chart": "sales"
   }
