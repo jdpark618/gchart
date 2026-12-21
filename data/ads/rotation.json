@@ -1,4 +1,5 @@
 {
+ "day": "2026-12-21",
  "top5": {
   "com.goldflowgames.wuxiaggl": {
    "name": "무협의세계",
@@ -7,17 +8,7 @@
    "ranks": {
     "popular": 1
    },
-   "date": "2026-12-20",
-   "chart": "popular"
-  },
-  "com.playworks.aos.darkedenr": {
-   "name": "다크에덴R",
-   "pkg": "com.playworks.aos.darkedenr",
-   "publisher": "Playworks. Corporation",
-   "ranks": {
-    "popular": 2
-   },
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "chart": "popular"
   },
   "com.spcomes.hellotown": {
@@ -25,19 +16,29 @@
    "pkg": "com.spcomes.hellotown",
    "publisher": "Springcomes",
    "ranks": {
-    "popular": 3
+    "popular": 2
    },
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "chart": "popular"
   },
-  "com.storytaco.pc14mclient": {
-   "name": "두근두근 경비 일기!",
-   "pkg": "com.storytaco.pc14mclient",
-   "publisher": "StoryTaco.Inc",
+  "find.tidy.house.sort.puzzle.game": {
+   "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
+   "pkg": "find.tidy.house.sort.puzzle.game",
+   "publisher": "Shycheese",
+   "ranks": {
+    "popular": 3
+   },
+   "date": "2026-12-21",
+   "chart": "popular"
+  },
+  "com.playworks.aos.darkedenr": {
+   "name": "다크에덴R",
+   "pkg": "com.playworks.aos.darkedenr",
+   "publisher": "Playworks. Corporation",
    "ranks": {
     "popular": 4
    },
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "chart": "popular"
   },
   "com.nebula.rotaterings": {
@@ -47,7 +48,7 @@
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "chart": "popular"
   },
   "com.kakaogames.dokkaebi": {
@@ -57,27 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-20",
-   "chart": "sales"
-  },
-  "com.elementagames.silverpalace.google": {
-   "name": "실버 팰리스",
-   "pkg": "com.elementagames.silverpalace.google",
-   "publisher": "Elementa Games",
-   "ranks": {
-    "sales": 2
-   },
-   "date": "2026-12-20",
-   "chart": "sales"
-  },
-  "com.nexon.ma": {
-   "name": "메이플 키우기",
-   "pkg": "com.nexon.ma",
-   "publisher": "NEXON Company",
-   "ranks": {
-    "sales": 3
-   },
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "chart": "sales"
   },
   "com.miHoYo.GenshinImpact": {
@@ -85,38 +66,39 @@
    "pkg": "com.miHoYo.GenshinImpact",
    "publisher": "COGNOSPHERE PTE. LTD.",
    "ranks": {
-    "sales": 4
+    "sales": 2
    },
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "chart": "sales"
   },
-  "com.com2us.es.android.google.kr.normal": {
-   "name": "제우스: 오만의 신",
-   "pkg": "com.com2us.es.android.google.kr.normal",
-   "publisher": "Com2uS",
+  "com.elementagames.silverpalace.google": {
+   "name": "실버 팰리스",
+   "pkg": "com.elementagames.silverpalace.google",
+   "publisher": "Elementa Games",
+   "ranks": {
+    "sales": 3
+   },
+   "date": "2026-12-21",
+   "chart": "sales"
+  },
+  "com.nexon.ma": {
+   "name": "메이플 키우기",
+   "pkg": "com.nexon.ma",
+   "publisher": "NEXON Company",
+   "ranks": {
+    "sales": 4
+   },
+   "date": "2026-12-21",
+   "chart": "sales"
+  },
+  "com.nexon.overgeared": {
+   "name": "템빨: 오버기어드",
+   "pkg": "com.nexon.overgeared",
+   "publisher": "NEXON Company",
    "ranks": {
     "sales": 5
    },
-   "date": "2026-12-20",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-20",
- "rotation": {
-  "com.nebula.arrows": {
-   "name": "GOGO! Blast",
-   "pkg": "com.nebula.arrows",
-   "publisher": "Nebula  Studio",
-   "ranks": {},
-   "date": "2026-12-20",
-   "chart": "popular"
-  },
-  "com.fun.lastwar.gp": {
-   "name": "라스트 워: 서바이벌",
-   "pkg": "com.fun.lastwar.gp",
-   "publisher": "FUNFLY PTE. LTD.",
-   "ranks": {},
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "chart": "sales"
   }
  }

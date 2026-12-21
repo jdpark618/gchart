@@ -3993,7 +3993,15 @@
   "meta_by": "",
   "matched_at": "2026-12-10T00:19:52Z",
   "google_log": {
-   "meta": [],
+   "meta": [
+    "Tidy House: 숨은그림찾기와 정리 퍼즐:0",
+    "Tidy House:50001",
+    "TidyHouse:50001",
+    "숨은그림찾기와 정리 퍼즐:0",
+    "숨은그림찾기와정리퍼즐:0",
+    "Tidy House 숨은그림찾기와 정리 퍼즐:0",
+    "Shycheese:0"
+   ],
    "names": [
     "Shycheese",
     "SUPLIFE",
@@ -4005,7 +4013,8 @@
    "failed": 0,
    "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-21T00:08:16Z"
  },
  "com.cookapps.roaddefense": {
   "meta_pages": [],
