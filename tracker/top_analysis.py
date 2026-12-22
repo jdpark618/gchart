@@ -128,11 +128,12 @@ def main():
                 if on is None and span(c, i, i + 6) >= STRONG_MIN and c.get(d, 0) > 0: on = i
                 elif on is not None and i >= on + 6 and span(c, i - 6, i) < STRONG_MIN: bands.append([days[on], d]); on = None
             if on is not None: bands.append([days[on], last])
-        cats = collections.Counter(k for d in L for l in (U[d].get('n') or '').split('\n') for k in [line_cat(l)] if k)
+        L60 = [d for d in L if idx[d] > i0 - 60]   # 화면의 '60일' 숫자(횟수 · 항목 · 규모)는 모두 같은 60일
+        cats = collections.Counter(k for d in L60 for l in (U[d].get('n') or '').split('\n') for k in [line_cat(l)] if k)
         games.append(dict(pkg=p, name=r[3], pub=r[6], genre=r[5], icon=r[9] if len(r) > 9 else '', rank=RK['s'][p][last], s14=s14, dr=dr, trend=trend,
                           pop=RK['p'].get(p, {}).get(last), pop14=RK['p'].get(p, {}).get(days[-15]), case='복합' if strong and upd else '마케팅' if strong else '업데이트' if upd else '안정',
-                          mk='ok' if c is not None else 'none' if p in index else 'wait', upd60=sum(1 for d in L if idx[d] > i0 - 60), upd14=len(recent), gap=st.median(gaps) if gaps else None, last=L[-1] if L else '',
-                          cats=cats.most_common(6), sizes=collections.Counter(e['size'] for e in ev), now14=now14, prev14=prev14, rel=apps.get(str(accounts.get(p, {}).get('ios', '')), {}).get('rel', ''),
+                          mk='ok' if c is not None else 'none' if p in index else 'wait', upd60=len(L60), upd14=len(recent), gap=st.median(gaps) if gaps else None, last=L[-1] if L else '',
+                          cats=cats.most_common(6), sizes=collections.Counter(e['size'] for e in ev if idx[e['d']] > i0 - 60), now14=now14, prev14=prev14, rel=apps.get(str(accounts.get(p, {}).get('ios', '')), {}).get('rel', ''),
                           S=[RK['s'][p].get(d) for d in show], P=[RK['p'].get(p, {}).get(d) for d in show], cr=[c.get(d, 0) if c is not None else 0 for d in show], bands=bands, ev=ev[::-1]))
     # 패턴 누적: 마케팅 추적 게임의 업데이트 중 전후 순위를 잰 건수 (항목별 30건부터 결론 표시)
     size = collections.Counter()

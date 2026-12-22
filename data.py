@@ -86,7 +86,7 @@ CREATE_BACKUP = True
 # ── 크롤링 ────────────────────────────────────────────────────
 CARD_SELECTOR = 'a.line-clamp-2[href*="/game/"]'   # 2026-11 개편 후 카드 제목 링크
 # 개편 후 플랫폼·출시유형 표기를 기존 DB 표기로 맞춘다 (표기가 바뀌면 행이 churn 되므로)
-PLATFORM_ALIAS = {"닌텐도": "NS", "플레이스테이션": "PS", "엑스박스": "Xbox"}
+PLATFORM_ALIAS = {"닌텐도": "NS", "닌텐도 스위치": "NS", "Switch": "NS", "플레이스테이션": "PS", "엑스박스": "Xbox", "XBOX": "Xbox"}
 # 출시유형으로 보는 값 (가드 3) — wame 배지 표기. 새 유형이 몇 건 섞이는 건 괜찮고, 대량으로 처음 보는 값이면 중단
 KNOWN_RELEASE_TYPES = {"정식 출시", "테스트", "얼리액세스", "소프트런칭", "데모", "팝업스토어", "이벤트", "사전예약", "베타", "CBT", "OBT", "업데이트"}
 RELEASE_TYPE_ALIAS = {"얼리 액세스": "얼리액세스", "소프트 런칭": "소프트런칭"}
@@ -228,8 +228,14 @@ def parse_cards(html, date_str):
 
             # 플랫폼 · 퍼블리셔: 11-17 개편 후 dl 표('플랫폼' = "PC · 모바일", '퍼블리셔'). 없으면 예전 구조(ul li · p)
             # 예전 ul li 는 이제 '한국어 ? / Deck ? / 시간 ?' 칩이라 dl 이 있으면 쓰지 않음. 표기는 기존 DB 처럼 "PC / 모바일"
+            # 2026-12: 플랫폼 칸이 비고 ul[aria-label=플랫폼] 로 옮겨감. li 안에 보이는 글자(PC) + 화면낭독용(sr-only) 글자가 함께 있어
+            # li.text 로 읽으면 'PCPC' 처럼 두 번 붙음 → 보이는 글자만 읽음
+            plat_li = card.select('ul[aria-label="플랫폼"] li')
             plat_txt = card_dl(card, "플랫폼")
-            if plat_txt is not None:
+            if plat_li:
+                plats = [(li.select_one("[aria-hidden=true]") or li).get_text(strip=True) for li in plat_li]
+                plats = list(dict.fromkeys(t for t in plats if t))
+            elif plat_txt is not None:
                 plats = [t.strip() for t in re.split(r"\s*[·,/]\s*", plat_txt) if t.strip()]
             else:
                 plats = [li.text.strip() for li in card.select("ul li") if li.text.strip()]
