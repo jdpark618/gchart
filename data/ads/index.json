@@ -1,5 +1,47 @@
 [
  {
+  "pkg": "com.phs.global",
+  "name": "라스트 어사일럼: 페스트",
+  "publisher": "37GAMES GLOBAL",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-22T00:32:10Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.fatmerge.global",
+  "name": "테이스티 트레블: 합성 게임",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD."
+  ],
+  "tracked_at": "2026-12-22T00:31:27Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 40,
+  "meta_new7": 0,
+  "google_new7": 3,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 60
+ },
+ {
   "pkg": "com.nexon.ma",
   "name": "메이플 키우기",
   "publisher": "NEXON Company",
@@ -1214,28 +1256,6 @@
   "google": 0
  },
  {
-  "pkg": "com.fatmerge.global",
-  "name": "테이스티 트레블: 합성 게임",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD."
-  ],
-  "tracked_at": "2026-12-15T00:13:46Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 44,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 57
- },
- {
   "pkg": "com.kakaogames.umamusume",
   "name": "우마무스메 프리티 더비",
   "publisher": "Kakao Games Corp.",
@@ -1391,26 +1411,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 13
- },
- {
-  "pkg": "com.phs.global",
-  "name": "라스트 어사일럼: 페스트",
-  "publisher": "37GAMES GLOBAL",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-11T00:17:52Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "com.percent.aos.cooptd",

@@ -1,5 +1,4 @@
 {
- "day": "2026-12-22",
  "top5": {
   "com.lasertag.lightwars": {
    "name": "Light Wars AR: Laser Tag Party",
@@ -98,6 +97,25 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-22",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-22",
+ "rotation": {
+  "com.fatmerge.global": {
+   "name": "테이스티 트레블: 합성 게임",
+   "pkg": "com.fatmerge.global",
+   "publisher": "Century Games PTE. LTD.",
+   "ranks": {},
+   "date": "2026-12-22",
+   "chart": "sales"
+  },
+  "com.phs.global": {
+   "name": "라스트 어사일럼: 페스트",
+   "pkg": "com.phs.global",
+   "publisher": "37GAMES GLOBAL",
+   "ranks": {},
    "date": "2026-12-22",
    "chart": "sales"
   }
