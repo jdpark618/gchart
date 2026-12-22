@@ -1,23 +1,14 @@
 {
+ "day": "2026-12-22",
  "top5": {
-  "com.goldflowgames.wuxiaggl": {
-   "name": "무협의세계",
-   "pkg": "com.goldflowgames.wuxiaggl",
-   "publisher": "GoldFlowGames",
+  "com.lasertag.lightwars": {
+   "name": "Light Wars AR: Laser Tag Party",
+   "pkg": "com.lasertag.lightwars",
+   "publisher": "Sunbird Creative Labs LLC",
    "ranks": {
     "popular": 1
    },
-   "date": "2026-12-21",
-   "chart": "popular"
-  },
-  "com.spcomes.hellotown": {
-   "name": "헬로 타운 : 신입사원 머지 성공 스토리",
-   "pkg": "com.spcomes.hellotown",
-   "publisher": "Springcomes",
-   "ranks": {
-    "popular": 2
-   },
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "chart": "popular"
   },
   "find.tidy.house.sort.puzzle.game": {
@@ -25,19 +16,19 @@
    "pkg": "find.tidy.house.sort.puzzle.game",
    "publisher": "Shycheese",
    "ranks": {
-    "popular": 3
+    "popular": 2
    },
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "chart": "popular"
   },
-  "com.playworks.aos.darkedenr": {
-   "name": "다크에덴R",
-   "pkg": "com.playworks.aos.darkedenr",
-   "publisher": "Playworks. Corporation",
+  "com.goldflowgames.wuxiaggl": {
+   "name": "무협의세계",
+   "pkg": "com.goldflowgames.wuxiaggl",
+   "publisher": "GoldFlowGames",
    "ranks": {
-    "popular": 4
+    "popular": 3
    },
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "chart": "popular"
   },
   "com.nebula.rotaterings": {
@@ -45,9 +36,19 @@
    "pkg": "com.nebula.rotaterings",
    "publisher": "Nebula  Studio",
    "ranks": {
+    "popular": 4
+   },
+   "date": "2026-12-22",
+   "chart": "popular"
+  },
+  "com.mocacorp.tile": {
+   "name": "타일 킹 - 트리플 매치",
+   "pkg": "com.mocacorp.tile",
+   "publisher": "Moca",
+   "ranks": {
     "popular": 5
    },
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "chart": "popular"
   },
   "com.kakaogames.dokkaebi": {
@@ -57,7 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "chart": "sales"
   },
   "com.miHoYo.GenshinImpact": {
@@ -67,27 +68,7 @@
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-21",
-   "chart": "sales"
-  },
-  "com.elementagames.silverpalace.google": {
-   "name": "실버 팰리스",
-   "pkg": "com.elementagames.silverpalace.google",
-   "publisher": "Elementa Games",
-   "ranks": {
-    "sales": 3
-   },
-   "date": "2026-12-21",
-   "chart": "sales"
-  },
-  "com.nexon.ma": {
-   "name": "메이플 키우기",
-   "pkg": "com.nexon.ma",
-   "publisher": "NEXON Company",
-   "ranks": {
-    "sales": 4
-   },
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "chart": "sales"
   },
   "com.nexon.overgeared": {
@@ -95,52 +76,29 @@
    "pkg": "com.nexon.overgeared",
    "publisher": "NEXON Company",
    "ranks": {
+    "sales": 3
+   },
+   "date": "2026-12-22",
+   "chart": "sales"
+  },
+  "com.com2us.es.android.google.kr.normal": {
+   "name": "제우스: 오만의 신",
+   "pkg": "com.com2us.es.android.google.kr.normal",
+   "publisher": "Com2uS",
+   "ranks": {
+    "sales": 4
+   },
+   "date": "2026-12-22",
+   "chart": "sales"
+  },
+  "com.nexon.ma": {
+   "name": "메이플 키우기",
+   "pkg": "com.nexon.ma",
+   "publisher": "NEXON Company",
+   "ranks": {
     "sales": 5
    },
-   "date": "2026-12-21",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-21",
- "rotation": {
-  "com.lasertag.lightwars": {
-   "name": "Light Wars AR: Laser Tag Party",
-   "pkg": "com.lasertag.lightwars",
-   "publisher": "Sunbird Creative Labs LLC",
-   "ranks": {},
-   "date": "2026-12-21",
-   "chart": "popular"
-  },
-  "com.kakaogames.odin": {
-   "name": "오딘: 발할라 라이징",
-   "pkg": "com.kakaogames.odin",
-   "publisher": "Kakao Games Corp.",
-   "ranks": {},
-   "date": "2026-12-21",
-   "chart": "sales"
-  },
-  "com.nhnent.Qpoker": {
-   "name": "한게임 포커",
-   "pkg": "com.nhnent.Qpoker",
-   "publisher": "NHN Corp.",
-   "ranks": {},
-   "date": "2026-12-21",
-   "chart": "sales"
-  },
-  "com.nexon.fmk": {
-   "name": "FC 모바일",
-   "pkg": "com.nexon.fmk",
-   "publisher": "NEXON Company",
-   "ranks": {},
-   "date": "2026-12-21",
-   "chart": "sales"
-  },
-  "com.gamedots.seasideescape": {
-   "name": "씨사이드 익스케이프: 합성 & 스토리 게임",
-   "pkg": "com.gamedots.seasideescape",
-   "publisher": "Microfun Limited",
-   "ranks": {},
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "chart": "sales"
   }
  }
