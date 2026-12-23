@@ -1,33 +1,24 @@
 {
+ "day": "2026-12-23",
  "top5": {
-  "com.lasertag.lightwars": {
-   "name": "Light Wars AR: Laser Tag Party",
-   "pkg": "com.lasertag.lightwars",
-   "publisher": "Sunbird Creative Labs LLC",
-   "ranks": {
-    "popular": 1
-   },
-   "date": "2026-12-22",
-   "chart": "popular"
-  },
   "find.tidy.house.sort.puzzle.game": {
    "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
    "pkg": "find.tidy.house.sort.puzzle.game",
    "publisher": "Shycheese",
    "ranks": {
-    "popular": 2
+    "popular": 1
    },
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "chart": "popular"
   },
-  "com.goldflowgames.wuxiaggl": {
-   "name": "무협의세계",
-   "pkg": "com.goldflowgames.wuxiaggl",
-   "publisher": "GoldFlowGames",
+  "com.lasertag.lightwars": {
+   "name": "Light Wars AR: Laser Tag Party",
+   "pkg": "com.lasertag.lightwars",
+   "publisher": "Sunbird Creative Labs LLC",
    "ranks": {
-    "popular": 3
+    "popular": 2
    },
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "chart": "popular"
   },
   "com.nebula.rotaterings": {
@@ -35,9 +26,9 @@
    "pkg": "com.nebula.rotaterings",
    "publisher": "Nebula  Studio",
    "ranks": {
-    "popular": 4
+    "popular": 3
    },
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "chart": "popular"
   },
   "com.mocacorp.tile": {
@@ -45,9 +36,19 @@
    "pkg": "com.mocacorp.tile",
    "publisher": "Moca",
    "ranks": {
+    "popular": 4
+   },
+   "date": "2026-12-23",
+   "chart": "popular"
+  },
+  "com.noriworks.gm": {
+   "name": "고스톱M : 데이터 필요없는 맞고 게임",
+   "pkg": "com.noriworks.gm",
+   "publisher": "Noriworks",
+   "ranks": {
     "popular": 5
    },
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "chart": "popular"
   },
   "com.kakaogames.dokkaebi": {
@@ -57,17 +58,17 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "chart": "sales"
   },
-  "com.miHoYo.GenshinImpact": {
-   "name": "원신",
-   "pkg": "com.miHoYo.GenshinImpact",
-   "publisher": "COGNOSPHERE PTE. LTD.",
+  "com.nexon.ma": {
+   "name": "메이플 키우기",
+   "pkg": "com.nexon.ma",
+   "publisher": "NEXON Company",
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "chart": "sales"
   },
   "com.nexon.overgeared": {
@@ -77,46 +78,27 @@
    "ranks": {
     "sales": 3
    },
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "chart": "sales"
   },
-  "com.com2us.es.android.google.kr.normal": {
-   "name": "제우스: 오만의 신",
-   "pkg": "com.com2us.es.android.google.kr.normal",
-   "publisher": "Com2uS",
+  "com.gof.global": {
+   "name": "WOS: 화이트아웃 서바이벌",
+   "pkg": "com.gof.global",
+   "publisher": "Century Games PTE. LTD.",
    "ranks": {
     "sales": 4
    },
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "chart": "sales"
   },
-  "com.nexon.ma": {
-   "name": "메이플 키우기",
-   "pkg": "com.nexon.ma",
-   "publisher": "NEXON Company",
+  "com.gamespark.topking.gp": {
+   "name": "탑 로드",
+   "pkg": "com.gamespark.topking.gp",
+   "publisher": "GAME SPARK PTE. LTD.",
    "ranks": {
     "sales": 5
    },
-   "date": "2026-12-22",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-22",
- "rotation": {
-  "com.fatmerge.global": {
-   "name": "테이스티 트레블: 합성 게임",
-   "pkg": "com.fatmerge.global",
-   "publisher": "Century Games PTE. LTD.",
-   "ranks": {},
-   "date": "2026-12-22",
-   "chart": "sales"
-  },
-  "com.phs.global": {
-   "name": "라스트 어사일럼: 페스트",
-   "pkg": "com.phs.global",
-   "publisher": "37GAMES GLOBAL",
-   "ranks": {},
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "chart": "sales"
   }
  }
