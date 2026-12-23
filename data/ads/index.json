@@ -160,12 +160,12 @@
   "tracked_at": "2026-12-23T00:18:18Z",
   "days": 5,
   "meta_live": 38,
-  "google_live": 0,
+  "google_live": 9,
   "meta_new7": 0,
-  "google_new7": 0,
+  "google_new7": 2,
   "meta": 79,
   "meta_total": 38,
-  "google": 11
+  "google": 13
  },
  {
   "pkg": "com.gof.global",
