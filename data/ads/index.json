@@ -1,5 +1,146 @@
 [
  {
+  "pkg": "com.kurogame.wutheringwaves.global",
+  "name": "명조:워더링 웨이브 · 영원을 밝힐 불씨",
+  "publisher": "HK KURO GAMES LIMITED",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "广州库洛科技有限公司"
+  ],
+  "tracked_at": "2026-12-23T00:26:09Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 2,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 19
+ },
+ {
+  "pkg": "com.lycq.kr.and",
+  "name": "미르의 전설2: 레볼루션",
+  "publisher": "Xsoga Game",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-11-25",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "미르의 전설2: 레볼루션M",
+   "미르의전설2‑게임채널",
+   "미르의전설2‑공식게임"
+  ],
+  "tracked_at": "2026-12-23T00:25:05Z",
+  "days": 8,
+  "meta_live": 91,
+  "google_live": 0,
+  "meta_new7": 91,
+  "google_new7": 0,
+  "meta": 858,
+  "meta_total": 268,
+  "google": 0
+ },
+ {
+  "pkg": "com.ncsoft.lineagem19",
+  "name": "리니지M",
+  "publisher": "NC Corporation",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 엔씨"
+  ],
+  "tracked_at": "2026-12-23T00:23:43Z",
+  "days": 22,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 19,
+  "meta_total": 0,
+  "google": 73
+ },
+ {
+  "pkg": "com.mergegames.gossipharbor",
+  "name": "가십하버: 합성 & 스토리 게임",
+  "publisher": "Microfun Limited",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "Microfun Limited"
+  ],
+  "tracked_at": "2026-12-23T00:23:13Z",
+  "days": 6,
+  "meta_live": 0,
+  "google_live": 23,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 30
+ },
+ {
+  "pkg": "com.dreamgames.royalkingdom",
+  "name": "로얄 킹덤 (Royal Kingdom)",
+  "publisher": "Dream Games, Ltd.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "Dream Games Publishing Ltd"
+  ],
+  "tracked_at": "2026-12-23T00:22:45Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 18,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 27
+ },
+ {
+  "pkg": "com.grandgames.magicsort",
+  "name": "매직 정렬!  (Magic Sort !)",
+  "publisher": "Grand Games A.Ş.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-23T00:21:34Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.gamespark.topking.gp",
   "name": "탑 로드",
   "publisher": "GAME SPARK PTE. LTD.",
@@ -1047,55 +1188,6 @@
   "google": 355
  },
  {
-  "pkg": "com.dreamgames.royalkingdom",
-  "name": "로얄 킹덤 (Royal Kingdom)",
-  "publisher": "Dream Games, Ltd.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Dream Games Publishing Ltd"
-  ],
-  "tracked_at": "2026-12-16T00:22:44Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 18,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 26
- },
- {
-  "pkg": "com.lycq.kr.and",
-  "name": "미르의 전설2: 레볼루션",
-  "publisher": "Xsoga Game",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-11-25",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "미르의 전설2: 레볼루션M",
-   "미르의전설2‑게임채널",
-   "미르의전설2‑공식게임"
-  ],
-  "tracked_at": "2026-12-16T00:21:37Z",
-  "days": 8,
-  "meta_live": 84,
-  "google_live": 0,
-  "meta_new7": 80,
-  "google_new7": 0,
-  "meta": 767,
-  "meta_total": 219,
-  "google": 0
- },
- {
   "pkg": "com.wlxq.kr.gp",
   "name": "이 용병단 머지: 디펜스",
   "publisher": "DREAM CASTLE LIMITED",
@@ -1139,75 +1231,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.grandgames.magicsort",
-  "name": "매직 정렬!  (Magic Sort !)",
-  "publisher": "Grand Games A.Ş.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-16T00:17:10Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.mergegames.gossipharbor",
-  "name": "가십하버: 합성 & 스토리 게임",
-  "publisher": "Microfun Limited",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-12-16",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "Microfun Limited"
-  ],
-  "tracked_at": "2026-12-16T00:15:38Z",
-  "days": 6,
-  "meta_live": 0,
-  "google_live": 23,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 29
- },
- {
-  "pkg": "com.ncsoft.lineagem19",
-  "name": "리니지M",
-  "publisher": "NC Corporation",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-16",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 엔씨"
-  ],
-  "tracked_at": "2026-12-16T00:14:36Z",
-  "days": 22,
-  "meta_live": 2,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 19,
-  "meta_total": 0,
-  "google": 73
  },
  {
   "pkg": "com.zozicgames.kingswordidle",
@@ -1752,28 +1775,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.kurogame.wutheringwaves.global",
-  "name": "명조:워더링 웨이브",
-  "publisher": "HK KURO GAMES LIMITED",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "广州库洛科技有限公司"
-  ],
-  "tracked_at": "2026-12-04T00:16:54Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 3,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 17
  },
  {
   "pkg": "com.zjcs.android.kr",
