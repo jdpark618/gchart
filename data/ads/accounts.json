@@ -1000,9 +1000,9 @@
   "matched_at": "2026-11-19T00:58:14Z",
   "google_log": {
    "meta": [
-    "스도쿠:211",
+    "스도쿠:221",
     "스도쿠 - 클래식 로직 퍼즐 게임:0",
-    "Moca:32474"
+    "Moca:32285"
    ],
    "names": [
     "Moca",
@@ -1016,7 +1016,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-10T00:19:23Z"
+  "rematched_at": "2026-12-24T00:16:37Z"
  },
  "com.mergegames.gossipharbor": {
   "meta_pages": [],
@@ -1515,7 +1515,7 @@
   "matched_at": "2026-11-21T00:31:52Z",
   "google_log": {
    "meta": [
-    "운빨존많겜:4",
+    "운빨존많겜:0",
     "111%:50001"
    ],
    "names": [
@@ -1531,7 +1531,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-10T00:22:15Z"
+  "rematched_at": "2026-12-24T00:21:43Z"
  },
  "com.dragonheart.spearknightrpg2": {
   "meta_pages": [
@@ -4179,7 +4179,7 @@
  "com.playstrom.keycap": {
   "meta_pages": [],
   "google": [],
-  "ios": "",
+  "ios": "6818141625",
   "meta_by": "",
   "matched_at": "2026-12-13T00:09:48Z",
   "google_log": {
@@ -4193,22 +4193,14 @@
     "SayGames Ltd"
    ],
    "domains": [],
-   "candidates": 1,
-   "previews": 300,
-   "failed": 0,
-   "checked": [
-    {
-     "name": "Saygames LTD",
-     "region": "CY",
-     "from": "이름 'SayGames'",
-     "recent": 1500,
-     "previews": 300,
-     "failed": 0,
-     "hit": false
-    }
-   ]
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-24T00:20:35Z"
  },
  "com.kakaogames.umamusume": {
   "meta_pages": [],
@@ -4713,6 +4705,46 @@
    "previews": 0,
    "failed": 0,
    "checked": []
+  },
+  "ver": 2
+ },
+ "com.puffer.basedemolish": {
+  "meta_pages": [
+   "1508673335659322"
+  ],
+  "google": [
+   {
+    "id": "AR16551611813301583873",
+    "name": "VOODOO SAS",
+    "by": "이름 'VOODOO' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6797715356",
+  "meta_by": "검색어 'Base Demolish' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-24T00:17:10Z",
+  "google_log": {
+   "meta": [
+    "Base Demolish:378"
+   ],
+   "names": [
+    "VOODOO",
+    "Base Demolish"
+   ],
+   "domains": [],
+   "candidates": 8,
+   "previews": 10,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "VOODOO SAS",
+     "region": "FR",
+     "from": "이름 'VOODOO'",
+     "recent": 469,
+     "previews": 10,
+     "failed": 0,
+     "hit": true
+    }
+   ]
   },
   "ver": 2
  }

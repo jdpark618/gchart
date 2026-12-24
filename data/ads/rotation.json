@@ -1,5 +1,4 @@
 {
- "day": "2026-12-24",
  "top5": {
   "find.tidy.house.sort.puzzle.game": {
    "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
@@ -98,6 +97,57 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-24",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-24",
+ "rotation": {
+  "com.mocacorp.sudoku": {
+   "name": "스도쿠",
+   "pkg": "com.mocacorp.sudoku",
+   "publisher": "Moca",
+   "ranks": {},
+   "date": "2026-12-24",
+   "chart": "popular"
+  },
+  "com.puffer.basedemolish": {
+   "name": "Base Demolish",
+   "pkg": "com.puffer.basedemolish",
+   "publisher": "VOODOO",
+   "ranks": {},
+   "date": "2026-12-24",
+   "chart": "popular"
+  },
+  "com.playstrom.keycap": {
+   "name": "마이 키캡 — 힐링 클리커",
+   "pkg": "com.playstrom.keycap",
+   "publisher": "SayGames Ltd",
+   "ranks": {},
+   "date": "2026-12-24",
+   "chart": "popular"
+  },
+  "com.percent.aos.luckydefense": {
+   "name": "운빨존많겜",
+   "pkg": "com.percent.aos.luckydefense",
+   "publisher": "111%",
+   "ranks": {},
+   "date": "2026-12-24",
+   "chart": "sales"
+  },
+  "com.playrix.gardenscapes": {
+   "name": "꿈의 정원 (Gardenscapes)",
+   "pkg": "com.playrix.gardenscapes",
+   "publisher": "Playrix",
+   "ranks": {},
+   "date": "2026-12-24",
+   "chart": "sales"
+  },
+  "com.nhnent.pokerclassic": {
+   "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
+   "pkg": "com.nhnent.pokerclassic",
+   "publisher": "NHN Corp.",
+   "ranks": {},
    "date": "2026-12-24",
    "chart": "sales"
   }

@@ -1,5 +1,137 @@
 [
  {
+  "pkg": "com.nhnent.pokerclassic",
+  "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
+  "publisher": "NHN Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-24T00:25:03Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.playrix.gardenscapes",
+  "name": "꿈의 정원 (Gardenscapes)",
+  "publisher": "Playrix",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Playrix"
+  ],
+  "tracked_at": "2026-12-24T00:23:28Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 201
+ },
+ {
+  "pkg": "com.percent.aos.luckydefense",
+  "name": "운빨존많겜",
+  "publisher": "111%",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-11-26",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "111퍼센트 주식회사"
+  ],
+  "tracked_at": "2026-12-24T00:21:43Z",
+  "days": 3,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 18
+ },
+ {
+  "pkg": "com.playstrom.keycap",
+  "name": "마이 키캡 — 힐링 클리커",
+  "publisher": "SayGames Ltd",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-12-17",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-24T00:20:35Z",
+  "days": 3,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.puffer.basedemolish",
+  "name": "Base Demolish",
+  "publisher": "VOODOO",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "VOODOO SAS"
+  ],
+  "tracked_at": "2026-12-24T00:17:10Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 4,
+  "meta_new7": 0,
+  "google_new7": 4,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 4
+ },
+ {
+  "pkg": "com.mocacorp.sudoku",
+  "name": "스도쿠",
+  "publisher": "Moca",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Easybrain Ltd"
+  ],
+  "tracked_at": "2026-12-24T00:16:37Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 2
+ },
+ {
   "pkg": "com.gamespark.topking.gp",
   "name": "탑 로드",
   "publisher": "GAME SPARK PTE. LTD.",
@@ -1034,72 +1166,6 @@
   "google": 0
  },
  {
-  "pkg": "com.playrix.gardenscapes",
-  "name": "꿈의 정원 (Gardenscapes)",
-  "publisher": "Playrix",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Playrix"
-  ],
-  "tracked_at": "2026-12-17T00:22:42Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 63,
-  "meta_new7": 0,
-  "google_new7": 6,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 201
- },
- {
-  "pkg": "com.percent.aos.luckydefense",
-  "name": "운빨존많겜",
-  "publisher": "111%",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-11-26",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "111퍼센트 주식회사"
-  ],
-  "tracked_at": "2026-12-17T00:21:07Z",
-  "days": 3,
-  "meta_live": 0,
-  "google_live": 8,
-  "meta_new7": 0,
-  "google_new7": 1,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 18
- },
- {
-  "pkg": "com.nhnent.pokerclassic",
-  "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
-  "publisher": "NHN Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-17T00:19:58Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
   "pkg": "com.proximabeta.nikke",
   "name": "승리의 여신: 니케",
   "publisher": "Level Infinite",
@@ -1118,50 +1184,6 @@
   "meta_new7": 0,
   "google_new7": 0,
   "meta": 59,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.mocacorp.sudoku",
-  "name": "스도쿠",
-  "publisher": "Moca",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Easybrain Ltd"
-  ],
-  "tracked_at": "2026-12-17T00:16:47Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 2
- },
- {
-  "pkg": "com.playstrom.keycap",
-  "name": "마이 키캡 — 힐링 클리커",
-  "publisher": "SayGames Ltd",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-12-17",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-17T00:07:54Z",
-  "days": 3,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
   "meta_total": 0,
   "google": 0
  },
