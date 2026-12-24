@@ -102,12 +102,12 @@
   "tracked_at": "2026-12-24T00:17:10Z",
   "days": 0,
   "meta_live": 0,
-  "google_live": 4,
+  "google_live": 8,
   "meta_new7": 0,
-  "google_new7": 4,
+  "google_new7": 8,
   "meta": 0,
   "meta_total": 0,
-  "google": 4
+  "google": 8
  },
  {
   "pkg": "com.mocacorp.sudoku",
