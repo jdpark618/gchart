@@ -1,5 +1,9 @@
 """마케팅 동향 · 신작 성과 데이터 (11/18): data/market_trend.json. top_analysis.py 가 순위 기록을 받은 뒤 이어서 호출.
 - 마케팅 동향: 추적 게임의 최근 7일 새 소재, 집행 변화, 28일 달력, 소재 형식, 카피 키워드, 장기 집행 소재
+  · 세는 기간 (12/24): 게임마다 '마지막으로 읽은 날의 전날'까지 7일과 그 앞 7일. 전에는 모두 기준일까지 세어서, 7일에 한 번 읽는 순번 게임의 안 읽은 날이 0개가 되어 '중단'으로 잘못 나왔음
+    읽은 날을 빼는 까닭: 아침에 읽고 Meta 날짜는 미국 시간이라, 그날 시작한 소재는 1%만 보임 (지난 5주 기록 확인)
+  · 7일 넘게 안 읽은 게임은 이번 주를 알 수 없어 뺌
+  · 시작 · 급증 · 유지는 5~9일 전에도 읽은 게임만 판정, 아니면 st 는 유지 · same 은 false (화면 '비교 전'). Meta 는 끝난 광고를 안 보여 줘서 처음 읽은 게임은 직전 7일 소재가 1/3만 보임. 감소 · 중단은 덜 보여도 틀리지 않아 그대로
 - 신작 성과: 최근 8주 매출 TOP100 첫 진입 중 Play 출시 30일 안의 게임 (출시일은 data/release_dates.json 에 저장해 한 번만 읽음)"""
 import collections, datetime as D, json, os, re, time, urllib.request
 
@@ -21,31 +25,46 @@ def fmt_of(media, a):
 def one_line(t, n): return re.sub(r'\s+', ' ', t or '').strip()[:n]
 
 
+def read_days(index):
+    """게임별로 소재를 읽은 날 (data/ads/reads.json · 최근 10번). 추적 단계마다 이 파일이 실행되므로 빠지는 날이 없음"""
+    old = load('ads/reads.json', {}); R = {x['pkg']: sorted({*old.get(x['pkg'], []), kday(D.datetime.fromisoformat(x['tracked_at'].replace('Z', '+00:00')).timestamp())})[-10:] for x in index}
+    json.dump(R, open(os.path.join(DATA, 'ads', 'reads.json'), 'w', encoding='utf-8'), separators=(',', ':'))
+    return R
+
+
 def trend(RK, info, last, update_days):
-    back = lambda n: (D.date.fromisoformat(last) - D.timedelta(days=n)).isoformat()
-    d7, d14, cal = back(7), back(14), [back(n) for n in range(27, -1, -1)]
+    ago = lambda d, n: (D.date.fromisoformat(d) - D.timedelta(days=n)).isoformat(); back = lambda n: ago(last, n)
+    cal = [back(n) for n in range(28, 0, -1)]   # 달력도 기준일 전날까지 (당일 소재는 아직 안 보임)
+    index = load('ads/index.json', []); reads = read_days(index)
     end_ts = D.datetime.fromisoformat(last + 'T23:59:59').replace(tzinfo=D.timezone(D.timedelta(hours=9))).timestamp()
     rows, mix, prev_media, words, word_games, word_text, runs = [], collections.Counter(), collections.Counter(), collections.Counter(), collections.defaultdict(set), collections.defaultdict(collections.Counter), []
-    for x in load('ads/index.json', []):
-        p = x['pkg']; R = load(f'ads/{p}.json', {}); M, G = R.get('meta', {}).get('ads', []), R.get('google', {}).get('ads', [])
+    for x in index:
+        p = x['pkg']; seen = min(reads[p][-1], last)   # 마지막으로 읽은 날
+        if seen < back(7): continue
+        R = load(f'ads/{p}.json', {}); M, G = R.get('meta', {}).get('ads', []), R.get('google', {}).get('ads', [])
         if not M and not G: continue
-        day, now, prev, texts = collections.Counter(), collections.Counter(), 0, set()
+        d7, d14 = ago(seen, 8), ago(seen, 15); same = not M or any(ago(seen, 9) <= r <= ago(seen, 5) for r in reads[p])   # same: 직전 7일과 비교할 수 있음
+        day, now, before, texts = collections.Counter(), collections.Counter(), collections.Counter(), set()
         for media, L, key in (('Meta', M, 'start'), ('Google', G, 'first')):
             for a in L:
                 if not a.get(key): continue
-                t = kday(a[key]); day[t] += 1
+                t = kday(a[key])
+                if t >= seen: continue
+                day[t] += 1
                 if t > d7: now[media] += 1; mix[fmt_of(media, a)] += 1
-                elif t > d14: prev += 1; prev_media[media] += 1
+                elif t > d14: before[media] += 1
                 if t > d14:
                     b = one_line(a.get('body') or ' '.join(a.get('lines') or []) or a.get('title'), 160)
                     if b and '{{' not in b: texts.add(b)
         for t in texts:
             for k, rx in KEYWORDS:
                 if re.search(rx, t, re.I): words[k] += 1; word_games[k].add(p); word_text[k][t[:46]] += 1
-        n = sum(now.values())
+        n, prev = sum(now.values()), sum(before.values())
+        if same: prev_media.update(before)
         state = '시작' if n >= 5 and prev == 0 else '급증' if n >= 5 and n >= 2 * prev else '중단' if prev >= 5 and n == 0 else '감소' if prev >= 5 and n <= prev / 2 else '유지' if n >= 5 else '소량'
+        if not same and state in ('시작', '급증'): state = '유지'
         s, q, ud = RK['s'].get(p, {}), RK['p'].get(p, {}), update_days(p)
-        rows.append(dict(pkg=p, name=x['name'], pub=x.get('publisher', ''), icon=info.get(p, {}).get('icon', ''), now=n, prev=prev, meta=now['Meta'], google=now['Google'], st=state, s=s.get(last), s7=s.get(back(7)), p=q.get(last), p7=q.get(back(7)),
+        rows.append(dict(pkg=p, name=x['name'], pub=x.get('publisher', ''), icon=info.get(p, {}).get('icon', ''), now=n, prev=prev, meta=now['Meta'], google=now['Google'], st=state, same=same, seen=seen, s=s.get(last), s7=s.get(back(7)), p=q.get(last), p7=q.get(back(7)),
                          live=(x.get('meta_live') or 0) + (x.get('google_live') or 0), cal=[day.get(d, 0) for d in cal], upd=[d in ud for d in cal], total28=sum(day.get(d, 0) for d in cal)))
         for a in M:
             text = one_line(a.get('body') or a.get('title'), 64)
@@ -59,7 +78,7 @@ def trend(RK, info, last, update_days):
     for a in sorted(runs, key=lambda a: -a['days']):
         if a['pkg'] not in used and len(best) < 8: used.add(a['pkg']); best.append(a)
     return dict(cal=cal, rows=rows, fmt=mix.most_common(), best=best, kw=[dict(k=k, n=v, games=len(word_games[k]), ex=word_text[k].most_common(1)[0][0]) for k, v in words.most_common()],
-                kpi=dict(active=sum(r['now'] >= 5 for r in rows), total=sum(r['now'] for r in rows), prev=sum(r['prev'] for r in rows), rising=sum(r['st'] in ('시작', '급증') for r in rows), games=len(rows), meta=sum(r['meta'] for r in rows), google=sum(r['google'] for r in rows), metaPrev=prev_media['Meta'], googlePrev=prev_media['Google']))
+                kpi=dict(active=sum(r['now'] >= 5 for r in rows), total=sum(r['now'] for r in rows), prev=sum(r['prev'] for r in rows), rising=sum(r['st'] in ('시작', '급증') for r in rows), games=len(rows), meta=sum(r['meta'] for r in rows if r['same']), google=sum(r['google'] for r in rows if r['same']), metaPrev=prev_media['Meta'], googlePrev=prev_media['Google']))
 
 
 def release_dates(pkgs):
