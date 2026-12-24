@@ -1,4 +1,5 @@
 {
+ "day": "2026-12-24",
  "top5": {
   "find.tidy.house.sort.puzzle.game": {
    "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
@@ -7,7 +8,7 @@
    "ranks": {
     "popular": 1
    },
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "chart": "popular"
   },
   "com.lasertag.lightwars": {
@@ -17,17 +18,17 @@
    "ranks": {
     "popular": 2
    },
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "chart": "popular"
   },
-  "com.nebula.rotaterings": {
-   "name": "로테이트 링스 (Rotate Rings)",
-   "pkg": "com.nebula.rotaterings",
-   "publisher": "Nebula  Studio",
+  "com.noriworks.gm": {
+   "name": "고스톱M : 데이터 필요없는 맞고 게임",
+   "pkg": "com.noriworks.gm",
+   "publisher": "Noriworks",
    "ranks": {
     "popular": 3
    },
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "chart": "popular"
   },
   "com.mocacorp.tile": {
@@ -37,17 +38,17 @@
    "ranks": {
     "popular": 4
    },
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "chart": "popular"
   },
-  "com.noriworks.gm": {
-   "name": "고스톱M : 데이터 필요없는 맞고 게임",
-   "pkg": "com.noriworks.gm",
-   "publisher": "Noriworks",
+  "com.oakever.meowdoku": {
+   "name": "Meowdoku: 두뇌 퍼즐 게임",
+   "pkg": "com.oakever.meowdoku",
+   "publisher": "Oakever Games",
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "chart": "popular"
   },
   "com.kakaogames.dokkaebi": {
@@ -57,17 +58,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-23",
-   "chart": "sales"
-  },
-  "com.nexon.ma": {
-   "name": "메이플 키우기",
-   "pkg": "com.nexon.ma",
-   "publisher": "NEXON Company",
-   "ranks": {
-    "sales": 2
-   },
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "chart": "sales"
   },
   "com.nexon.overgeared": {
@@ -75,9 +66,9 @@
    "pkg": "com.nexon.overgeared",
    "publisher": "NEXON Company",
    "ranks": {
-    "sales": 3
+    "sales": 2
    },
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "chart": "sales"
   },
   "com.gof.global": {
@@ -85,9 +76,19 @@
    "pkg": "com.gof.global",
    "publisher": "Century Games PTE. LTD.",
    "ranks": {
+    "sales": 3
+   },
+   "date": "2026-12-24",
+   "chart": "sales"
+  },
+  "com.nexon.ma": {
+   "name": "메이플 키우기",
+   "pkg": "com.nexon.ma",
+   "publisher": "NEXON Company",
+   "ranks": {
     "sales": 4
    },
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "chart": "sales"
   },
   "com.gamespark.topking.gp": {
@@ -97,58 +98,7 @@
    "ranks": {
     "sales": 5
    },
-   "date": "2026-12-23",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-23",
- "rotation": {
-  "com.grandgames.magicsort": {
-   "name": "매직 정렬!  (Magic Sort !)",
-   "pkg": "com.grandgames.magicsort",
-   "publisher": "Grand Games A.Ş.",
-   "ranks": {},
-   "date": "2026-12-23",
-   "chart": "popular"
-  },
-  "com.dreamgames.royalkingdom": {
-   "name": "로얄 킹덤 (Royal Kingdom)",
-   "pkg": "com.dreamgames.royalkingdom",
-   "publisher": "Dream Games, Ltd.",
-   "ranks": {},
-   "date": "2026-12-23",
-   "chart": "popular"
-  },
-  "com.mergegames.gossipharbor": {
-   "name": "가십하버: 합성 & 스토리 게임",
-   "pkg": "com.mergegames.gossipharbor",
-   "publisher": "Microfun Limited",
-   "ranks": {},
-   "date": "2026-12-23",
-   "chart": "sales"
-  },
-  "com.ncsoft.lineagem19": {
-   "name": "리니지M",
-   "pkg": "com.ncsoft.lineagem19",
-   "publisher": "NC Corporation",
-   "ranks": {},
-   "date": "2026-12-23",
-   "chart": "sales"
-  },
-  "com.lycq.kr.and": {
-   "name": "미르의 전설2: 레볼루션",
-   "pkg": "com.lycq.kr.and",
-   "publisher": "Xsoga Game",
-   "ranks": {},
-   "date": "2026-12-23",
-   "chart": "sales"
-  },
-  "com.kurogame.wutheringwaves.global": {
-   "name": "명조:워더링 웨이브 · 영원을 밝힐 불씨",
-   "pkg": "com.kurogame.wutheringwaves.global",
-   "publisher": "HK KURO GAMES LIMITED",
-   "ranks": {},
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "chart": "sales"
   }
  }
