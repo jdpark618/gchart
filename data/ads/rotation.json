@@ -1,5 +1,4 @@
 {
- "day": "2026-12-25",
  "top5": {
   "find.tidy.house.sort.puzzle.game": {
    "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
@@ -98,6 +97,89 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-25",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-25",
+ "rotation": {
+  "com.xykr.az": {
+   "name": "천마: 복수자들",
+   "pkg": "com.xykr.az",
+   "publisher": "Rays Network Limited",
+   "ranks": {},
+   "date": "2026-12-25",
+   "chart": "popular"
+  },
+  "com.CircleGames.TidyRoom": {
+   "name": "방 정리하기!",
+   "pkg": "com.CircleGames.TidyRoom",
+   "publisher": "Circle Games Teknoloji A.Ş.",
+   "ranks": {},
+   "date": "2026-12-25",
+   "chart": "popular"
+  },
+  "com.brownie.tamerland": {
+   "name": "다크스토리 : 2D MMORPG",
+   "pkg": "com.brownie.tamerland",
+   "publisher": "YoonGiHyun",
+   "ranks": {},
+   "date": "2026-12-25",
+   "chart": "popular"
+  },
+  "com.noriworks.kg": {
+   "name": "국민 고스톱",
+   "pkg": "com.noriworks.kg",
+   "publisher": "Noriworks",
+   "ranks": {},
+   "date": "2026-12-25",
+   "chart": "popular"
+  },
+  "com.mobirix.hamdoku": {
+   "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
+   "pkg": "com.mobirix.hamdoku",
+   "publisher": "mobirix",
+   "ranks": {},
+   "date": "2026-12-25",
+   "chart": "popular"
+  },
+  "com.run.tower.defense": {
+   "name": "킹샷:Kingshot",
+   "pkg": "com.run.tower.defense",
+   "publisher": "Century Games PTE. LTD.",
+   "ranks": {},
+   "date": "2026-12-25",
+   "chart": "sales"
+  },
+  "com.dreamgames.royalmatch": {
+   "name": "로얄 매치 Royal Match",
+   "pkg": "com.dreamgames.royalmatch",
+   "publisher": "Dream Games, Ltd.",
+   "ranks": {},
+   "date": "2026-12-25",
+   "chart": "sales"
+  },
+  "net.gameduo.el": {
+   "name": "일랜시아 모바일",
+   "pkg": "net.gameduo.el",
+   "publisher": "Gameduo",
+   "ranks": {},
+   "date": "2026-12-25",
+   "chart": "sales"
+  },
+  "com.HoYoverse.hkrpgoversea": {
+   "name": "붕괴: 스타레일",
+   "pkg": "com.HoYoverse.hkrpgoversea",
+   "publisher": "COGNOSPHERE PTE. LTD.",
+   "ranks": {},
+   "date": "2026-12-25",
+   "chart": "sales"
+  },
+  "com.nexon.devcat.mm": {
+   "name": "마비노기 모바일",
+   "pkg": "com.nexon.devcat.mm",
+   "publisher": "NEXON Company",
+   "ranks": {},
    "date": "2026-12-25",
    "chart": "sales"
   }

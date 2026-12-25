@@ -1,5 +1,234 @@
 [
  {
+  "pkg": "com.nexon.devcat.mm",
+  "name": "마비노기 모바일",
+  "publisher": "NEXON Company",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "마비노기 모바일"
+  ],
+  "tracked_at": "2026-12-25T00:28:46Z",
+  "days": 0,
+  "meta_live": 38,
+  "google_live": 0,
+  "meta_new7": 24,
+  "google_new7": 0,
+  "meta": 76,
+  "meta_total": 135,
+  "google": 0
+ },
+ {
+  "pkg": "com.HoYoverse.hkrpgoversea",
+  "name": "붕괴: 스타레일",
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-11-19",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "COGNOSPHERE PTE. LTD.",
+   "Honkai: Star Rail"
+  ],
+  "tracked_at": "2026-12-25T00:25:15Z",
+  "days": 8,
+  "meta_live": 11,
+  "google_live": 44,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 54,
+  "meta_total": 11,
+  "google": 278
+ },
+ {
+  "pkg": "net.gameduo.el",
+  "name": "일랜시아 모바일",
+  "publisher": "Gameduo",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 게임듀오"
+  ],
+  "tracked_at": "2026-12-25T00:23:56Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 9,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 122,
+  "meta_total": 0,
+  "google": 50
+ },
+ {
+  "pkg": "com.dreamgames.royalmatch",
+  "name": "로얄 매치 Royal Match",
+  "publisher": "Dream Games, Ltd.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Dream Games Publishing Ltd"
+  ],
+  "tracked_at": "2026-12-25T00:23:26Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 34,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 50
+ },
+ {
+  "pkg": "com.run.tower.defense",
+  "name": "킹샷:Kingshot",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-11-27",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD.",
+   "Kingshot"
+  ],
+  "tracked_at": "2026-12-25T00:22:51Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 42,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 32,
+  "meta_total": 4780,
+  "google": 51
+ },
+ {
+  "pkg": "com.mobirix.hamdoku",
+  "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
+  "publisher": "mobirix",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Mobirix-en",
+   "주식회사 모비릭스"
+  ],
+  "tracked_at": "2026-12-25T00:22:19Z",
+  "days": 2,
+  "meta_live": 31,
+  "google_live": 13,
+  "meta_new7": 4,
+  "google_new7": 0,
+  "meta": 64,
+  "meta_total": 192,
+  "google": 21
+ },
+ {
+  "pkg": "com.noriworks.kg",
+  "name": "국민 고스톱",
+  "publisher": "Noriworks",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-25T00:21:16Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.brownie.tamerland",
+  "name": "다크스토리 : 2D MMORPG",
+  "publisher": "YoonGiHyun",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-25T00:20:37Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.CircleGames.TidyRoom",
+  "name": "방 정리하기!",
+  "publisher": "Circle Games Teknoloji A.Ş.",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-18",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-25T00:19:31Z",
+  "days": 4,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.xykr.az",
+  "name": "천마: 복수자들",
+  "publisher": "Rays Network Limited",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "MMO월드",
+   "广州元游信息技术有限公司",
+   "나혼자 퇴마",
+   "천마: 복수자들"
+  ],
+  "tracked_at": "2026-12-25T00:16:01Z",
+  "days": 0,
+  "meta_live": 114,
+  "google_live": 23,
+  "meta_new7": 115,
+  "google_new7": 23,
+  "meta": 115,
+  "meta_total": 808,
+  "google": 23
+ },
+ {
   "pkg": "com.com2us.es.android.google.kr.normal",
   "name": "제우스: 오만의 신",
   "publisher": "Com2uS",
@@ -986,119 +1215,6 @@
   "google": 0
  },
  {
-  "pkg": "com.nexon.devcat.mm",
-  "name": "마비노기 모바일",
-  "publisher": "NEXON Company",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "마비노기 모바일"
-  ],
-  "tracked_at": "2026-12-18T00:23:13Z",
-  "days": 0,
-  "meta_live": 38,
-  "google_live": 0,
-  "meta_new7": 38,
-  "google_new7": 0,
-  "meta": 38,
-  "meta_total": 61,
-  "google": 0
- },
- {
-  "pkg": "com.run.tower.defense",
-  "name": "킹샷:Kingshot",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-27",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD.",
-   "Kingshot"
-  ],
-  "tracked_at": "2026-12-18T00:22:06Z",
-  "days": 1,
-  "meta_live": 0,
-  "google_live": 41,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 32,
-  "meta_total": 4960,
-  "google": 51
- },
- {
-  "pkg": "net.gameduo.el",
-  "name": "일랜시아 모바일",
-  "publisher": "Gameduo",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "Elancia Mobile",
-   "주식회사 게임듀오"
-  ],
-  "tracked_at": "2026-12-18T00:21:35Z",
-  "days": 0,
-  "meta_live": 31,
-  "google_live": 9,
-  "meta_new7": 4,
-  "google_new7": 0,
-  "meta": 122,
-  "meta_total": 60,
-  "google": 50
- },
- {
-  "pkg": "com.dreamgames.royalmatch",
-  "name": "로얄 매치 Royal Match",
-  "publisher": "Dream Games, Ltd.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Dream Games Publishing Ltd"
-  ],
-  "tracked_at": "2026-12-18T00:21:21Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 35,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 50
- },
- {
-  "pkg": "com.noriworks.kg",
-  "name": "국민 고스톱",
-  "publisher": "Noriworks",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-18T00:20:19Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
   "pkg": "puzzle.yarn.sort.craze",
   "name": "Yarn Sort Craze!",
   "publisher": "Brave Labs",
@@ -1119,53 +1235,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 27
- },
- {
-  "pkg": "com.mobirix.hamdoku",
-  "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
-  "publisher": "mobirix",
-  "charts": {
-   "popular": 4
-  },
-  "rank_date": "2026-12-11",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Mobirix-en",
-   "주식회사 모비릭스"
-  ],
-  "tracked_at": "2026-12-18T00:16:36Z",
-  "days": 2,
-  "meta_live": 31,
-  "google_live": 13,
-  "meta_new7": 2,
-  "google_new7": 0,
-  "meta": 48,
-  "meta_total": 200,
-  "google": 21
- },
- {
-  "pkg": "com.CircleGames.TidyRoom",
-  "name": "방 정리하기!",
-  "publisher": "Circle Games Teknoloji A.Ş.",
-  "charts": {
-   "popular": 4
-  },
-  "rank_date": "2026-12-18",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-18T00:10:16Z",
-  "days": 4,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "com.proximabeta.nikke",
@@ -2351,31 +2420,6 @@
   "meta": 71,
   "meta_total": 392,
   "google": 53
- },
- {
-  "pkg": "com.HoYoverse.hkrpgoversea",
-  "name": "붕괴: 스타레일",
-  "publisher": "COGNOSPHERE PTE. LTD.",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-11-19",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "COGNOSPHERE PTE. LTD.",
-   "Honkai: Star Rail"
-  ],
-  "tracked_at": "2026-11-19T09:33:47Z",
-  "days": 8,
-  "meta_live": 39,
-  "google_live": 240,
-  "meta_new7": 6,
-  "google_new7": 9,
-  "meta": 43,
-  "meta_total": 35,
-  "google": 270
  },
  {
   "pkg": "com.c3wavestudio.yumyumdragon",

@@ -1262,7 +1262,7 @@
   "google_log": {
    "meta": [
     "로얄 매치 Royal Match:0",
-    "Dream Games, Ltd.:614"
+    "Dream Games, Ltd.:659"
    ],
    "names": [
     "Dream Games",
@@ -1277,7 +1277,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-04T00:16:27Z"
+  "rematched_at": "2026-12-25T00:23:26Z"
  },
  "com.mainquest.sgidle": {
   "meta_pages": [],
@@ -1813,7 +1813,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-18T00:20:19Z"
+  "rematched_at": "2026-12-25T00:21:16Z"
  },
  "com.kakaogames.odin": {
   "meta_pages": [],
@@ -3131,9 +3131,9 @@
   "matched_at": "2026-12-02T00:19:05Z",
   "google_log": {
    "meta": [
-    "방 정리하기!:1152",
+    "방 정리하기!:1193",
     "방정리하기!:0",
-    "Circle Games Teknoloji A.Ş.:None"
+    "Circle Games Teknoloji A.Ş.:0"
    ],
    "names": [
     "Circle Games Teknoloji A.Ş",
@@ -3147,7 +3147,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-14T00:14:39Z"
+  "rematched_at": "2026-12-25T00:19:31Z"
  },
  "com.abocado.honeydew": {
   "meta_pages": [
@@ -4744,6 +4744,121 @@
      "hit": true
     }
    ]
+  },
+  "ver": 2
+ },
+ "com.xykr.az": {
+  "meta_pages": [
+   "440056149193504",
+   "1433333993202379",
+   "475235208997320",
+   "826449677215668"
+  ],
+  "google": [
+   {
+    "id": "AR03777582289844699137",
+    "name": "广州元游信息技术有限公司",
+    "by": "도메인 'raysnetwork.com' → 소재에 패키지/iOS ID"
+   },
+   {
+    "id": "AR15796788267560468481",
+    "name": "广州元游信息技术有限公司",
+    "by": "도메인 'raysnetwork.com' → 소재에 패키지/iOS ID"
+   },
+   {
+    "id": "AR03101233517497942017",
+    "name": "广州元游信息技术有限公司",
+    "by": "도메인 'raysnetwork.com' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6789029829",
+  "meta_by": "검색어 '천마: 복수자들' → 광고 링크의 Play 패키지",
+  "matched_at": "2026-12-25T00:16:01Z",
+  "google_log": {
+   "meta": [
+    "천마: 복수자들:460"
+   ],
+   "names": [
+    "Rays Network",
+    "Rays Network Limited",
+    "Rays Network Technology",
+    "Rays Network Technology Limited",
+    "MMO월드",
+    "천마: 복수자들",
+    "나혼자 퇴마",
+    "게임소식통"
+   ],
+   "domains": [
+    "raysnetwork.com"
+   ],
+   "candidates": 4,
+   "previews": 37,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "RAYS NETWORK TECHNOLOGY LIMITED",
+     "region": "HK",
+     "from": "이름 'Rays Network'",
+     "recent": 8,
+     "previews": 8,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "广州元游信息技术有限公司",
+     "region": "",
+     "from": "도메인 'raysnetwork.com'",
+     "recent": 186,
+     "previews": 10,
+     "failed": 0,
+     "hit": true
+    },
+    {
+     "name": "广州元游信息技术有限公司",
+     "region": "",
+     "from": "도메인 'raysnetwork.com'",
+     "recent": 163,
+     "previews": 9,
+     "failed": 0,
+     "hit": true
+    },
+    {
+     "name": "广州元游信息技术有限公司",
+     "region": "",
+     "from": "도메인 'raysnetwork.com'",
+     "recent": 109,
+     "previews": 10,
+     "failed": 0,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.brownie.tamerland": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-25T00:20:37Z",
+  "google_log": {
+   "meta": [
+    "다크스토리 : 2D MMORPG:0",
+    "다크스토리:0",
+    "2D MMORPG:50001",
+    "2DMMORPG:0",
+    "다크스토리 2D MMORPG:0",
+    "YoonGiHyun:80"
+   ],
+   "names": [
+    "YoonGiHyun",
+    "윤기현"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
   },
   "ver": 2
  }
