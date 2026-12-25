@@ -1,4 +1,5 @@
 {
+ "day": "2026-12-25",
  "top5": {
   "find.tidy.house.sort.puzzle.game": {
    "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
@@ -7,17 +8,7 @@
    "ranks": {
     "popular": 1
    },
-   "date": "2026-12-24",
-   "chart": "popular"
-  },
-  "com.lasertag.lightwars": {
-   "name": "Light Wars AR: Laser Tag Party",
-   "pkg": "com.lasertag.lightwars",
-   "publisher": "Sunbird Creative Labs LLC",
-   "ranks": {
-    "popular": 2
-   },
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "chart": "popular"
   },
   "com.noriworks.gm": {
@@ -25,9 +16,9 @@
    "pkg": "com.noriworks.gm",
    "publisher": "Noriworks",
    "ranks": {
-    "popular": 3
+    "popular": 2
    },
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "chart": "popular"
   },
   "com.mocacorp.tile": {
@@ -35,9 +26,19 @@
    "pkg": "com.mocacorp.tile",
    "publisher": "Moca",
    "ranks": {
+    "popular": 3
+   },
+   "date": "2026-12-25",
+   "chart": "popular"
+  },
+  "com.lasertag.lightwars": {
+   "name": "Light Wars AR: Laser Tag Party",
+   "pkg": "com.lasertag.lightwars",
+   "publisher": "Sunbird Creative Labs LLC",
+   "ranks": {
     "popular": 4
    },
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "chart": "popular"
   },
   "com.oakever.meowdoku": {
@@ -47,27 +48,27 @@
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "chart": "popular"
-  },
-  "com.kakaogames.dokkaebi": {
-   "name": "도깨비의세계",
-   "pkg": "com.kakaogames.dokkaebi",
-   "publisher": "Kakao Games Corp.",
-   "ranks": {
-    "sales": 1
-   },
-   "date": "2026-12-24",
-   "chart": "sales"
   },
   "com.nexon.overgeared": {
    "name": "템빨: 오버기어드",
    "pkg": "com.nexon.overgeared",
    "publisher": "NEXON Company",
    "ranks": {
+    "sales": 1
+   },
+   "date": "2026-12-25",
+   "chart": "sales"
+  },
+  "com.kakaogames.dokkaebi": {
+   "name": "도깨비의세계",
+   "pkg": "com.kakaogames.dokkaebi",
+   "publisher": "Kakao Games Corp.",
+   "ranks": {
     "sales": 2
    },
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "chart": "sales"
   },
   "com.gof.global": {
@@ -77,78 +78,27 @@
    "ranks": {
     "sales": 3
    },
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "chart": "sales"
   },
-  "com.nexon.ma": {
-   "name": "메이플 키우기",
-   "pkg": "com.nexon.ma",
-   "publisher": "NEXON Company",
+  "com.roblox.client": {
+   "name": "로블록스 (Roblox)",
+   "pkg": "com.roblox.client",
+   "publisher": "Roblox Corporation",
    "ranks": {
     "sales": 4
    },
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "chart": "sales"
   },
-  "com.gamespark.topking.gp": {
-   "name": "탑 로드",
-   "pkg": "com.gamespark.topking.gp",
-   "publisher": "GAME SPARK PTE. LTD.",
+  "com.com2us.es.android.google.kr.normal": {
+   "name": "제우스: 오만의 신",
+   "pkg": "com.com2us.es.android.google.kr.normal",
+   "publisher": "Com2uS",
    "ranks": {
     "sales": 5
    },
-   "date": "2026-12-24",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-24",
- "rotation": {
-  "com.mocacorp.sudoku": {
-   "name": "스도쿠",
-   "pkg": "com.mocacorp.sudoku",
-   "publisher": "Moca",
-   "ranks": {},
-   "date": "2026-12-24",
-   "chart": "popular"
-  },
-  "com.puffer.basedemolish": {
-   "name": "Base Demolish",
-   "pkg": "com.puffer.basedemolish",
-   "publisher": "VOODOO",
-   "ranks": {},
-   "date": "2026-12-24",
-   "chart": "popular"
-  },
-  "com.playstrom.keycap": {
-   "name": "마이 키캡 — 힐링 클리커",
-   "pkg": "com.playstrom.keycap",
-   "publisher": "SayGames Ltd",
-   "ranks": {},
-   "date": "2026-12-24",
-   "chart": "popular"
-  },
-  "com.percent.aos.luckydefense": {
-   "name": "운빨존많겜",
-   "pkg": "com.percent.aos.luckydefense",
-   "publisher": "111%",
-   "ranks": {},
-   "date": "2026-12-24",
-   "chart": "sales"
-  },
-  "com.playrix.gardenscapes": {
-   "name": "꿈의 정원 (Gardenscapes)",
-   "pkg": "com.playrix.gardenscapes",
-   "publisher": "Playrix",
-   "ranks": {},
-   "date": "2026-12-24",
-   "chart": "sales"
-  },
-  "com.nhnent.pokerclassic": {
-   "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
-   "pkg": "com.nhnent.pokerclassic",
-   "publisher": "NHN Corp.",
-   "ranks": {},
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "chart": "sales"
   }
  }

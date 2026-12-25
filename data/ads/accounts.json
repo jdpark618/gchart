@@ -866,7 +866,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-17T00:15:37Z"
+  "rematched_at": "2026-12-25T00:08:18Z"
  },
  "com.standegg.teamdefense": {
   "meta_pages": [],
@@ -2028,13 +2028,12 @@
    ],
    "domains": [],
    "candidates": 0,
-   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
-   "previews": null,
-   "failed": null,
+   "previews": 0,
+   "failed": 0,
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-17T00:17:27Z"
+  "rematched_at": "2026-12-25T00:09:55Z"
  },
  "com.smilegate.eclipse.stove.google": {
   "meta_pages": [

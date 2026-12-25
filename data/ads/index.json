@@ -1,5 +1,242 @@
 [
  {
+  "pkg": "com.com2us.es.android.google.kr.normal",
+  "name": "제우스: 오만의 신",
+  "publisher": "Com2uS",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-12-25",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주) 컴투스"
+  ],
+  "tracked_at": "2026-12-25T00:14:34Z",
+  "days": 43,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 136,
+  "meta_total": 0,
+  "google": 59
+ },
+ {
+  "pkg": "com.roblox.client",
+  "name": "로블록스 (Roblox)",
+  "publisher": "Roblox Corporation",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-25",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "ROBLOX Corporation"
+  ],
+  "tracked_at": "2026-12-25T00:14:18Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 32,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 58
+ },
+ {
+  "pkg": "com.gof.global",
+  "name": "WOS: 화이트아웃 서바이벌",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {
+   "sales": 3
+  },
+  "rank_date": "2026-12-25",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD.",
+   "Whiteout Survival"
+  ],
+  "tracked_at": "2026-12-25T00:12:49Z",
+  "days": 30,
+  "meta_live": 30,
+  "google_live": 27,
+  "meta_new7": 22,
+  "google_new7": 0,
+  "meta": 123,
+  "meta_total": 209,
+  "google": 131
+ },
+ {
+  "pkg": "com.kakaogames.dokkaebi",
+  "name": "도깨비의세계",
+  "publisher": "Kakao Games Corp.",
+  "charts": {
+   "sales": 2
+  },
+  "rank_date": "2026-12-25",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 카카오게임즈"
+  ],
+  "tracked_at": "2026-12-25T00:12:33Z",
+  "days": 47,
+  "meta_live": 0,
+  "google_live": 18,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 61
+ },
+ {
+  "pkg": "com.nexon.overgeared",
+  "name": "템빨: 오버기어드",
+  "publisher": "NEXON Company",
+  "charts": {
+   "sales": 1
+  },
+  "rank_date": "2026-12-25",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "넥슨모바일"
+  ],
+  "tracked_at": "2026-12-25T00:11:52Z",
+  "days": 22,
+  "meta_live": 8,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 76,
+  "meta_total": 76,
+  "google": 0
+ },
+ {
+  "pkg": "com.oakever.meowdoku",
+  "name": "Meowdoku: 두뇌 퍼즐 게임",
+  "publisher": "Oakever Games",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2026-12-25",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Meowdoku"
+  ],
+  "tracked_at": "2026-12-25T00:09:55Z",
+  "days": 2,
+  "meta_live": 64,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 94,
+  "meta_total": 1908,
+  "google": 0
+ },
+ {
+  "pkg": "com.lasertag.lightwars",
+  "name": "Light Wars AR: Laser Tag Party",
+  "publisher": "Sunbird Creative Labs LLC",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-25",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-25T00:09:43Z",
+  "days": 4,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.mocacorp.tile",
+  "name": "타일 킹 - 트리플 매치",
+  "publisher": "Moca",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-12-25",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-25T00:09:32Z",
+  "days": 4,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.noriworks.gm",
+  "name": "고스톱M : 데이터 필요없는 맞고 게임",
+  "publisher": "Noriworks",
+  "charts": {
+   "popular": 2
+  },
+  "rank_date": "2026-12-25",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Noriworks"
+  ],
+  "tracked_at": "2026-12-25T00:08:18Z",
+  "days": 9,
+  "meta_live": 8,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 8,
+  "meta_total": 8,
+  "google": 0
+ },
+ {
+  "pkg": "find.tidy.house.sort.puzzle.game",
+  "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
+  "publisher": "Shycheese",
+  "charts": {
+   "popular": 1
+  },
+  "rank_date": "2026-12-25",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-25T00:08:07Z",
+  "days": 5,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.nhnent.pokerclassic",
   "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
   "publisher": "NHN Corp.",
@@ -182,194 +419,6 @@
   "meta": 8,
   "meta_total": 146,
   "google": 151
- },
- {
-  "pkg": "com.gof.global",
-  "name": "WOS: 화이트아웃 서바이벌",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {
-   "sales": 3
-  },
-  "rank_date": "2026-12-24",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD.",
-   "Whiteout Survival"
-  ],
-  "tracked_at": "2026-12-24T00:13:11Z",
-  "days": 29,
-  "meta_live": 12,
-  "google_live": 27,
-  "meta_new7": 6,
-  "google_new7": 1,
-  "meta": 106,
-  "meta_total": 187,
-  "google": 131
- },
- {
-  "pkg": "com.nexon.overgeared",
-  "name": "템빨: 오버기어드",
-  "publisher": "NEXON Company",
-  "charts": {
-   "sales": 2
-  },
-  "rank_date": "2026-12-24",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "넥슨모바일"
-  ],
-  "tracked_at": "2026-12-24T00:12:42Z",
-  "days": 21,
-  "meta_live": 7,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 75,
-  "meta_total": 75,
-  "google": 0
- },
- {
-  "pkg": "com.kakaogames.dokkaebi",
-  "name": "도깨비의세계",
-  "publisher": "Kakao Games Corp.",
-  "charts": {
-   "sales": 1
-  },
-  "rank_date": "2026-12-24",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 카카오게임즈"
-  ],
-  "tracked_at": "2026-12-24T00:11:08Z",
-  "days": 46,
-  "meta_live": 0,
-  "google_live": 18,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 61
- },
- {
-  "pkg": "com.oakever.meowdoku",
-  "name": "Meowdoku: 두뇌 퍼즐 게임",
-  "publisher": "Oakever Games",
-  "charts": {
-   "popular": 5
-  },
-  "rank_date": "2026-12-24",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Meowdoku"
-  ],
-  "tracked_at": "2026-12-24T00:10:15Z",
-  "days": 1,
-  "meta_live": 60,
-  "google_live": 0,
-  "meta_new7": 2,
-  "google_new7": 0,
-  "meta": 90,
-  "meta_total": 843,
-  "google": 0
- },
- {
-  "pkg": "com.mocacorp.tile",
-  "name": "타일 킹 - 트리플 매치",
-  "publisher": "Moca",
-  "charts": {
-   "popular": 4
-  },
-  "rank_date": "2026-12-24",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-24T00:09:03Z",
-  "days": 3,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.noriworks.gm",
-  "name": "고스톱M : 데이터 필요없는 맞고 게임",
-  "publisher": "Noriworks",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-12-24",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Noriworks"
-  ],
-  "tracked_at": "2026-12-24T00:08:40Z",
-  "days": 8,
-  "meta_live": 8,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 8,
-  "meta_total": 8,
-  "google": 0
- },
- {
-  "pkg": "com.lasertag.lightwars",
-  "name": "Light Wars AR: Laser Tag Party",
-  "publisher": "Sunbird Creative Labs LLC",
-  "charts": {
-   "popular": 2
-  },
-  "rank_date": "2026-12-24",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-24T00:08:28Z",
-  "days": 3,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "find.tidy.house.sort.puzzle.game",
-  "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
-  "publisher": "Shycheese",
-  "charts": {
-   "popular": 1
-  },
-  "rank_date": "2026-12-24",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-24T00:08:17Z",
-  "days": 4,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "com.kurogame.wutheringwaves.global",
@@ -575,30 +624,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 60
- },
- {
-  "pkg": "com.com2us.es.android.google.kr.normal",
-  "name": "제우스: 오만의 신",
-  "publisher": "Com2uS",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-22",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주) 컴투스"
-  ],
-  "tracked_at": "2026-12-22T00:29:02Z",
-  "days": 42,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 136,
-  "meta_total": 0,
-  "google": 59
  },
  {
   "pkg": "com.miHoYo.GenshinImpact",
@@ -1119,29 +1144,6 @@
   "meta": 48,
   "meta_total": 200,
   "google": 21
- },
- {
-  "pkg": "com.roblox.client",
-  "name": "로블록스 (Roblox)",
-  "publisher": "Roblox Corporation",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "ROBLOX Corporation"
-  ],
-  "tracked_at": "2026-12-18T00:16:05Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 35,
-  "meta_new7": 0,
-  "google_new7": 5,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 56
  },
  {
   "pkg": "com.CircleGames.TidyRoom",
