@@ -39,12 +39,12 @@
   "tracked_at": "2026-12-25T00:25:15Z",
   "days": 8,
   "meta_live": 11,
-  "google_live": 44,
+  "google_live": 48,
   "meta_new7": 0,
   "google_new7": 0,
   "meta": 54,
   "meta_total": 11,
-  "google": 278
+  "google": 289
  },
  {
   "pkg": "net.gameduo.el",
@@ -221,12 +221,12 @@
   "tracked_at": "2026-12-25T00:16:01Z",
   "days": 0,
   "meta_live": 114,
-  "google_live": 27,
+  "google_live": 41,
   "meta_new7": 115,
-  "google_new7": 27,
+  "google_new7": 41,
   "meta": 115,
   "meta_total": 808,
-  "google": 28
+  "google": 44
  },
  {
   "pkg": "com.com2us.es.android.google.kr.normal",
