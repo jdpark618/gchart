@@ -2256,12 +2256,13 @@
    ],
    "domains": [],
    "candidates": 0,
-   "previews": 0,
-   "failed": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-11T00:16:27Z"
+  "rematched_at": "2026-12-26T00:22:29Z"
  },
  "com.playrix.gardenscapes": {
   "meta_pages": [],
@@ -2806,68 +2807,21 @@
   "google_log": {
    "meta": [
     "컴투스프로야구V26:0",
-    "Com2uS:44189"
+    "Com2uS:45528"
    ],
    "names": [
     "Com2uS",
     "컴투스",
     "Com2uS Corp."
    ],
-   "domains": [
-    "com2us.com"
-   ],
-   "candidates": 8,
-   "previews": 224,
-   "failed": 0,
-   "checked": [
-    {
-     "name": "Com2uS",
-     "region": "KR",
-     "from": "이름 'Com2uS'",
-     "recent": 21,
-     "previews": 10,
-     "failed": 0,
-     "hit": true
-    },
-    {
-     "name": "(주) 컴투스",
-     "region": "KR",
-     "from": "이름 '컴투스'",
-     "recent": 221,
-     "previews": 192,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "(주) 컴투스",
-     "region": "KR",
-     "from": "이름 '컴투스'",
-     "recent": 5,
-     "previews": 5,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "(주)컴투스타이젬",
-     "region": "KR",
-     "from": "이름 '컴투스'",
-     "recent": 1,
-     "previews": 1,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "주식회사 컴투스홀딩스",
-     "region": "KR",
-     "from": "이름 '컴투스'",
-     "recent": 16,
-     "previews": 16,
-     "failed": 0,
-     "hit": false
-    }
-   ]
+   "domains": [],
+   "candidates": 0,
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-26T00:20:43Z"
  },
  "com.newleapsoft.zszz.g": {
   "meta_pages": [],

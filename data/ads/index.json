@@ -1,5 +1,94 @@
 [
  {
+  "pkg": "com.rxjhglkr.gp",
+  "name": "열혈강호: 넥스트",
+  "publisher": "Kingnet Technology Limited",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "열혈강호: NEXT",
+   "열혈강호: 넥스트"
+  ],
+  "tracked_at": "2026-12-26T00:22:29Z",
+  "days": 0,
+  "meta_live": 39,
+  "google_live": 0,
+  "meta_new7": 39,
+  "google_new7": 0,
+  "meta": 195,
+  "meta_total": 60,
+  "google": 0
+ },
+ {
+  "pkg": "com.com2us.futurecpb.android.google.global.normal",
+  "name": "컴투스프로야구V26",
+  "publisher": "Com2uS",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Com2uS"
+  ],
+  "tracked_at": "2026-12-26T00:20:43Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 7
+ },
+ {
+  "pkg": "com.netmarble.sol",
+  "name": "SOL: enchant",
+  "publisher": "Netmarble",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "넷마블"
+  ],
+  "tracked_at": "2026-12-26T00:18:58Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 2
+ },
+ {
+  "pkg": "puzzle.yarn.sort.craze",
+  "name": "Yarn Sort Craze!",
+  "publisher": "Brave Labs",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Brave HK Limited"
+  ],
+  "tracked_at": "2026-12-26T00:15:56Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 22,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 30
+ },
+ {
   "pkg": "com.com2us.es.android.google.kr.normal",
   "name": "제우스: 오만의 신",
   "publisher": "Com2uS",
@@ -1150,28 +1239,6 @@
   "google": 30
  },
  {
-  "pkg": "com.netmarble.sol",
-  "name": "SOL: enchant",
-  "publisher": "Netmarble",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "넷마블"
-  ],
-  "tracked_at": "2026-12-19T00:14:00Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 1,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 2
- },
- {
   "pkg": "com.chopchop.greatSwordRPG",
   "name": "대검키우기",
   "publisher": "ChopChopGames",
@@ -1194,51 +1261,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 8
- },
- {
-  "pkg": "com.rxjhglkr.gp",
-  "name": "열혈강호: 넥스트",
-  "publisher": "Kingnet Technology Limited",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "열혈강호: NEXT",
-   "열혈강호: 넥스트"
-  ],
-  "tracked_at": "2026-12-18T00:24:33Z",
-  "days": 0,
-  "meta_live": 24,
-  "google_live": 0,
-  "meta_new7": 14,
-  "google_new7": 0,
-  "meta": 156,
-  "meta_total": 24,
-  "google": 0
- },
- {
-  "pkg": "puzzle.yarn.sort.craze",
-  "name": "Yarn Sort Craze!",
-  "publisher": "Brave Labs",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Brave HK Limited"
-  ],
-  "tracked_at": "2026-12-18T00:17:07Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 23,
-  "meta_new7": 0,
-  "google_new7": 8,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 27
  },
  {
   "pkg": "com.proximabeta.nikke",
@@ -2192,28 +2214,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.com2us.futurecpb.android.google.global.normal",
-  "name": "컴투스프로야구V26",
-  "publisher": "Com2uS",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Com2uS"
-  ],
-  "tracked_at": "2026-11-27T00:20:16Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 7
  },
  {
   "pkg": "group.theorigin.themaxlevelreturner",

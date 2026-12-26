@@ -1,5 +1,4 @@
 {
- "day": "2026-12-26",
  "top5": {
   "com.brownie.tamerland": {
    "name": "다크스토리 : 2D MMORPG",
@@ -98,6 +97,41 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-26",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-26",
+ "rotation": {
+  "puzzle.yarn.sort.craze": {
+   "name": "Yarn Sort Craze!",
+   "pkg": "puzzle.yarn.sort.craze",
+   "publisher": "Brave Labs",
+   "ranks": {},
+   "date": "2026-12-26",
+   "chart": "popular"
+  },
+  "com.netmarble.sol": {
+   "name": "SOL: enchant",
+   "pkg": "com.netmarble.sol",
+   "publisher": "Netmarble",
+   "ranks": {},
+   "date": "2026-12-26",
+   "chart": "sales"
+  },
+  "com.com2us.futurecpb.android.google.global.normal": {
+   "name": "컴투스프로야구V26",
+   "pkg": "com.com2us.futurecpb.android.google.global.normal",
+   "publisher": "Com2uS",
+   "ranks": {},
+   "date": "2026-12-26",
+   "chart": "sales"
+  },
+  "com.rxjhglkr.gp": {
+   "name": "열혈강호: 넥스트",
+   "pkg": "com.rxjhglkr.gp",
+   "publisher": "Kingnet Technology Limited",
+   "ranks": {},
    "date": "2026-12-26",
    "chart": "sales"
   }
