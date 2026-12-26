@@ -1,5 +1,245 @@
 [
  {
+  "pkg": "com.com2us.es.android.google.kr.normal",
+  "name": "제우스: 오만의 신",
+  "publisher": "Com2uS",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-12-26",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주) 컴투스"
+  ],
+  "tracked_at": "2026-12-26T00:14:16Z",
+  "days": 44,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 136,
+  "meta_total": 0,
+  "google": 59
+ },
+ {
+  "pkg": "com.kakaogames.dokkaebi",
+  "name": "도깨비의세계",
+  "publisher": "Kakao Games Corp.",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-26",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 카카오게임즈"
+  ],
+  "tracked_at": "2026-12-26T00:13:45Z",
+  "days": 48,
+  "meta_live": 0,
+  "google_live": 14,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 61
+ },
+ {
+  "pkg": "com.gof.global",
+  "name": "WOS: 화이트아웃 서바이벌",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {
+   "sales": 3
+  },
+  "rank_date": "2026-12-26",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD.",
+   "Whiteout Survival"
+  ],
+  "tracked_at": "2026-12-26T00:12:39Z",
+  "days": 31,
+  "meta_live": 36,
+  "google_live": 28,
+  "meta_new7": 28,
+  "google_new7": 1,
+  "meta": 129,
+  "meta_total": 215,
+  "google": 132
+ },
+ {
+  "pkg": "com.nexon.overgeared",
+  "name": "템빨: 오버기어드",
+  "publisher": "NEXON Company",
+  "charts": {
+   "sales": 2
+  },
+  "rank_date": "2026-12-26",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "넥슨모바일"
+  ],
+  "tracked_at": "2026-12-26T00:12:09Z",
+  "days": 23,
+  "meta_live": 5,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 76,
+  "meta_total": 76,
+  "google": 0
+ },
+ {
+  "pkg": "com.roblox.client",
+  "name": "로블록스 (Roblox)",
+  "publisher": "Roblox Corporation",
+  "charts": {
+   "sales": 1
+  },
+  "rank_date": "2026-12-26",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "ROBLOX Corporation"
+  ],
+  "tracked_at": "2026-12-26T00:11:33Z",
+  "days": 2,
+  "meta_live": 0,
+  "google_live": 32,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 58
+ },
+ {
+  "pkg": "com.mocacorp.tile",
+  "name": "타일 킹 - 트리플 매치",
+  "publisher": "Moca",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2026-12-26",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-26T00:11:22Z",
+  "days": 5,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.noriworks.gm",
+  "name": "고스톱M : 데이터 필요없는 맞고 게임",
+  "publisher": "Noriworks",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-26",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Noriworks"
+  ],
+  "tracked_at": "2026-12-26T00:10:59Z",
+  "days": 10,
+  "meta_live": 8,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 8,
+  "meta_total": 8,
+  "google": 0
+ },
+ {
+  "pkg": "com.xykr.az",
+  "name": "천마: 복수자들",
+  "publisher": "Rays Network Limited",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-12-26",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "MMO월드",
+   "广州元游信息技术有限公司",
+   "나혼자 퇴마",
+   "천마: 복수자들"
+  ],
+  "tracked_at": "2026-12-26T00:09:53Z",
+  "days": 1,
+  "meta_live": 147,
+  "google_live": 49,
+  "meta_new7": 148,
+  "google_new7": 51,
+  "meta": 148,
+  "meta_total": 634,
+  "google": 56
+ },
+ {
+  "pkg": "find.tidy.house.sort.puzzle.game",
+  "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
+  "publisher": "Shycheese",
+  "charts": {
+   "popular": 2
+  },
+  "rank_date": "2026-12-26",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-26T00:09:41Z",
+  "days": 6,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.brownie.tamerland",
+  "name": "다크스토리 : 2D MMORPG",
+  "publisher": "YoonGiHyun",
+  "charts": {
+   "popular": 1
+  },
+  "rank_date": "2026-12-26",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-26T00:09:30Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.nexon.devcat.mm",
   "name": "마비노기 모바일",
   "publisher": "NEXON Company",
@@ -162,26 +402,6 @@
   "google": 0
  },
  {
-  "pkg": "com.brownie.tamerland",
-  "name": "다크스토리 : 2D MMORPG",
-  "publisher": "YoonGiHyun",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-25T00:20:37Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
   "pkg": "com.CircleGames.TidyRoom",
   "name": "방 정리하기!",
   "publisher": "Circle Games Teknoloji A.Ş.",
@@ -201,154 +421,6 @@
   "google_new7": 0,
   "meta": 0,
   "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.xykr.az",
-  "name": "천마: 복수자들",
-  "publisher": "Rays Network Limited",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "MMO월드",
-   "广州元游信息技术有限公司",
-   "나혼자 퇴마",
-   "천마: 복수자들"
-  ],
-  "tracked_at": "2026-12-25T00:16:01Z",
-  "days": 0,
-  "meta_live": 114,
-  "google_live": 41,
-  "meta_new7": 115,
-  "google_new7": 41,
-  "meta": 115,
-  "meta_total": 808,
-  "google": 44
- },
- {
-  "pkg": "com.com2us.es.android.google.kr.normal",
-  "name": "제우스: 오만의 신",
-  "publisher": "Com2uS",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-12-25",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주) 컴투스"
-  ],
-  "tracked_at": "2026-12-25T00:14:34Z",
-  "days": 43,
-  "meta_live": 0,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 136,
-  "meta_total": 0,
-  "google": 59
- },
- {
-  "pkg": "com.roblox.client",
-  "name": "로블록스 (Roblox)",
-  "publisher": "Roblox Corporation",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-25",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "ROBLOX Corporation"
-  ],
-  "tracked_at": "2026-12-25T00:14:18Z",
-  "days": 1,
-  "meta_live": 0,
-  "google_live": 32,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 58
- },
- {
-  "pkg": "com.gof.global",
-  "name": "WOS: 화이트아웃 서바이벌",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {
-   "sales": 3
-  },
-  "rank_date": "2026-12-25",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD.",
-   "Whiteout Survival"
-  ],
-  "tracked_at": "2026-12-25T00:12:49Z",
-  "days": 30,
-  "meta_live": 30,
-  "google_live": 27,
-  "meta_new7": 22,
-  "google_new7": 0,
-  "meta": 123,
-  "meta_total": 209,
-  "google": 131
- },
- {
-  "pkg": "com.kakaogames.dokkaebi",
-  "name": "도깨비의세계",
-  "publisher": "Kakao Games Corp.",
-  "charts": {
-   "sales": 2
-  },
-  "rank_date": "2026-12-25",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 카카오게임즈"
-  ],
-  "tracked_at": "2026-12-25T00:12:33Z",
-  "days": 47,
-  "meta_live": 0,
-  "google_live": 18,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 61
- },
- {
-  "pkg": "com.nexon.overgeared",
-  "name": "템빨: 오버기어드",
-  "publisher": "NEXON Company",
-  "charts": {
-   "sales": 1
-  },
-  "rank_date": "2026-12-25",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "넥슨모바일"
-  ],
-  "tracked_at": "2026-12-25T00:11:52Z",
-  "days": 22,
-  "meta_live": 8,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 76,
-  "meta_total": 76,
   "google": 0
  },
  {
@@ -389,74 +461,6 @@
   "aliases": [],
   "tracked_at": "2026-12-25T00:09:43Z",
   "days": 4,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.mocacorp.tile",
-  "name": "타일 킹 - 트리플 매치",
-  "publisher": "Moca",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-12-25",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-25T00:09:32Z",
-  "days": 4,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.noriworks.gm",
-  "name": "고스톱M : 데이터 필요없는 맞고 게임",
-  "publisher": "Noriworks",
-  "charts": {
-   "popular": 2
-  },
-  "rank_date": "2026-12-25",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Noriworks"
-  ],
-  "tracked_at": "2026-12-25T00:08:18Z",
-  "days": 9,
-  "meta_live": 8,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 8,
-  "meta_total": 8,
-  "google": 0
- },
- {
-  "pkg": "find.tidy.house.sort.puzzle.game",
-  "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
-  "publisher": "Shycheese",
-  "charts": {
-   "popular": 1
-  },
-  "rank_date": "2026-12-25",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-25T00:08:07Z",
-  "days": 5,
   "meta_live": 0,
   "google_live": 0,
   "meta_new7": 0,

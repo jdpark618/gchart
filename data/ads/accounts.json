@@ -1229,9 +1229,9 @@
   "matched_at": "2026-11-20T01:08:00Z",
   "google_log": {
    "meta": [
-    "로블록스 (Roblox):6",
-    "로블록스(Roblox):6",
-    "로블록스:50",
+    "로블록스 (Roblox):12",
+    "로블록스(Roblox):12",
+    "로블록스:57",
     "Roblox Corporation:19"
    ],
    "names": [
@@ -1245,7 +1245,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-18T00:16:05Z"
+  "rematched_at": "2026-12-26T00:11:33Z"
  },
  "com.dreamgames.royalmatch": {
   "meta_pages": [],
