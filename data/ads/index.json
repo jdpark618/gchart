@@ -16,12 +16,12 @@
   "tracked_at": "2026-12-27T00:15:41Z",
   "days": 0,
   "meta_live": 83,
-  "google_live": 0,
+  "google_live": 14,
   "meta_new7": 1,
   "google_new7": 0,
   "meta": 187,
   "meta_total": 405,
-  "google": 22
+  "google": 25
  },
  {
   "pkg": "com.project.idle.cd",
