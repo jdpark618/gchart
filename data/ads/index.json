@@ -1,5 +1,115 @@
 [
  {
+  "pkg": "com.percent.aos.cooptd",
+  "name": "협타디: 협동 타워 디펜스",
+  "publisher": "Supermagic",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Coop TD",
+   "Coop-TD",
+   "슈퍼매직 주식회사"
+  ],
+  "tracked_at": "2026-12-27T00:15:41Z",
+  "days": 0,
+  "meta_live": 83,
+  "google_live": 0,
+  "meta_new7": 1,
+  "google_new7": 0,
+  "meta": 187,
+  "meta_total": 405,
+  "google": 22
+ },
+ {
+  "pkg": "com.project.idle.cd",
+  "name": "Top Force: 탑 포스",
+  "publisher": "Century Games Innovation Pte. Ltd.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Top Force"
+  ],
+  "tracked_at": "2026-12-27T00:15:07Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 2,
+  "meta_total": 2,
+  "google": 0
+ },
+ {
+  "pkg": "com.netmarble.tskgb",
+  "name": "세븐나이츠 리버스",
+  "publisher": "Netmarble",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Seven Knights"
+  ],
+  "tracked_at": "2026-12-27T00:14:38Z",
+  "days": 0,
+  "meta_live": 10,
+  "google_live": 0,
+  "meta_new7": 10,
+  "google_new7": 0,
+  "meta": 10,
+  "meta_total": 10,
+  "google": 0
+ },
+ {
+  "pkg": "com.nebula.arrows",
+  "name": "GOGO! Blast",
+  "publisher": "Nebula  Studio",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-27T00:12:37Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 13,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.block.juggle",
+  "name": "블록 블라스트 (Block Blast)",
+  "publisher": "HungryStudio",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "ARETIS LIMITED"
+  ],
+  "tracked_at": "2026-12-27T00:12:05Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 9,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 22
+ },
+ {
   "pkg": "com.kakaogames.dokkaebi",
   "name": "도깨비의세계",
   "publisher": "Kakao Games Corp.",
@@ -1173,28 +1283,6 @@
   "google": 0
  },
  {
-  "pkg": "com.nebula.arrows",
-  "name": "GOGO! Blast",
-  "publisher": "Nebula  Studio",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "GOGO Blast"
-  ],
-  "tracked_at": "2026-12-20T00:11:49Z",
-  "days": 0,
-  "meta_live": 1,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 13,
-  "meta_total": 1,
-  "google": 0
- },
- {
   "pkg": "com.storytaco.pc14mclient",
   "name": "두근두근 경비 일기!",
   "publisher": "StoryTaco.Inc",
@@ -1559,30 +1647,6 @@
   "google": 13
  },
  {
-  "pkg": "com.percent.aos.cooptd",
-  "name": "협타디: 협동 타워 디펜스",
-  "publisher": "Supermagic",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Coop TD",
-   "Coop-TD",
-   "슈퍼매직 주식회사"
-  ],
-  "tracked_at": "2026-12-10T00:22:52Z",
-  "days": 0,
-  "meta_live": 80,
-  "google_live": 11,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 154,
-  "meta_total": 500,
-  "google": 22
- },
- {
   "pkg": "com.nexon.nsc.maplem",
   "name": "메이플스토리M",
   "publisher": "NEXON Company",
@@ -1668,28 +1732,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 10
- },
- {
-  "pkg": "com.block.juggle",
-  "name": "블록 블라스트 (Block Blast)",
-  "publisher": "HungryStudio",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "ARETIS LIMITED"
-  ],
-  "tracked_at": "2026-12-08T00:17:11Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 11,
-  "meta_new7": 0,
-  "google_new7": 3,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 22
  },
  {
   "pkg": "com.cscmobi.livestream.idle.clicker",

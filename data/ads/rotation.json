@@ -1,5 +1,4 @@
 {
- "day": "2026-12-27",
  "top5": {
   "com.brownie.tamerland": {
    "name": "다크스토리 : 2D MMORPG",
@@ -89,6 +88,49 @@
    "ranks": {
     "sales": 4
    },
+   "date": "2026-12-27",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-27",
+ "rotation": {
+  "com.block.juggle": {
+   "name": "블록 블라스트 (Block Blast)",
+   "pkg": "com.block.juggle",
+   "publisher": "HungryStudio",
+   "ranks": {},
+   "date": "2026-12-27",
+   "chart": "popular"
+  },
+  "com.nebula.arrows": {
+   "name": "GOGO! Blast",
+   "pkg": "com.nebula.arrows",
+   "publisher": "Nebula  Studio",
+   "ranks": {},
+   "date": "2026-12-27",
+   "chart": "popular"
+  },
+  "com.netmarble.tskgb": {
+   "name": "세븐나이츠 리버스",
+   "pkg": "com.netmarble.tskgb",
+   "publisher": "Netmarble",
+   "ranks": {},
+   "date": "2026-12-27",
+   "chart": "sales"
+  },
+  "com.project.idle.cd": {
+   "name": "Top Force: 탑 포스",
+   "pkg": "com.project.idle.cd",
+   "publisher": "Century Games Innovation Pte. Ltd.",
+   "ranks": {},
+   "date": "2026-12-27",
+   "chart": "sales"
+  },
+  "com.percent.aos.cooptd": {
+   "name": "협타디: 협동 타워 디펜스",
+   "pkg": "com.percent.aos.cooptd",
+   "publisher": "Supermagic",
+   "ranks": {},
    "date": "2026-12-27",
    "chart": "sales"
   }

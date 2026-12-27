@@ -1376,9 +1376,9 @@
   "google_log": {
    "meta": [
     "블록 블라스트 (Block Blast):0",
-    "블록 블라스트:0",
+    "블록 블라스트:1",
     "블록블라스트:0",
-    "HungryStudio:43192"
+    "HungryStudio:47769"
    ],
    "names": [
     "HungryStudio",
@@ -1393,7 +1393,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-08T00:17:11Z"
+  "rematched_at": "2026-12-27T00:12:05Z"
  },
  "com.netmarble.sol": {
   "meta_pages": [
@@ -4127,7 +4127,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-20T00:11:49Z"
+  "rematched_at": "2026-12-27T00:12:37Z"
  },
  "com.playstrom.keycap": {
   "meta_pages": [],
@@ -4815,5 +4815,57 @@
    "checked": []
   },
   "ver": 2
+ },
+ "com.netmarble.tskgb": {
+  "meta_pages": [
+   "501466860018446"
+  ],
+  "google": [],
+  "ios": "6479595079",
+  "meta_by": "검색어 '세븐나이츠 리버스' → 광고 링크의 iOS 앱 ID",
+  "matched_at": "2026-12-27T00:14:38Z",
+  "google_log": {
+   "meta": [
+    "세븐나이츠 리버스:10"
+   ],
+   "names": [
+    "Netmarble",
+    "넷마블",
+    "Netmarble Corporation",
+    "Seven Knights"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
+   "checked": []
+  }
+ },
+ "com.project.idle.cd": {
+  "meta_pages": [
+   "1061007320440319"
+  ],
+  "google": [],
+  "ios": "6761893238",
+  "meta_by": "검색어 'Top Force' → 광고 링크의 iOS 앱 ID",
+  "matched_at": "2026-12-27T00:15:07Z",
+  "google_log": {
+   "meta": [
+    "Top Force: 탑 포스:0",
+    "Top Force:50001"
+   ],
+   "names": [
+    "Century Games Innovation",
+    "Century Games Innovation Pte. Ltd.",
+    "Top Force"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
+   "previews": null,
+   "failed": null,
+   "checked": []
+  }
  }
 }
