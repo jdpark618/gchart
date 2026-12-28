@@ -1,5 +1,121 @@
 [
  {
+  "pkg": "com.garena.game.mho",
+  "name": "몬스터헌터 아웃랜더스",
+  "publisher": "Garena Online Private Limited",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2026-11-06",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Garena Online Private Limited",
+   "아이루"
+  ],
+  "tracked_at": "2026-12-28T00:14:38Z",
+  "days": 1,
+  "meta_live": 48,
+  "google_live": 3,
+  "meta_new7": 48,
+  "google_new7": 3,
+  "meta": 128,
+  "meta_total": 64,
+  "google": 48
+ },
+ {
+  "pkg": "com.nhnent.Qpoker",
+  "name": "한게임 포커",
+  "publisher": "NHN Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-28T00:13:21Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.elementagames.silverpalace.google",
+  "name": "실버 팰리스",
+  "publisher": "Elementa Games",
+  "charts": {
+   "sales": 3
+  },
+  "rank_date": "2026-12-21",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "上海乐元素世界科技有限公司",
+   "메이드 협회"
+  ],
+  "tracked_at": "2026-12-28T00:12:49Z",
+  "days": 6,
+  "meta_live": 30,
+  "google_live": 6,
+  "meta_new7": 0,
+  "google_new7": 1,
+  "meta": 64,
+  "meta_total": 67,
+  "google": 20
+ },
+ {
+  "pkg": "com.nexon.fmk",
+  "name": "FC 모바일",
+  "publisher": "NEXON Company",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Nexon Korea"
+  ],
+  "tracked_at": "2026-12-28T00:11:45Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 22,
+  "meta_total": 0,
+  "google": 6
+ },
+ {
+  "pkg": "com.kakaogames.odin",
+  "name": "오딘: 발할라 라이징",
+  "publisher": "Kakao Games Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Kakao Games Co.",
+   "오딘:발할라 라이징"
+  ],
+  "tracked_at": "2026-12-28T00:11:18Z",
+  "days": 0,
+  "meta_live": 5,
+  "google_live": 14,
+  "meta_new7": 0,
+  "google_new7": 2,
+  "meta": 5,
+  "meta_total": 5,
+  "google": 26
+ },
+ {
   "pkg": "com.com2us.es.android.google.kr.normal",
   "name": "제우스: 오만의 신",
   "publisher": "Com2uS",
@@ -1126,96 +1242,6 @@
   "google": 13
  },
  {
-  "pkg": "com.nexon.fmk",
-  "name": "FC 모바일",
-  "publisher": "NEXON Company",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Nexon Korea"
-  ],
-  "tracked_at": "2026-12-21T00:14:16Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 22,
-  "meta_total": 0,
-  "google": 6
- },
- {
-  "pkg": "com.nhnent.Qpoker",
-  "name": "한게임 포커",
-  "publisher": "NHN Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-21T00:14:05Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.kakaogames.odin",
-  "name": "오딘: 발할라 라이징",
-  "publisher": "Kakao Games Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Kakao Games Co."
-  ],
-  "tracked_at": "2026-12-21T00:13:43Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 13,
-  "meta_new7": 0,
-  "google_new7": 4,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 23
- },
- {
-  "pkg": "com.elementagames.silverpalace.google",
-  "name": "실버 팰리스",
-  "publisher": "Elementa Games",
-  "charts": {
-   "sales": 3
-  },
-  "rank_date": "2026-12-21",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "上海乐元素世界科技有限公司",
-   "메이드 협회"
-  ],
-  "tracked_at": "2026-12-21T00:10:49Z",
-  "days": 6,
-  "meta_live": 33,
-  "google_live": 6,
-  "meta_new7": 0,
-  "google_new7": 3,
-  "meta": 57,
-  "meta_total": 138,
-  "google": 18
- },
- {
   "pkg": "com.playworks.aos.darkedenr",
   "name": "다크에덴R",
   "publisher": "Playworks. Corporation",
@@ -2191,31 +2217,6 @@
   "meta": 37,
   "meta_total": 58,
   "google": 6
- },
- {
-  "pkg": "com.garena.game.mho",
-  "name": "몬스터헌터 아웃랜더스",
-  "publisher": "Garena Online Private Limited",
-  "charts": {
-   "popular": 5
-  },
-  "rank_date": "2026-11-06",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Garena Online Private Limited",
-   "아이루"
-  ],
-  "tracked_at": "2026-11-28T00:18:16Z",
-  "days": 1,
-  "meta_live": 42,
-  "google_live": 11,
-  "meta_new7": 42,
-  "google_new7": 8,
-  "meta": 80,
-  "meta_total": 54,
-  "google": 45
  },
  {
   "pkg": "com.yg.sf.minigames",

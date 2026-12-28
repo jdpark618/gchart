@@ -1,5 +1,4 @@
 {
- "day": "2026-12-28",
  "top5": {
   "com.brownie.tamerland": {
    "name": "다크스토리 : 2D MMORPG",
@@ -98,6 +97,49 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2026-12-28",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-28",
+ "rotation": {
+  "com.kakaogames.odin": {
+   "name": "오딘: 발할라 라이징",
+   "pkg": "com.kakaogames.odin",
+   "publisher": "Kakao Games Corp.",
+   "ranks": {},
+   "date": "2026-12-28",
+   "chart": "sales"
+  },
+  "com.nexon.fmk": {
+   "name": "FC 모바일",
+   "pkg": "com.nexon.fmk",
+   "publisher": "NEXON Company",
+   "ranks": {},
+   "date": "2026-12-28",
+   "chart": "sales"
+  },
+  "com.elementagames.silverpalace.google": {
+   "name": "실버 팰리스",
+   "pkg": "com.elementagames.silverpalace.google",
+   "publisher": "Elementa Games",
+   "ranks": {},
+   "date": "2026-12-28",
+   "chart": "sales"
+  },
+  "com.nhnent.Qpoker": {
+   "name": "한게임 포커",
+   "pkg": "com.nhnent.Qpoker",
+   "publisher": "NHN Corp.",
+   "ranks": {},
+   "date": "2026-12-28",
+   "chart": "sales"
+  },
+  "com.garena.game.mho": {
+   "name": "몬스터헌터 아웃랜더스",
+   "pkg": "com.garena.game.mho",
+   "publisher": "Garena Online Private Limited",
+   "ranks": {},
    "date": "2026-12-28",
    "chart": "sales"
   }
