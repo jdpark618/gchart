@@ -1,33 +1,43 @@
-"""게임 뉴스 수집 (11/20): 루리웹 플랫폼별 뉴스 섹션 → data/news/YYYY-MM.json (대시보드 '게임 뉴스' 메뉴가 읽음)
-분류는 루리웹 편집부가 나눈 섹션을 그대로 씀 (모바일 531 · PC/온라인 529 · 비디오게임 523). 키워드로 분류하지 않음.
-- 섹션마다 목록 앞 PAGES 쪽만 읽음 (한 쪽 15건). 같은 기사가 여러 섹션에 있으면 기사 번호로 하나로 묶고 플랫폼을 더함
-- 목록 제목이 '...' 로 잘린 새 기사만 기사 쪽을 한 번 열어 전체 제목(og:title)을 받음
-- 본문은 저장하지 않음: 번호 · 제목 · 목록 요약 · 시각 · 플랫폼 · 썸네일
+"""게임 뉴스 수집: 게임메카 플랫폼별 뉴스 목록 → data/news/YYYY-MM.json (대시보드 '게임 뉴스' 메뉴가 읽음)
+12/28: 루리웹(11/20~12/24)이 GitHub 같은 대형 클라우드 서버의 접속을 막아 게임메카로 바꿈. 예전 루리웹 기사는 그대로 둠 (새 기사에는 s:'gm')
+분류는 게임메카 편집부가 나눈 목록을 그대로 씀 (모바일 M · 온라인 O + PC P · 비디오 V). 키워드로 분류하지 않음.
+- 목록은 한 쪽 15건. 이미 받은 기사가 나올 때까지 다음 쪽을 읽음 → 몇 번 실패해도 다음 실행이 빈 곳을 채움 (분류마다 최대 MAX_PAGES 쪽)
+- robots.txt 의 Crawl-delay 30초를 지킴 (요청 사이 30초)
+- 같은 기사가 여러 목록에 있으면 기사 번호로 하나로 묶고 플랫폼을 더함
+- 본문은 저장하지 않음: 번호 · 제목 · 목록 요약 앞부분 · 시각 · 플랫폼 · 썸네일 주소
 - 바뀐 달 파일만 다시 씀 → 워크플로는 바뀐 경우에만 커밋"""
 import html, json, os, re, sys, time, urllib.request
 from datetime import datetime, timedelta, timezone
 
-SECTIONS = [('m', 531), ('pc', 529), ('cs', 523)]   # 모바일 · PC/온라인 · 비디오게임(콘솔)
-PAGES = int(os.environ.get('NEWS_PAGES', '2'))
-BASE = 'https://bbs.ruliweb.com'
+SECTIONS = [('m', 'M'), ('pc', 'O'), ('pc', 'P'), ('cs', 'V')]   # 모바일 · 온라인 · PC · 비디오(콘솔)
+MAX_PAGES = int(os.environ.get('NEWS_PAGES', '6'))
+DELAY = 30             # 초, robots.txt Crawl-delay
+SINCE = '2026-12-24 09:38'   # 루리웹 마지막 기사 다음부터
+DESC = 90              # 요약은 앞부분만
+BASE = 'https://www.gamemeca.com'
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36'
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIR = os.path.join(ROOT, 'data', 'news')
 KST = timezone(timedelta(hours=9))
+last = 0.0
 
 
 def get(url):
-    for i in range(3):
+    global last
+    for i in range(2):
+        time.sleep(max(0, last + DELAY - time.time()))
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'ko'}), timeout=20) as r:
                 return r.read().decode('utf-8', 'replace')
         except Exception as e:
-            err = e; time.sleep(3 * (i + 1))
+            err = e
+        finally:
+            last = time.time()
     raise err
 
 
 class SiteDown(Exception):
-    """첫 요청부터 접속이 안 됨 (11/27: GitHub 서버 → 루리웹 시간 초과가 가끔 남). run() 이 잠시 뒤 한 번 더 시도"""
+    """첫 요청부터 접속이 안 됨. run() 이 잠시 뒤 한 번 더 시도"""
 
 
 def txt(s):
@@ -35,99 +45,90 @@ def txt(s):
 
 
 def parse_list(h, sec):
-    """center_list 의 기사들: 번호 · 썸네일 · 제목(잘릴 수 있음) · 요약 · 시각"""
-    i = h.find('class="center_list"')
+    """list_news 의 기사들: 번호 · 썸네일 · 제목 · 요약 · 시각 (광고 칸은 건너뜀)"""
+    i = h.find('class="list_news"')
     if i < 0:
         return []
-    h = h[i:h.find('paging_wrapper', i)]
     out = []
-    for blk in re.split(r'<div id="news_', h)[1:]:
-        m = re.match(r'(\d+)"', blk)
-        t = re.search(r'<strong class="title">(.*?)</strong>', blk, re.S)
-        tm = re.search(r'create_time">\s*(\d{4})\.(\d\d)\.(\d\d) \((\d\d:\d\d)', blk)
-        if not (m and t and tm):
+    for blk in re.split(r'<li[ >]', h[i:h.find('</ul>', i)])[1:]:
+        t = re.search(r'class="tit_thumb">\s*<a href="[^"]*gid=(\d+)[^"]*">(.*?)</a>', blk, re.S)
+        tm = re.search(r'day_news">\s*(\d{4})\.(\d\d)\.(\d\d) (\d\d:\d\d)', blk)
+        if not (t and tm):
             continue
-        th = re.search(r"url\((//img\.ruliweb\.com/[^)]+)\)", blk)
-        d = re.search(r'<span class="desc">(.*?)</span>', blk, re.S)
-        out.append({'id': int(m.group(1)), 't': txt(t.group(1)), 'd': txt(d.group(1)) if d else '',
-                    'ts': f'{tm.group(1)}-{tm.group(2)}-{tm.group(3)} {tm.group(4)}', 'p': [sec],
-                    'th': ('https:' + th.group(1)) if th else ''})
+        th = re.search(r'<img src="(https://cdn\.gamemeca\.com/[^"]+)"', blk)
+        d = re.search(r'class="desc_thumb">(.*?)</div>', blk, re.S)
+        d = txt(d.group(1)) if d else ''
+        out.append({'id': int(t.group(1)), 's': 'gm', 't': txt(t.group(2)), 'd': d[:DESC].rstrip() + '...' if len(d) > DESC else d,
+                    'ts': f'{tm.group(1)}-{tm.group(2)}-{tm.group(3)} {tm.group(4)}', 'p': [sec], 'th': th.group(1) if th else ''})
     return out
 
 
-def full_title(aid):
-    h = get(f'{BASE}/news/read/{aid}')
-    m = re.search(r'<meta property="og:title" content="([^"]*)"', h)
-    return html.unescape(m.group(1)).strip() if m else ''
+def stored(now):
+    """이미 받은 게임메카 기사 번호 (이번 달 · 지난달)"""
+    ids = set()
+    for ym in {now.strftime('%Y-%m'), (now.replace(day=1) - timedelta(days=1)).strftime('%Y-%m')}:
+        p = os.path.join(DIR, f'{ym}.json')
+        if os.path.exists(p):
+            ids |= {x['id'] for x in json.load(open(p, encoding='utf-8'))['items'] if x.get('s') == 'gm'}
+    return ids
 
 
 def main():
     os.makedirs(DIR, exist_ok=True)
-    got, fails, secn, added = {}, [], {}, {'m': 0, 'pc': 0, 'cs': 0}
-    for sec, no in SECTIONS:
-        n, err = 0, False
-        for pg in range(1, PAGES + 1):
+    got, fails, secn, added = {}, [], {'m': 0, 'pc': 0, 'cs': 0}, {'m': 0, 'pc': 0, 'cs': 0}
+    have, reached = stored(datetime.now(KST)), False
+    order = ['m', 'pc', 'cs'].index
+    for sec, ca in SECTIONS:
+        sec_items, ok = [], True   # 도중에 실패한 목록은 버림 → 다음 실행이 처음부터 다시 읽어 빈 곳이 남지 않음
+        for pg in range(1, MAX_PAGES + 1):
             try:
-                items = parse_list(get(f'{BASE}/news/{no}' + (f'?page={pg}' if pg > 1 else '')), sec)
+                items = parse_list(get(f'{BASE}/news.php?ca={ca}' + (f'&p={pg}' if pg > 1 else '')), sec)
             except Exception as e:
-                if not got:   # 아직 아무것도 못 받음 = 사이트 접속 자체가 안 됨 → 나머지 섹션도 기다리지 않고 바로 중단
-                    raise SiteDown(f'{sec}:{pg} {e}')
-                fails.append(f'{sec}:{pg} 접속 실패 ({e})'); err = True; break
-            for it in items:
-                if it['id'] in got:
-                    got[it['id']]['p'] = sorted(set(got[it['id']]['p'] + [sec]), key=['m', 'pc', 'cs'].index)
-                else:
-                    got[it['id']] = it
-            n += len(items); time.sleep(1.5)
-        print(f'{sec}: {n}건'); secn[sec] = n
-        if n == 0 and not err:   # 받긴 했는데 0건일 때만 화면 구조를 의심
-            fails.append(f'{sec}: 0건 (화면 구조 바뀜?)')
+                if not reached:   # 아직 아무것도 못 받음 = 사이트 접속 자체가 안 됨 → 나머지 목록도 기다리지 않고 바로 중단
+                    raise SiteDown(f'{ca}:{pg} {e}')
+                fails.append(f'{ca}:{pg} 접속 실패 ({e})'); ok = False; break
+            reached = True
+            if not items:   # 받긴 했는데 0건 = 화면 구조를 의심
+                fails.append(f'{ca}:{pg} 0건 (화면 구조 바뀜?)'); ok = False; break
+            sec_items += items
+            if items[-1]['id'] in have or items[-1]['ts'] < SINCE:   # 이 쪽 끝이 이미 받은 기사 = 빈 곳 없음
+                break
+        print(f'{ca}: {len(sec_items)}건'); secn[sec] += len(sec_items)
+        for it in sec_items if ok else []:
+            if it['ts'] < SINCE:
+                continue
+            if it['id'] in got:
+                got[it['id']]['p'] = sorted(set(got[it['id']]['p'] + [sec]), key=order)
+            else:
+                got[it['id']] = it
     # 달 파일에 합치기
     months = {}
     for it in got.values():
         months.setdefault(it['ts'][:7], []).append(it)
-    fetched = 0
     for ym, items in months.items():
         path = os.path.join(DIR, f'{ym}.json')
         old = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {'items': []}
         cur = {x['id']: x for x in old['items']}
-        before = json.dumps(old, ensure_ascii=False, sort_keys=True)
+        before = json.dumps(old['items'], ensure_ascii=False, sort_keys=True)
         for it in items:
             o = cur.get(it['id'])
-            if not o:
+            if o:   # 이미 있는 기사: 플랫폼만 더함
+                o['p'] = sorted(set(o['p'] + it['p']), key=order)
+            else:
+                cur[it['id']] = it
                 for p in it['p']: added[p] += 1
-            if o:   # 이미 있는 기사: 플랫폼만 더함 (전체 제목은 유지) · 지난번에 한도로 못 채운 잘린 제목은 이번에 채움
-                o['p'] = sorted(set(o['p'] + it['p']), key=['m', 'pc', 'cs'].index)
-                it = o
-                if not (it['t'].endswith('...') and fetched < 60):
-                    continue
-            if it['t'].endswith('...') and fetched < 60:
-                try:
-                    ft = full_title(it['id']); fetched += 1; time.sleep(1)
-                    if ft: it['t'] = ft
-                except Exception as e:
-                    print('제목 실패', it['id'], e)
-            cur[it['id']] = it
-        new = {'items': sorted(cur.values(), key=lambda x: (x['ts'], x['id']), reverse=True)}
+        new = sorted(cur.values(), key=lambda x: (x['ts'], x['id']), reverse=True)
         if json.dumps(new, ensure_ascii=False, sort_keys=True) != before:
-            new['updated'] = datetime.now(KST).strftime('%Y-%m-%dT%H:%M')
-            json.dump(new, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-            print(f'{ym}: {len(new["items"])}건 저장')
+            json.dump({'items': new, 'updated': datetime.now(KST).strftime('%Y-%m-%dT%H:%M')}, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+            print(f'{ym}: {len(new)}건 저장')
     # 달 목록 (사이트가 어떤 달 파일이 있는지 앎)
     idx = sorted(f[:7] for f in os.listdir(DIR) if re.match(r'\d{4}-\d\d\.json$', f))
     ip = os.path.join(DIR, 'index.json')
     if not os.path.exists(ip) or json.load(open(ip, encoding='utf-8')).get('months') != idx:
         json.dump({'months': idx}, open(ip, 'w', encoding='utf-8'))
-    print(f'제목 보충 {fetched}건')
     if fails:
         print('실패:', '; '.join(fails))
-    return fails, secn, added, fetched
-
-
-def redo_msgs():
-    """12/18: 루리웹이 응답하지 않는 서버(AWS)면 워크플로가 새 실행을 요청함 → 몇 번째 서버인지 · 서버 지역"""
-    n, rg = int(os.environ.get('NEWS_REDO') or 0), os.environ.get('NEWS_REGION', '')
-    return [['r', f'접속 안 되는 서버 → 다른 서버로 다시 실행 {n}회' + (f' · {rg}' if rg else '')]] if n else []
+    return fails, secn, added
 
 
 def run():
@@ -137,11 +138,11 @@ def run():
     retried = ''
     for attempt in (1, 2):
         try:
-            fails, secn, added, fetched = main(); break
+            fails, secn, added = main(); break
         except SiteDown as e:
             if attempt == 1:
-                retried = str(e); print('루리웹 접속 실패 → 2분 30초 뒤 다시 시도:', e); time.sleep(150); continue
-            runlog.add('news', '3시간마다', start, False, [['x', f'루리웹 접속 실패 (2번 시도): {str(e)[:100]}']] + redo_msgs()); sys.exit(1)
+                retried = str(e); print('게임메카 접속 실패 → 2분 30초 뒤 다시 시도:', e); time.sleep(150); continue
+            runlog.add('news', '3시간마다', start, False, [['x', f'게임메카 접속 실패 (2번 시도): {str(e)[:100]}']]); sys.exit(1)
         except Exception as e:
             runlog.add('news', '3시간마다', start, False, [['x', f'수집 중단: {str(e)[:120]}']]); raise
     nm = {'m': '모바일', 'pc': 'PC', 'cs': '콘솔'}
@@ -150,8 +151,7 @@ def run():
     msgs += [['x', f] for f in fails]
     if retried:
         msgs.append(['m', '첫 접속 실패 → 다시 시도해 성공'])
-    msgs += redo_msgs()
-    msgs.append(['m', '목록 ' + ' · '.join(f'{nm[k]} {secn.get(k, 0)}' for k in nm) + (f' · 제목 보충 {fetched}' if fetched else '')])
+    msgs.append(['m', '목록 ' + ' · '.join(f'{nm[k]} {secn.get(k, 0)}' for k in nm)])
     runlog.add('news', '3시간마다', start, not fails, msgs)
     if fails: sys.exit(1)
 
