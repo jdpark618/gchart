@@ -1,5 +1,111 @@
 [
  {
+  "pkg": "com.fatmerge.global",
+  "name": "테이스티 트레블: 합성 게임",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD."
+  ],
+  "tracked_at": "2026-12-29T00:15:26Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 60
+ },
+ {
+  "pkg": "com.phs.global",
+  "name": "라스트 어사일럼: 페스트",
+  "publisher": "37GAMES GLOBAL",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-29T00:15:15Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.miHoYo.GenshinImpact",
+  "name": "원신",
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "charts": {
+   "sales": 2
+  },
+  "rank_date": "2026-12-22",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "COGNOSPHERE PTE. LTD."
+  ],
+  "tracked_at": "2026-12-29T00:14:43Z",
+  "days": 5,
+  "meta_live": 0,
+  "google_live": 57,
+  "meta_new7": 0,
+  "google_new7": 4,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 164
+ },
+ {
+  "pkg": "com.goods.sorting.games.triple.match3d.puzzle",
+  "name": "물건 매칭 정리 퍼즐 게임: Goods Sort 3D",
+  "publisher": "Joymaster Puzzle Game Studio",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-29T00:13:42Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.zroute.global",
+  "name": "Z 루트: 리뎀션",
+  "publisher": "37GAMES GLOBAL",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-29T00:13:04Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.com2us.es.android.google.kr.normal",
   "name": "제우스: 오만의 신",
   "publisher": "Com2uS",
@@ -1128,72 +1234,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.phs.global",
-  "name": "라스트 어사일럼: 페스트",
-  "publisher": "37GAMES GLOBAL",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-22T00:32:10Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.fatmerge.global",
-  "name": "테이스티 트레블: 합성 게임",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD."
-  ],
-  "tracked_at": "2026-12-22T00:31:27Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 40,
-  "meta_new7": 0,
-  "google_new7": 3,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 60
- },
- {
-  "pkg": "com.miHoYo.GenshinImpact",
-  "name": "원신",
-  "publisher": "COGNOSPHERE PTE. LTD.",
-  "charts": {
-   "sales": 2
-  },
-  "rank_date": "2026-12-22",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "COGNOSPHERE PTE. LTD."
-  ],
-  "tracked_at": "2026-12-22T00:25:43Z",
-  "days": 5,
-  "meta_live": 0,
-  "google_live": 122,
-  "meta_new7": 0,
-  "google_new7": 38,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 154
  },
  {
   "pkg": "com.goldflowgames.wuxiaggl",

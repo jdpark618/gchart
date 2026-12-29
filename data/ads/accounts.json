@@ -4350,79 +4350,14 @@
     "COGNOSPHERE",
     "COGNOSPHERE PTE. LTD."
    ],
-   "domains": [
-    "hoyoverse.com"
-   ],
-   "candidates": 11,
-   "previews": 80,
-   "failed": 0,
-   "checked": [
-    {
-     "name": "COGNOSPHERE PTE. LTD",
-     "region": "SG",
-     "from": "이름 'COGNOSPHERE'",
-     "recent": 1,
-     "previews": 0,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "COGNOSPHERE PTE. LTD.",
-     "region": "SG",
-     "from": "이름 'COGNOSPHERE'",
-     "recent": 1500,
-     "previews": 9,
-     "failed": 0,
-     "hit": true
-    },
-    {
-     "name": "COGNOSPHERE PTE. LTD.",
-     "region": "SG",
-     "from": "이름 'COGNOSPHERE'",
-     "recent": 44,
-     "previews": 44,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "COGNOSPHERE PTE. LTD.",
-     "region": "SG",
-     "from": "이름 'COGNOSPHERE'",
-     "recent": 25,
-     "previews": 25,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "COGNOSPHERE PTE. LTD.",
-     "region": "SG",
-     "from": "이름 'COGNOSPHERE'",
-     "recent": 2,
-     "previews": 0,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "WEI SUN",
-     "region": "",
-     "from": "도메인 'hoyoverse.com'",
-     "recent": 1,
-     "previews": 1,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "Ampverse Digital Co.,Ltd",
-     "region": "",
-     "from": "도메인 'hoyoverse.com'",
-     "recent": 1,
-     "previews": 1,
-     "failed": 0,
-     "hit": false
-    }
-   ]
+   "domains": [],
+   "candidates": 0,
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-29T00:14:43Z"
  },
  "com.storytaco.pc14mclient": {
   "meta_pages": [],
@@ -4853,5 +4788,84 @@
    "failed": null,
    "checked": []
   }
+ },
+ "com.zroute.global": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "6762268182",
+  "meta_by": "",
+  "matched_at": "2026-12-29T00:13:04Z",
+  "google_log": {
+   "meta": [
+    "Z 루트: 리뎀션:0",
+    "Z 루트:5",
+    "Z루트:5",
+    "리뎀션:1",
+    "Z 루트 리뎀션:0",
+    "Z루트리뎀션:0",
+    "37GAMES GLOBAL:3254"
+   ],
+   "names": [
+    "37GAMES GLOBAL",
+    "Wiseness Network Online International",
+    "Wiseness Network Online International Ltd",
+    "BUILDING-BLOCKS NETWORK TECHNOLOGY CO",
+    "BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
+ },
+ "com.goods.sorting.games.triple.match3d.puzzle": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2026-12-29T00:13:42Z",
+  "google_log": {
+   "meta": [
+    "물건 매칭 정리 퍼즐 게임: Goods Sort 3D:0",
+    "물건 매칭 정리 퍼즐 게임:0",
+    "물건매칭정리퍼즐게임:0",
+    "Goods Sort 3D:1121",
+    "GoodsSort3D:838",
+    "물건 매칭 정리 퍼즐 게임 Goods Sort 3D:0",
+    "Joymaster Puzzle Game Studio:0"
+   ],
+   "names": [
+    "Joymaster Puzzle Game Studio",
+    "Mavericks Link",
+    "Mavericks Link Limited"
+   ],
+   "domains": [],
+   "candidates": 2,
+   "previews": 293,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "MAVERICKS LINK LIMITED",
+     "region": "HK",
+     "from": "이름 'Mavericks Link'",
+     "recent": 219,
+     "previews": 218,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "MAVERICKS LINK LIMITED",
+     "region": "HK",
+     "from": "이름 'Mavericks Link'",
+     "recent": 99,
+     "previews": 75,
+     "failed": 0,
+     "hit": false
+    }
+   ]
+  },
+  "ver": 2
  }
 }
