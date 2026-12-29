@@ -3936,25 +3936,23 @@
   "ver": 2
  },
  "find.tidy.house.sort.puzzle.game": {
-  "meta_pages": [],
+  "meta_pages": [
+   "1555906957600715"
+  ],
   "google": [],
   "ios": "",
-  "meta_by": "",
+  "meta_by": "검색어 'Tidy House' → 광고 링크의 Play 패키지",
   "matched_at": "2026-12-10T00:19:52Z",
   "google_log": {
    "meta": [
     "Tidy House: 숨은그림찾기와 정리 퍼즐:0",
-    "Tidy House:50001",
-    "TidyHouse:50001",
-    "숨은그림찾기와 정리 퍼즐:0",
-    "숨은그림찾기와정리퍼즐:0",
-    "Tidy House 숨은그림찾기와 정리 퍼즐:0",
-    "Shycheese:0"
+    "Tidy House:50001"
    ],
    "names": [
     "Shycheese",
     "SUPLIFE",
-    "SUPLIFE PTE. LTD."
+    "SUPLIFE PTE. LTD.",
+    "Tidy House: Clean Room Sort"
    ],
    "domains": [],
    "candidates": 0,
@@ -3963,7 +3961,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-21T00:08:16Z"
+  "rematched_at": "2026-12-29T00:05:07Z"
  },
  "com.cookapps.roaddefense": {
   "meta_pages": [],
