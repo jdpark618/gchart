@@ -175,12 +175,12 @@
   "tracked_at": "2026-12-30T00:18:14Z",
   "days": 7,
   "meta_live": 0,
-  "google_live": 0,
+  "google_live": 17,
   "meta_new7": 0,
   "google_new7": 0,
   "meta": 0,
   "meta_total": 0,
-  "google": 30
+  "google": 34
  },
  {
   "pkg": "com.gof.global",
