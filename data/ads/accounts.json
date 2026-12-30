@@ -837,13 +837,12 @@
    ],
    "domains": [],
    "candidates": 0,
-   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
-   "previews": null,
-   "failed": null,
+   "previews": 0,
+   "failed": 0,
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-09T00:23:55Z"
+  "rematched_at": "2026-12-30T00:22:40Z"
  },
  "com.noriworks.gm": {
   "meta_pages": [
@@ -2951,12 +2950,7 @@
   "meta_by": "",
   "matched_at": "2026-11-29T00:18:42Z",
   "google_log": {
-   "meta": [
-    "로테이트 링스 (Rotate Rings):0",
-    "로테이트 링스:0",
-    "로테이트링스:0",
-    "Nebula  Studio:369"
-   ],
+   "meta": [],
    "names": [
     "Nebula Studio",
     "HURELAX",
@@ -2969,7 +2963,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-17T00:08:16Z"
+  "rematched_at": "2026-12-30T00:20:48Z"
  },
  "com.epidgames.trickcalrevive": {
   "meta_pages": [],
@@ -3352,12 +3346,10 @@
   "matched_at": "2026-12-04T00:16:54Z",
   "google_log": {
    "meta": [
-    "명조:워더링 웨이브:0",
-    "명조:45",
-    "워더링 웨이브:0",
-    "워더링웨이브:0",
-    "명조 워더링 웨이브:0",
-    "명조워더링웨이브:0",
+    "명조:워더링 웨이브 · 영원을 밝힐 불씨:0",
+    "명조:52",
+    "워더링 웨이브 · 영원을 밝힐 불씨:0",
+    "명조 워더링 웨이브 · 영원을 밝힐 불씨:0",
     "HK KURO GAMES LIMITED:0"
    ],
    "names": [
@@ -3365,25 +3357,14 @@
     "HK KURO GAMES LIMITED",
     "KURO GAMES"
    ],
-   "domains": [
-    "kurogames.com"
-   ],
-   "candidates": 2,
-   "previews": 7,
-   "failed": 0,
-   "checked": [
-    {
-     "name": "广州库洛科技有限公司",
-     "region": "",
-     "from": "도메인 'kurogames.com'",
-     "recent": 41,
-     "previews": 7,
-     "failed": 0,
-     "hit": true
-    }
-   ]
+   "domains": [],
+   "candidates": 0,
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-30T00:24:59Z"
  },
  "com.riotgames.league.teamfighttactics": {
   "meta_pages": [

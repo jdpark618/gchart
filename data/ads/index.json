@@ -1,5 +1,163 @@
 [
  {
+  "pkg": "com.fun.lastwar.gp",
+  "name": "라스트 워: 서바이벌",
+  "publisher": "FUNFLY PTE. LTD.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-30T00:25:30Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.kurogame.wutheringwaves.global",
+  "name": "명조:워더링 웨이브 · 영원을 밝힐 불씨",
+  "publisher": "HK KURO GAMES LIMITED",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "广州库洛科技有限公司"
+  ],
+  "tracked_at": "2026-12-30T00:24:59Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 5,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 22
+ },
+ {
+  "pkg": "com.lycq.kr.and",
+  "name": "미르의 전설2: 레볼루션",
+  "publisher": "Xsoga Game",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-11-25",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "미르의 전설2: 레볼루션M",
+   "미르의전설2‑게임채널",
+   "미르의전설2‑공식게임"
+  ],
+  "tracked_at": "2026-12-30T00:22:40Z",
+  "days": 8,
+  "meta_live": 102,
+  "google_live": 0,
+  "meta_new7": 96,
+  "google_new7": 0,
+  "meta": 958,
+  "meta_total": 134,
+  "google": 0
+ },
+ {
+  "pkg": "com.ncsoft.lineagem19",
+  "name": "리니지M",
+  "publisher": "NC Corporation",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-16",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 엔씨"
+  ],
+  "tracked_at": "2026-12-30T00:21:45Z",
+  "days": 22,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 19,
+  "meta_total": 0,
+  "google": 73
+ },
+ {
+  "pkg": "com.nebula.rotaterings",
+  "name": "로테이트 링스 (Rotate Rings)",
+  "publisher": "Nebula  Studio",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2026-12-23",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-30T00:20:48Z",
+  "days": 12,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.dreamgames.royalkingdom",
+  "name": "로얄 킹덤 (Royal Kingdom)",
+  "publisher": "Dream Games, Ltd.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "Dream Games Publishing Ltd"
+  ],
+  "tracked_at": "2026-12-30T00:20:32Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 19,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 30
+ },
+ {
+  "pkg": "com.grandgames.magicsort",
+  "name": "매직 정렬!  (Magic Sort !)",
+  "publisher": "Grand Games A.Ş.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2026-12-30T00:20:21Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.mergegames.gossipharbor",
   "name": "가십하버: 합성 & 스토리 게임",
   "publisher": "Microfun Limited",
@@ -1124,144 +1282,6 @@
   "google": 151
  },
  {
-  "pkg": "com.kurogame.wutheringwaves.global",
-  "name": "명조:워더링 웨이브 · 영원을 밝힐 불씨",
-  "publisher": "HK KURO GAMES LIMITED",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "广州库洛科技有限公司"
-  ],
-  "tracked_at": "2026-12-23T00:26:09Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 2,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 19
- },
- {
-  "pkg": "com.lycq.kr.and",
-  "name": "미르의 전설2: 레볼루션",
-  "publisher": "Xsoga Game",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-11-25",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "미르의 전설2: 레볼루션M",
-   "미르의전설2‑게임채널",
-   "미르의전설2‑공식게임"
-  ],
-  "tracked_at": "2026-12-23T00:25:05Z",
-  "days": 8,
-  "meta_live": 91,
-  "google_live": 0,
-  "meta_new7": 91,
-  "google_new7": 0,
-  "meta": 858,
-  "meta_total": 268,
-  "google": 0
- },
- {
-  "pkg": "com.ncsoft.lineagem19",
-  "name": "리니지M",
-  "publisher": "NC Corporation",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-16",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 엔씨"
-  ],
-  "tracked_at": "2026-12-23T00:23:43Z",
-  "days": 22,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 19,
-  "meta_total": 0,
-  "google": 73
- },
- {
-  "pkg": "com.dreamgames.royalkingdom",
-  "name": "로얄 킹덤 (Royal Kingdom)",
-  "publisher": "Dream Games, Ltd.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "Dream Games Publishing Ltd"
-  ],
-  "tracked_at": "2026-12-23T00:22:45Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 18,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 27
- },
- {
-  "pkg": "com.grandgames.magicsort",
-  "name": "매직 정렬!  (Magic Sort !)",
-  "publisher": "Grand Games A.Ş.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-23T00:21:34Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.nebula.rotaterings",
-  "name": "로테이트 링스 (Rotate Rings)",
-  "publisher": "Nebula  Studio",
-  "charts": {
-   "popular": 3
-  },
-  "rank_date": "2026-12-23",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-23T00:13:42Z",
-  "days": 12,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
   "pkg": "com.goldflowgames.wuxiaggl",
   "name": "무협의세계",
   "publisher": "GoldFlowGames",
@@ -1343,26 +1363,6 @@
   "aliases": [],
   "tracked_at": "2026-12-21T00:08:05Z",
   "days": 3,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.fun.lastwar.gp",
-  "name": "라스트 워: 서바이벌",
-  "publisher": "FUNFLY PTE. LTD.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-20T00:13:04Z",
-  "days": 0,
   "meta_live": 0,
   "google_live": 0,
   "meta_new7": 0,
