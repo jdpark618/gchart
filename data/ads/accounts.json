@@ -1604,32 +1604,33 @@
     "nexon.com",
     "nexon.co.jp"
    ],
-   "candidates": 23,
+   "candidates": 20,
+   "error": "소재 미리보기 300건 중 119건 실패 (일시 차단일 수 있음)",
    "previews": 300,
-   "failed": 4,
+   "failed": 119,
    "checked": [
     {
      "name": "Nexon Korea",
      "region": "KR",
      "from": "이름 'NEXON'",
-     "recent": 1354,
-     "previews": 250,
-     "failed": 4,
+     "recent": 1294,
+     "previews": 230,
+     "failed": 109,
      "hit": false
     },
     {
      "name": "Nexon Korea Co., Ltd.",
      "region": "KR",
      "from": "이름 'Nexon Korea'",
-     "recent": 86,
-     "previews": 50,
-     "failed": 0,
+     "recent": 92,
+     "previews": 70,
+     "failed": 10,
      "hit": false
     }
    ]
   },
   "ver": 2,
-  "rematched_at": "2026-12-22T00:26:22Z"
+  "rematched_at": "2026-12-30T00:13:47Z"
  },
  "com.blockblast.lite": {
   "meta_pages": [
@@ -4863,6 +4864,48 @@
      "previews": 75,
      "failed": 0,
      "hit": false
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.rawhand.pixelslash": {
+  "meta_pages": [
+   "1418653158004038"
+  ],
+  "google": [
+   {
+    "id": "AR10610344837909577729",
+    "name": "주식회사 메타플러그",
+    "by": "이름 '메타플러그' → 소재에 패키지/iOS ID"
+   }
+  ],
+  "ios": "6827484643",
+  "meta_by": "검색어 '픽셀슬래쉬 : 끝없는 모험' → 광고 링크의 iOS 앱 ID",
+  "matched_at": "2026-12-30T00:11:31Z",
+  "google_log": {
+   "meta": [
+    "픽셀슬래쉬 : 끝없는 모험:11"
+   ],
+   "names": [
+    "METAPLUG",
+    "METAPLUG Inc.",
+    "메타플러그",
+    "Pixel Slash"
+   ],
+   "domains": [],
+   "candidates": 2,
+   "previews": 1,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "주식회사 메타플러그",
+     "region": "KR",
+     "from": "이름 '메타플러그'",
+     "recent": 1,
+     "previews": 1,
+     "failed": 0,
+     "hit": true
     }
    ]
   },

@@ -1,23 +1,24 @@
 {
+ "day": "2026-12-30",
  "top5": {
+  "com.rawhand.pixelslash": {
+   "name": "픽셀슬래쉬 : 끝없는 모험",
+   "pkg": "com.rawhand.pixelslash",
+   "publisher": "METAPLUG Inc.",
+   "ranks": {
+    "popular": 1
+   },
+   "date": "2026-12-30",
+   "chart": "popular"
+  },
   "find.tidy.house.sort.puzzle.game": {
    "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
    "pkg": "find.tidy.house.sort.puzzle.game",
    "publisher": "Shycheese",
    "ranks": {
-    "popular": 1
-   },
-   "date": "2026-12-29",
-   "chart": "popular"
-  },
-  "com.brownie.tamerland": {
-   "name": "다크스토리 : 2D MMORPG",
-   "pkg": "com.brownie.tamerland",
-   "publisher": "YoonGiHyun",
-   "ranks": {
     "popular": 2
    },
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "chart": "popular"
   },
   "com.gamespark.topking.gp": {
@@ -25,29 +26,30 @@
    "pkg": "com.gamespark.topking.gp",
    "publisher": "GAME SPARK PTE. LTD.",
    "ranks": {
-    "popular": 3
+    "popular": 3,
+    "sales": 4
    },
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "chart": "popular"
   },
-  "com.oakever.meowdoku": {
-   "name": "Meowdoku: 두뇌 퍼즐 게임",
-   "pkg": "com.oakever.meowdoku",
-   "publisher": "Oakever Games",
+  "com.brownie.tamerland": {
+   "name": "다크스토리 : 2D MMORPG",
+   "pkg": "com.brownie.tamerland",
+   "publisher": "YoonGiHyun",
    "ranks": {
     "popular": 4
    },
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "chart": "popular"
   },
-  "com.noriworks.gm": {
-   "name": "고스톱M : 데이터 필요없는 맞고 게임",
-   "pkg": "com.noriworks.gm",
-   "publisher": "Noriworks",
+  "com.mocacorp.tile": {
+   "name": "타일 킹 - 트리플 매치",
+   "pkg": "com.mocacorp.tile",
+   "publisher": "Moca",
    "ranks": {
     "popular": 5
    },
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "chart": "popular"
   },
   "com.roblox.client": {
@@ -57,7 +59,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "chart": "sales"
   },
   "com.nexon.overgeared": {
@@ -67,7 +69,7 @@
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "chart": "sales"
   },
   "com.gof.global": {
@@ -77,70 +79,17 @@
    "ranks": {
     "sales": 3
    },
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "chart": "sales"
   },
-  "com.kakaogames.dokkaebi": {
-   "name": "도깨비의세계",
-   "pkg": "com.kakaogames.dokkaebi",
-   "publisher": "Kakao Games Corp.",
-   "ranks": {
-    "sales": 4
-   },
-   "date": "2026-12-29",
-   "chart": "sales"
-  },
-  "com.com2us.es.android.google.kr.normal": {
-   "name": "제우스: 오만의 신",
-   "pkg": "com.com2us.es.android.google.kr.normal",
-   "publisher": "Com2uS",
+  "com.mergegames.gossipharbor": {
+   "name": "가십하버: 합성 & 스토리 게임",
+   "pkg": "com.mergegames.gossipharbor",
+   "publisher": "Microfun Limited",
    "ranks": {
     "sales": 5
    },
-   "date": "2026-12-29",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-29",
- "rotation": {
-  "com.zroute.global": {
-   "name": "Z 루트: 리뎀션",
-   "pkg": "com.zroute.global",
-   "publisher": "37GAMES GLOBAL",
-   "ranks": {},
-   "date": "2026-12-29",
-   "chart": "popular"
-  },
-  "com.goods.sorting.games.triple.match3d.puzzle": {
-   "name": "물건 매칭 정리 퍼즐 게임: Goods Sort 3D",
-   "pkg": "com.goods.sorting.games.triple.match3d.puzzle",
-   "publisher": "Joymaster Puzzle Game Studio",
-   "ranks": {},
-   "date": "2026-12-29",
-   "chart": "popular"
-  },
-  "com.miHoYo.GenshinImpact": {
-   "name": "원신",
-   "pkg": "com.miHoYo.GenshinImpact",
-   "publisher": "COGNOSPHERE PTE. LTD.",
-   "ranks": {},
-   "date": "2026-12-29",
-   "chart": "sales"
-  },
-  "com.phs.global": {
-   "name": "라스트 어사일럼: 페스트",
-   "pkg": "com.phs.global",
-   "publisher": "37GAMES GLOBAL",
-   "ranks": {},
-   "date": "2026-12-29",
-   "chart": "sales"
-  },
-  "com.fatmerge.global": {
-   "name": "테이스티 트레블: 합성 게임",
-   "pkg": "com.fatmerge.global",
-   "publisher": "Century Games PTE. LTD.",
-   "ranks": {},
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "chart": "sales"
   }
  }
