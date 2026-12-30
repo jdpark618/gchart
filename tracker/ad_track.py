@@ -33,10 +33,15 @@ async def meta_query(pg, qs):
     """광고 라이브러리 한 번 조회 → (전체 건수, 광고 목록). 첫 응답이 403(보안 확인)이어도 풀릴 때까지 기다림"""
     url = f'https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=KR&is_targeted_country=false&media_type=all{qs}'
     await pg.goto(url, wait_until='domcontentloaded', timeout=60000)
+    err = None
     for _ in range(15):
-        conn = cut_json(await pg.content(), 'search_results_connection')
+        # 보안 확인이 풀리며 페이지가 넘어가는 순간에 읽으면 오류가 남 (12/30 Tidy House) → 기다렸다 다시 읽음 · 끝까지 못 읽으면 오류로 올림
+        try: html, err = await pg.content(), None
+        except Exception as e: html, err = '', e
+        conn = cut_json(html, 'search_results_connection')
         if conn: return conn['count'], [a for e in conn['edges'] for a in e['node']['collated_results']]
         await pg.wait_for_timeout(1500)
+    if err: raise err
     return None, []
 
 def meta_norm(a):
@@ -287,10 +292,11 @@ async def main():
         else:
             try: res['meta'] = await meta(ctx, keys, pkg, meta_page, acc.get('ios', '')) if meta_page else {'pages': [], 'count': 0, 'ads': [], 'log': [{'skip': 'Meta 계정 없음'}]}
             except Exception as e: res['meta'] = {'error': str(e)[:300], 'ads': []}
-        # 재시도 (11/06): 이전엔 광고가 있었는데 이번 조회가 비면 일시 차단일 수 있어 30초 쉬고 한 번 더
-        if not a.google_only and meta_page and not res['meta'].get('ads') and prev.get('meta', {}).get('ads'):
+        # 재시도 (11/06): 이전엔 광고가 있었는데 이번 조회가 비거나, 조회가 오류로 끝나면(12/30) 일시 차단일 수 있어 30초 쉬고 한 번 더
+        m_err = res['meta'].get('error')
+        if not a.google_only and meta_page and (m_err or (not res['meta'].get('ads') and prev.get('meta', {}).get('ads'))):
             await asyncio.sleep(30)
-            try: res['meta'] = await meta(ctx, keys, pkg, meta_page, acc.get('ios', '')); res['meta'].setdefault('log', []).append({'retry': True, 'got': len(res['meta'].get('ads', []))})   # got = 재시도에서 실제로 받은 수 (병합 전)
+            try: res['meta'] = await meta(ctx, keys, pkg, meta_page, acc.get('ios', '')); res['meta'].setdefault('log', []).append({'retry': True, 'got': len(res['meta'].get('ads', [])), **({'was': m_err} if m_err else {})})   # got = 재시도에서 실제로 받은 수 (병합 전)
             except Exception as e: res['meta'] = {'error': str(e)[:300], 'ads': []}
         # 다른 게임 소재로 확인된 ID (11/18): data/ads/checked/<pkg>.json · 사이트가 읽는 파일이 커지지 않게 따로 둠 · iOS ID 가 새로 잡히면 기준이 달라지므로 처음부터 다시 확인
         ck_p, ios_now = os.path.join(ROOT, 'data', 'ads', 'checked', f'{pkg}.json'), acc.get('ios', '') or clean(a.ios)
@@ -326,6 +332,8 @@ async def main():
     if not a.google_only:
         for x in res['meta'].get('ads', []): x['seen'] = now
     if prev:
+        # 오류로 끝나면 이전 표시(한국어 조회 · 페이지 · 건수)를 이어받음 (12/30): lang 이 빠지면 다음 추적에서 저장된 소재를 옛 형식으로 보고 버림
+        if res['meta'].get('error'): res['meta'].update({k: prev['meta'][k] for k in ('lang', 'pages', 'count') if k in prev.get('meta', {})})
         mm = {x['id']: x for x in prev.get('meta', {}).get('ads', [])} if prev.get('meta', {}).get('lang') == 'ko' else {}   # 한국어 조회 이전(전체 언어) 결과는 버림
         mm.update({x['id']: x for x in res['meta'].get('ads', [])})
         res['meta']['ads'] = sorted(mm.values(), key=lambda x: -(x.get('start') or 0))

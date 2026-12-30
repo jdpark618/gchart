@@ -87,6 +87,7 @@ def rank_only(g):
 
 
 skipped = ran = rematched = previews = used = last_open = gblock = 0
+bad = set()   # 조회가 오류로 끝난 게임 (12/30)
 noacc = {'Meta': [], 'Google': []}   # 12/17: 계정 없음은 매체별 한 줄로 (게임마다 줄을 쓰면 12줄 한도를 채워 뒤쪽 게임의 차단 경고가 잘렸음)
 for g in picks.values():
     before = load(ap, {}).get(g['pkg'])
@@ -112,12 +113,13 @@ for g in picks.values():
     n = g['name']
     res = load(os.path.join(ROOT, 'data', 'ads', f"{g['pkg']}.json"), {})
     if rc != 0 or str(res.get('tracked_at', ''))[:19] < START_UTC:
-        msgs.append(['x', f'{n}: 추적 실패 (종료 코드 {rc})']); last_open = 0; continue
+        bad.add(n); msgs.append(['x', f'{n}: 추적 실패 (종료 코드 {rc})']); last_open = 0; continue
     m, gg = res.get('meta', {}), res.get('google', {})
-    if m.get('error'): msgs.append(['x', f"{n}: Meta 오류 {m['error'][:80]}"])
+    if m.get('error'): bad.add(n); msgs.append(['x', f"{n}: Meta 오류 {m['error'][:80]}"])
     elif any(l.get('skip') for l in m.get('log', [])): noacc['Meta'].append(n)
     rt = next((l for l in m.get('log', []) if l.get('retry')), None)
-    if rt and rt.get('got', 1): msgs.append(['r', f"{n}: Meta 0건 → 30초 뒤 재시도 → {rt.get('got', len(m.get('ads', [])))}건"])
+    if rt and rt.get('was'): msgs.append(['r', f"{n}: Meta 오류 → 30초 뒤 재시도로 복구 ({rt.get('got', 0)}건)"])
+    elif rt and rt.get('got', 1): msgs.append(['r', f"{n}: Meta 0건 → 30초 뒤 재시도 → {rt.get('got', len(m.get('ads', [])))}건"])
     elif rt: msgs.append(['w', f"{n}: Meta 재시도도 0건 → 저장된 소재 유지"])   # 11/25: 전엔 저장된 수를 재시도 결과처럼 보여 줌
     # 다른 게임 소재 안전장치 (11/25): 뺀 소재 · 게임 사이 중복 · 페이지 공유 · 계정 새 매칭
     if m.get('dup'): msgs.append(['w', f"{n}: Meta 다른 게임과 겹친 소재 {m['dup']}건 제외"])
@@ -129,7 +131,7 @@ for g in picks.values():
         msgs.append(['w' if before else 'm', f"{n}: 광고 계정 {'바뀜' if before else '첫 매칭'} → 확인 ({', '.join(nm[:3]) or '없음'})"])
     if gg.get('blocked_skip'): msgs.append(['w', f'{n}: Google 차단 이어져 건너뜀 → 보충 추적에서'])
     elif 'Google 차단' in str(gg.get('error', '')): gblock += 1; msgs.append(['w', f'{n}: Google 차단 (3번 시도) → 보충 추적에서 다른 서버로'])
-    elif gg.get('error'): msgs.append(['x', f"{n}: Google 오류 {gg['error'][:80]}"])
+    elif gg.get('error'): bad.add(n); msgs.append(['x', f"{n}: Google 오류 {gg['error'][:80]}"])
     if gg.get('advertisers') and not gg.get('error'): gblock = 0   # 실제로 Google 을 조회해 성공했을 때만 연속 차단을 끊음
     elif not gg.get('advertisers'): noacc['Google'].append(n)
     cs = gg.get('candidates') or []
@@ -145,7 +147,9 @@ for g in picks.values():
         msgs.append(['w', f"{n}: Google 미리보기 {left}건 실패 (응답 " + ', '.join(f'{k}×{v}' for k, v in codes.items()) + ') → 보충 추적에서 이어서'])
     elif first: msgs.append(['r', f'{n}: Google 미리보기 {first}건 실패 → 재시도로 복구'])
     if gg.get('retry'): msgs.append(['r', f"{n}: Google 0건 → 30초 뒤 재시도 → {len(gg.get('ads', []))}건"])
-ok = not any(t == 'x' for t, _ in msgs)
+# 실패 기준 (12/30): 조회한 게임의 절반 이상이 오류일 때만 실패(사이트 빨간 점). 그보다 적으면 정상으로 두고 게임별 경고로 남김
+ok = not bad or len(bad) * 2 < ran
+if ok: msgs = [['w' if t == 'x' else t, s] for t, s in msgs]
 msgs += [['w', f'{k} 계정 없음 {len(v)}개', v] for k, v in noacc.items() if v]   # 세 번째 칸 = 게임 목록 (/admin 이 펼쳐서 보여 줌)
 head = ['o' if ok else 'x', f'{LABEL} {ran}개' + (f' · 6시간 안에 조회해 건너뜀 {skipped}' if skipped else '') + f" · Google 미리보기 {used}건 · 서버 IP {os.environ.get('RUNNER_IP', '알 수 없음')}"]
 order = {'x': 0, 'r': 1, 'w': 2, 'm': 3}
