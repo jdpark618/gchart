@@ -92,7 +92,6 @@
    "chart": "sales"
   }
  },
- "day": "2026-12-30",
  "rotation": {
   "com.grandgames.magicsort": {
    "name": "매직 정렬!  (Magic Sort !)",
@@ -150,5 +149,6 @@
    "date": "2026-12-30",
    "chart": "sales"
   }
- }
+ },
+ "day": "2026-12-30"
 }
