@@ -4285,31 +4285,19 @@
     "타일킹-트리플매치:0",
     "타일 킹:0",
     "타일킹:0",
-    "Moca:32329"
+    "Moca:32389"
    ],
    "names": [
     "Moca"
    ],
-   "domains": [
-    "moca.org"
-   ],
-   "candidates": 9,
+   "domains": [],
+   "candidates": 8,
    "previews": 0,
    "failed": 0,
-   "checked": [
-    {
-     "name": "The Museum of Contemporary Art",
-     "region": "",
-     "from": "도메인 'moca.org'",
-     "recent": 1,
-     "previews": 0,
-     "failed": 0,
-     "hit": false
-    }
-   ]
+   "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-24T00:09:03Z"
+  "rematched_at": "2026-12-31T00:11:51Z"
  },
  "com.miHoYo.GenshinImpact": {
   "meta_pages": [],
