@@ -1,5 +1,4 @@
 {
- "day": "2026-12-31",
  "top5": {
   "com.rawhand.pixelslash": {
    "name": "픽셀슬래쉬 : 끝없는 모험",
@@ -89,6 +88,49 @@
    "ranks": {
     "sales": 4
    },
+   "date": "2026-12-31",
+   "chart": "sales"
+  }
+ },
+ "day": "2026-12-31",
+ "rotation": {
+  "com.mocacorp.sudoku": {
+   "name": "스도쿠",
+   "pkg": "com.mocacorp.sudoku",
+   "publisher": "Moca",
+   "ranks": {},
+   "date": "2026-12-31",
+   "chart": "popular"
+  },
+  "com.puffer.basedemolish": {
+   "name": "Base Demolish",
+   "pkg": "com.puffer.basedemolish",
+   "publisher": "VOODOO",
+   "ranks": {},
+   "date": "2026-12-31",
+   "chart": "popular"
+  },
+  "com.nexon.ma": {
+   "name": "메이플 키우기",
+   "pkg": "com.nexon.ma",
+   "publisher": "NEXON Company",
+   "ranks": {},
+   "date": "2026-12-31",
+   "chart": "sales"
+  },
+  "com.percent.aos.luckydefense": {
+   "name": "운빨존많겜",
+   "pkg": "com.percent.aos.luckydefense",
+   "publisher": "111%",
+   "ranks": {},
+   "date": "2026-12-31",
+   "chart": "sales"
+  },
+  "com.playrix.gardenscapes": {
+   "name": "꿈의 정원 (Gardenscapes)",
+   "pkg": "com.playrix.gardenscapes",
+   "publisher": "Playrix",
+   "ranks": {},
    "date": "2026-12-31",
    "chart": "sales"
   }

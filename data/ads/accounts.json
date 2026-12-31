@@ -1001,7 +1001,7 @@
    "meta": [
     "스도쿠:221",
     "스도쿠 - 클래식 로직 퍼즐 게임:0",
-    "Moca:32285"
+    "Moca:32389"
    ],
    "names": [
     "Moca",
@@ -1015,7 +1015,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-24T00:16:37Z"
+  "rematched_at": "2026-12-31T00:19:01Z"
  },
  "com.mergegames.gossipharbor": {
   "meta_pages": [],
@@ -2267,9 +2267,9 @@
   "google_log": {
    "meta": [
     "꿈의 정원 (Gardenscapes):0",
-    "꿈의 정원:6",
-    "꿈의정원:0",
-    "Playrix:5828"
+    "꿈의 정원:14",
+    "꿈의정원:3",
+    "Playrix:8235"
    ],
    "names": [
     "Playrix",
@@ -2277,22 +2277,13 @@
     "PLR WORLDWIDE SALES LIMITED"
    ],
    "domains": [],
-   "candidates": 1,
-   "previews": 10,
-   "failed": 0,
-   "checked": [
-    {
-     "name": "Playrix",
-     "region": "IE",
-     "from": "이름 'Playrix'",
-     "recent": 529,
-     "previews": 10,
-     "failed": 0,
-     "hit": true
-    }
-   ]
+   "candidates": 0,
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2026-12-31T00:21:05Z"
  },
  "com.mgame.gsir": {
   "meta_pages": [

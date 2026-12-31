@@ -1,5 +1,120 @@
 [
  {
+  "pkg": "com.playrix.gardenscapes",
+  "name": "꿈의 정원 (Gardenscapes)",
+  "publisher": "Playrix",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Playrix"
+  ],
+  "tracked_at": "2026-12-31T00:21:05Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 32,
+  "meta_new7": 0,
+  "google_new7": 1,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 202
+ },
+ {
+  "pkg": "com.percent.aos.luckydefense",
+  "name": "운빨존많겜",
+  "publisher": "111%",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-11-26",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "111퍼센트 주식회사"
+  ],
+  "tracked_at": "2026-12-31T00:20:50Z",
+  "days": 3,
+  "meta_live": 0,
+  "google_live": 11,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 25
+ },
+ {
+  "pkg": "com.nexon.ma",
+  "name": "메이플 키우기",
+  "publisher": "NEXON Company",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-24",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주)넥슨코리아",
+   "메이플 키우기"
+  ],
+  "tracked_at": "2026-12-31T00:20:11Z",
+  "days": 17,
+  "meta_live": 0,
+  "google_live": 39,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 8,
+  "meta_total": 104,
+  "google": 151
+ },
+ {
+  "pkg": "com.puffer.basedemolish",
+  "name": "Base Demolish",
+  "publisher": "VOODOO",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "VOODOO SAS"
+  ],
+  "tracked_at": "2026-12-31T00:19:38Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 14,
+  "meta_new7": 0,
+  "google_new7": 6,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 14
+ },
+ {
+  "pkg": "com.mocacorp.sudoku",
+  "name": "스도쿠",
+  "publisher": "Moca",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Easybrain Ltd"
+  ],
+  "tracked_at": "2026-12-31T00:19:01Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 2
+ },
+ {
   "pkg": "com.nexon.overgeared",
   "name": "템빨: 오버기어드",
   "publisher": "NEXON Company",
@@ -1144,52 +1259,6 @@
   "google": 0
  },
  {
-  "pkg": "com.playrix.gardenscapes",
-  "name": "꿈의 정원 (Gardenscapes)",
-  "publisher": "Playrix",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Playrix"
-  ],
-  "tracked_at": "2026-12-24T00:23:28Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 18,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 201
- },
- {
-  "pkg": "com.percent.aos.luckydefense",
-  "name": "운빨존많겜",
-  "publisher": "111%",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-11-26",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "111퍼센트 주식회사"
-  ],
-  "tracked_at": "2026-12-24T00:21:43Z",
-  "days": 3,
-  "meta_live": 0,
-  "google_live": 14,
-  "meta_new7": 0,
-  "google_new7": 5,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 25
- },
- {
   "pkg": "com.playstrom.keycap",
   "name": "마이 키캡 — 힐링 클리커",
   "publisher": "SayGames Ltd",
@@ -1210,75 +1279,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.puffer.basedemolish",
-  "name": "Base Demolish",
-  "publisher": "VOODOO",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "VOODOO SAS"
-  ],
-  "tracked_at": "2026-12-24T00:17:10Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 8,
-  "meta_new7": 0,
-  "google_new7": 8,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 8
- },
- {
-  "pkg": "com.mocacorp.sudoku",
-  "name": "스도쿠",
-  "publisher": "Moca",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Easybrain Ltd"
-  ],
-  "tracked_at": "2026-12-24T00:16:37Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 2
- },
- {
-  "pkg": "com.nexon.ma",
-  "name": "메이플 키우기",
-  "publisher": "NEXON Company",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-24",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주)넥슨코리아",
-   "메이플 키우기"
-  ],
-  "tracked_at": "2026-12-24T00:15:02Z",
-  "days": 17,
-  "meta_live": 0,
-  "google_live": 43,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 8,
-  "meta_total": 146,
-  "google": 151
  },
  {
   "pkg": "com.goldflowgames.wuxiaggl",
