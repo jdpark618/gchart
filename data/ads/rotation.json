@@ -1,5 +1,4 @@
 {
- "day": "2027-01-01",
  "top5": {
   "com.rawhand.pixelslash": {
    "name": "픽셀슬래쉬 : 끝없는 모험",
@@ -89,6 +88,81 @@
    "ranks": {
     "sales": 4
    },
+   "date": "2027-01-01",
+   "chart": "sales"
+  }
+ },
+ "day": "2027-01-01",
+ "rotation": {
+  "com.standegg.castledefense": {
+   "name": "성 지키기: 방치형 RPG",
+   "pkg": "com.standegg.castledefense",
+   "publisher": "StandEgg Co., Ltd.",
+   "ranks": {},
+   "date": "2027-01-01",
+   "chart": "popular"
+  },
+  "com.noriworks.kg": {
+   "name": "국민 고스톱",
+   "pkg": "com.noriworks.kg",
+   "publisher": "Noriworks",
+   "ranks": {},
+   "date": "2027-01-01",
+   "chart": "popular"
+  },
+  "com.grandgames.catblockjam": {
+   "name": "Block Out! - 컬러 정렬 퍼즐",
+   "pkg": "com.grandgames.catblockjam",
+   "publisher": "Grand Games A.Ş.",
+   "ranks": {},
+   "date": "2027-01-01",
+   "chart": "popular"
+  },
+  "com.mobirix.hamdoku": {
+   "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
+   "pkg": "com.mobirix.hamdoku",
+   "publisher": "mobirix",
+   "ranks": {},
+   "date": "2027-01-01",
+   "chart": "popular"
+  },
+  "com.blockblast.lite": {
+   "name": "Block Blast Lite",
+   "pkg": "com.blockblast.lite",
+   "publisher": "HungryStudio",
+   "ranks": {},
+   "date": "2027-01-01",
+   "chart": "popular"
+  },
+  "com.dreamgames.royalmatch": {
+   "name": "로얄 매치 Royal Match",
+   "pkg": "com.dreamgames.royalmatch",
+   "publisher": "Dream Games, Ltd.",
+   "ranks": {},
+   "date": "2027-01-01",
+   "chart": "sales"
+  },
+  "com.run.tower.defense": {
+   "name": "킹샷:Kingshot",
+   "pkg": "com.run.tower.defense",
+   "publisher": "Century Games PTE. LTD.",
+   "ranks": {},
+   "date": "2027-01-01",
+   "chart": "sales"
+  },
+  "net.gameduo.el": {
+   "name": "일랜시아 모바일",
+   "pkg": "net.gameduo.el",
+   "publisher": "Gameduo",
+   "ranks": {},
+   "date": "2027-01-01",
+   "chart": "sales"
+  },
+  "com.gamedots.seasideescape": {
+   "name": "씨사이드 익스케이프: 합성 & 스토리 게임",
+   "pkg": "com.gamedots.seasideescape",
+   "publisher": "Microfun Limited",
+   "ranks": {},
    "date": "2027-01-01",
    "chart": "sales"
   }

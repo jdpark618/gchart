@@ -1,5 +1,204 @@
 [
  {
+  "pkg": "com.gamedots.seasideescape",
+  "name": "씨사이드 익스케이프: 합성 & 스토리 게임",
+  "publisher": "Microfun Limited",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Microfun Limited"
+  ],
+  "tracked_at": "2027-01-01T00:22:22Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 13
+ },
+ {
+  "pkg": "net.gameduo.el",
+  "name": "일랜시아 모바일",
+  "publisher": "Gameduo",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 게임듀오"
+  ],
+  "tracked_at": "2027-01-01T00:21:20Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 9,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 122,
+  "meta_total": 0,
+  "google": 50
+ },
+ {
+  "pkg": "com.run.tower.defense",
+  "name": "킹샷:Kingshot",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2026-11-27",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD.",
+   "Kingshot"
+  ],
+  "tracked_at": "2027-01-01T00:20:41Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 41,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 33,
+  "meta_total": 4472,
+  "google": 51
+ },
+ {
+  "pkg": "com.dreamgames.royalmatch",
+  "name": "로얄 매치 Royal Match",
+  "publisher": "Dream Games, Ltd.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "Dream Games Publishing Ltd"
+  ],
+  "tracked_at": "2027-01-01T00:20:26Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 33,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 50
+ },
+ {
+  "pkg": "com.blockblast.lite",
+  "name": "Block Blast Lite",
+  "publisher": "HungryStudio",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2027-01-01T00:19:09Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.mobirix.hamdoku",
+  "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
+  "publisher": "mobirix",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2026-12-11",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Mobirix-en",
+   "주식회사 모비릭스"
+  ],
+  "tracked_at": "2027-01-01T00:18:40Z",
+  "days": 2,
+  "meta_live": 30,
+  "google_live": 13,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 67,
+  "meta_total": 189,
+  "google": 21
+ },
+ {
+  "pkg": "com.grandgames.catblockjam",
+  "name": "Block Out! - 컬러 정렬 퍼즐",
+  "publisher": "Grand Games A.Ş.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2027-01-01T00:17:55Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.noriworks.kg",
+  "name": "국민 고스톱",
+  "publisher": "Noriworks",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2027-01-01T00:17:44Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.standegg.castledefense",
+  "name": "성 지키기: 방치형 RPG",
+  "publisher": "StandEgg Co., Ltd.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "StandEgg Co., Ltd."
+  ],
+  "tracked_at": "2027-01-01T00:17:03Z",
+  "days": 0,
+  "meta_live": 11,
+  "google_live": 0,
+  "meta_new7": 9,
+  "google_new7": 0,
+  "meta": 11,
+  "meta_total": 11,
+  "google": 0
+ },
+ {
   "pkg": "com.nexon.overgeared",
   "name": "템빨: 오버기어드",
   "publisher": "NEXON Company",
@@ -1102,121 +1301,6 @@
   "google": 290
  },
  {
-  "pkg": "net.gameduo.el",
-  "name": "일랜시아 모바일",
-  "publisher": "Gameduo",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 게임듀오"
-  ],
-  "tracked_at": "2026-12-25T00:23:56Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 9,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 122,
-  "meta_total": 0,
-  "google": 50
- },
- {
-  "pkg": "com.dreamgames.royalmatch",
-  "name": "로얄 매치 Royal Match",
-  "publisher": "Dream Games, Ltd.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Dream Games Publishing Ltd"
-  ],
-  "tracked_at": "2026-12-25T00:23:26Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 34,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 50
- },
- {
-  "pkg": "com.run.tower.defense",
-  "name": "킹샷:Kingshot",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-27",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD.",
-   "Kingshot"
-  ],
-  "tracked_at": "2026-12-25T00:22:51Z",
-  "days": 1,
-  "meta_live": 0,
-  "google_live": 42,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 32,
-  "meta_total": 4780,
-  "google": 51
- },
- {
-  "pkg": "com.mobirix.hamdoku",
-  "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
-  "publisher": "mobirix",
-  "charts": {
-   "popular": 4
-  },
-  "rank_date": "2026-12-11",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Mobirix-en",
-   "주식회사 모비릭스"
-  ],
-  "tracked_at": "2026-12-25T00:22:19Z",
-  "days": 2,
-  "meta_live": 31,
-  "google_live": 13,
-  "meta_new7": 4,
-  "google_new7": 0,
-  "meta": 64,
-  "meta_total": 192,
-  "google": 21
- },
- {
-  "pkg": "com.noriworks.kg",
-  "name": "국민 고스톱",
-  "publisher": "Noriworks",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-25T00:21:16Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
   "pkg": "com.lasertag.lightwars",
   "name": "Light Wars AR: Laser Tag Party",
   "publisher": "Sunbird Creative Labs LLC",
@@ -1301,28 +1385,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 0
- },
- {
-  "pkg": "com.gamedots.seasideescape",
-  "name": "씨사이드 익스케이프: 합성 & 스토리 게임",
-  "publisher": "Microfun Limited",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "Microfun Limited"
-  ],
-  "tracked_at": "2026-12-21T00:15:38Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 13
  },
  {
   "pkg": "com.playworks.aos.darkedenr",
@@ -2458,26 +2520,6 @@
   "aliases": [],
   "tracked_at": "2026-11-24T16:07:41Z",
   "days": 6,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.blockblast.lite",
-  "name": "Block Blast Lite",
-  "publisher": "HungryStudio",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-21T23:47:55Z",
-  "days": 0,
   "meta_live": 0,
   "google_live": 0,
   "meta_new7": 0,

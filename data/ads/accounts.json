@@ -1637,19 +1637,16 @@
    "1472340152619605"
   ],
   "google": [],
-  "ios": "",
+  "ios": "6839875988",
   "meta_by": "검색어 'Block Blast Lite' → 광고 링크의 Play 패키지",
   "matched_at": "2026-11-21T23:47:55Z",
   "google_log": {
-   "meta": [
-    "Block Blast Lite:2503"
-   ],
+   "meta": [],
    "names": [
     "HungryStudio",
     "ARETIS",
     "ARETIS LIMITED",
-    "Block Blast Lite",
-    "Block Blast Lite 2026"
+    "Hungry Studio"
    ],
    "domains": [],
    "candidates": 3,
@@ -1667,7 +1664,8 @@
     }
    ]
   },
-  "ver": 2
+  "ver": 2,
+  "rematched_at": "2027-01-01T00:19:09Z"
  },
  "com.percent.aos.cooptd": {
   "meta_pages": [
@@ -2518,7 +2516,7 @@
   "google_log": {
    "meta": [
     "씨사이드 익스케이프: 합성 & 스토리 게임:0",
-    "씨사이드 익스케이프:0",
+    "씨사이드 익스케이프:1",
     "씨사이드익스케이프:0",
     "합성 & 스토리 게임:0",
     "합성&스토리게임:0",
@@ -2530,32 +2528,13 @@
     "Microfun Limited"
    ],
    "domains": [],
-   "candidates": 3,
-   "previews": 42,
-   "failed": 0,
-   "checked": [
-    {
-     "name": "Microfun Limited",
-     "region": "HK",
-     "from": "이름 'Microfun'",
-     "recent": 22,
-     "previews": 22,
-     "failed": 0,
-     "hit": false
-    },
-    {
-     "name": "Microfun Limited",
-     "region": "HK",
-     "from": "이름 'Microfun'",
-     "recent": 36,
-     "previews": 20,
-     "failed": 0,
-     "hit": true
-    }
-   ]
+   "candidates": 0,
+   "previews": null,
+   "failed": null,
+   "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-21T00:15:38Z"
+  "rematched_at": "2027-01-01T00:22:22Z"
  },
  "com.davestudio.mika": {
   "meta_pages": [
@@ -4868,6 +4847,74 @@
      "hit": true
     }
    ]
+  },
+  "ver": 2
+ },
+ "com.standegg.castledefense": {
+  "meta_pages": [
+   "1489614834225622"
+  ],
+  "google": [],
+  "ios": "6836227270",
+  "meta_by": "검색어 '성지키기' → 광고 링크의 Play 패키지",
+  "matched_at": "2027-01-01T00:17:03Z",
+  "google_log": {
+   "meta": [
+    "성 지키기: 방치형 RPG:0",
+    "성 지키기:1806",
+    "성지키기:3"
+   ],
+   "names": [
+    "StandEgg",
+    "StandEgg Co., Ltd.",
+    "스탠드에그",
+    "주식회사 스탠드에그",
+    "StandEgg Co., Ltd"
+   ],
+   "domains": [],
+   "candidates": 1,
+   "previews": 38,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "주식회사 스탠드에그",
+     "region": "KR",
+     "from": "이름 '스탠드에그'",
+     "recent": 38,
+     "previews": 38,
+     "failed": 0,
+     "hit": false
+    }
+   ]
+  },
+  "ver": 2
+ },
+ "com.grandgames.catblockjam": {
+  "meta_pages": [
+   "759030133968216"
+  ],
+  "google": [],
+  "ios": "",
+  "meta_by": "검색어 'Grand Games A.Ş.' → 광고 링크의 Play 패키지",
+  "matched_at": "2027-01-01T00:17:55Z",
+  "google_log": {
+   "meta": [
+    "Block Out! - 컬러 정렬 퍼즐:0",
+    "Block Out!:50001",
+    "BlockOut!:50001",
+    "Grand Games A.Ş.:50001"
+   ],
+   "names": [
+    "Grand Games A.Ş",
+    "Grand Games A.Ş.",
+    "GRAND GAMES OYUN VE YAZILIM ANONIM SIRKETI",
+    "Block Out"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
   },
   "ver": 2
  }
