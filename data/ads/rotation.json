@@ -1,4 +1,5 @@
 {
+ "day": "2027-01-01",
  "top5": {
   "com.rawhand.pixelslash": {
    "name": "픽셀슬래쉬 : 끝없는 모험",
@@ -7,7 +8,7 @@
    "ranks": {
     "popular": 1
    },
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "chart": "popular"
   },
   "find.tidy.house.sort.puzzle.game": {
@@ -17,7 +18,7 @@
    "ranks": {
     "popular": 2
    },
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "chart": "popular"
   },
   "com.gamespark.topking.gp": {
@@ -28,17 +29,7 @@
     "popular": 3,
     "sales": 5
    },
-   "date": "2026-12-31",
-   "chart": "popular"
-  },
-  "com.noriworks.gm": {
-   "name": "고스톱M : 데이터 필요없는 맞고 게임",
-   "pkg": "com.noriworks.gm",
-   "publisher": "Noriworks",
-   "ranks": {
-    "popular": 4
-   },
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "chart": "popular"
   },
   "com.mocacorp.tile": {
@@ -46,9 +37,19 @@
    "pkg": "com.mocacorp.tile",
    "publisher": "Moca",
    "ranks": {
+    "popular": 4
+   },
+   "date": "2027-01-01",
+   "chart": "popular"
+  },
+  "com.noriworks.gm": {
+   "name": "고스톱M : 데이터 필요없는 맞고 게임",
+   "pkg": "com.noriworks.gm",
+   "publisher": "Noriworks",
+   "ranks": {
     "popular": 5
    },
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "chart": "popular"
   },
   "com.roblox.client": {
@@ -58,7 +59,7 @@
    "ranks": {
     "sales": 1
    },
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "chart": "sales"
   },
   "com.gof.global": {
@@ -68,17 +69,17 @@
    "ranks": {
     "sales": 2
    },
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "chart": "sales"
   },
-  "com.com2us.es.android.google.kr.normal": {
-   "name": "제우스: 오만의 신",
-   "pkg": "com.com2us.es.android.google.kr.normal",
-   "publisher": "Com2uS",
+  "com.mergegames.gossipharbor": {
+   "name": "가십하버: 합성 & 스토리 게임",
+   "pkg": "com.mergegames.gossipharbor",
+   "publisher": "Microfun Limited",
    "ranks": {
     "sales": 3
    },
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "chart": "sales"
   },
   "com.nexon.overgeared": {
@@ -88,50 +89,7 @@
    "ranks": {
     "sales": 4
    },
-   "date": "2026-12-31",
-   "chart": "sales"
-  }
- },
- "day": "2026-12-31",
- "rotation": {
-  "com.mocacorp.sudoku": {
-   "name": "스도쿠",
-   "pkg": "com.mocacorp.sudoku",
-   "publisher": "Moca",
-   "ranks": {},
-   "date": "2026-12-31",
-   "chart": "popular"
-  },
-  "com.puffer.basedemolish": {
-   "name": "Base Demolish",
-   "pkg": "com.puffer.basedemolish",
-   "publisher": "VOODOO",
-   "ranks": {},
-   "date": "2026-12-31",
-   "chart": "popular"
-  },
-  "com.nexon.ma": {
-   "name": "메이플 키우기",
-   "pkg": "com.nexon.ma",
-   "publisher": "NEXON Company",
-   "ranks": {},
-   "date": "2026-12-31",
-   "chart": "sales"
-  },
-  "com.percent.aos.luckydefense": {
-   "name": "운빨존많겜",
-   "pkg": "com.percent.aos.luckydefense",
-   "publisher": "111%",
-   "ranks": {},
-   "date": "2026-12-31",
-   "chart": "sales"
-  },
-  "com.playrix.gardenscapes": {
-   "name": "꿈의 정원 (Gardenscapes)",
-   "pkg": "com.playrix.gardenscapes",
-   "publisher": "Playrix",
-   "ranks": {},
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "chart": "sales"
   }
  }
