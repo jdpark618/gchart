@@ -135,6 +135,8 @@ def iv_date(txt, t):
     d = date(y, int(m.group(2)), int(m.group(3)))
     if not m.group(1) and d < t - timedelta(days=120):
         d = date(y + 1, d.month, d.day)   # 연도 없는 날짜가 한참 지났으면 내년
+    elif not m.group(1) and d > t + timedelta(days=245):
+        d = date(y - 1, d.month, d.day)   # 1월에 "12월 14일"이면 지난달
     return d.isoformat()
 
 
