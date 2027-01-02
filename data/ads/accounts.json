@@ -1229,11 +1229,7 @@
   "ver": 2
  },
  "com.roblox.client": {
-  "meta_pages": [
-   "1522754527594430",
-   "615545468315994",
-   "1558129230711747"
-  ],
+  "meta_pages": [],
   "google": [
    {
     "id": "AR18222345432791515137",
@@ -1242,21 +1238,18 @@
    }
   ],
   "ios": "431946152",
-  "meta_by": "검색어 '로블록스 (Roblox)' → 광고 링크가 게임 사이트 roblox.com",
+  "meta_by": "",
   "matched_at": "2026-11-20T01:08:00Z",
   "google_log": {
    "meta": [
-    "로블록스 (Roblox):14",
-    "로블록스(Roblox):14",
+    "로블록스 (Roblox):12",
+    "로블록스(Roblox):12",
     "로블록스:57",
     "Roblox Corporation:19"
    ],
    "names": [
     "Roblox",
-    "Roblox Corporation",
-    "pet747439",
-    "godpact_official",
-    "야기자기"
+    "Roblox Corporation"
    ],
    "domains": [],
    "candidates": 0,

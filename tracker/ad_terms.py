@@ -19,6 +19,8 @@ SHARED_DROP = {'naver.com', 'daum.net', 'kakao.com', 'kakaocorp.com', 'tistory.c
                'bit.ly', 'page.link', 'adjust.com', 'appsflyer.com', 'go.link', 'sng.link'}
 SHARED_HOST = {'blogspot.com', 'web.app', 'firebaseapp.com', 'chatgpt.site', 'github.io', 'wixsite.com', 'weebly.com', 'wordpress.com', 'netlify.app', 'vercel.app', 'pages.dev', 'carrd.co',
                'imweb.me', 'cafe24.com', 'modoo.at', 'creatorlink.net', 'webflow.io', 'framer.website', 'itch.io'}
+# 이용자가 만든 게임으로 가는 주소 (01/02): 로블록스 안의 게임맵 홍보는 개인 제작자 광고라 공식 광고의 근거로 쓰지 않음
+USER_MADE = re.compile(r'^(https?:)?//([\w-]+\.)*roblox\.com/([a-z]{2}(-[a-z]+)?/)?(games|share|share-links)([/?#]|$)', re.I)
 PKG_TLD = {'com', 'net', 'org', 'io', 'kr', 'co', 'jp', 'cn', 'us', 'app', 'games', 'game', 'gg', 'dev', 'me', 'tw', 'hk', 'sg', 'de', 'fr', 'uk', 'in', 'vn', 'id', 'th', 'ru', 'tr', 'br'}
 PKG_GENERIC = {'google', 'android', 'game', 'games', 'global', 'mobile', 'studio', 'studios', 'app', 'apps', 'play', 'company', 'unity', 'dev'}
 
@@ -127,7 +129,7 @@ def meta_evidence(snap, pkg, ios, hosts, keys, cores):
     mention = any(k in text for k in keys)
     for u in links:
         h = host(u).lower() if u else ''
-        if h and h in hosts:
+        if h and h in hosts and not USER_MADE.search(u):
             parts = h.split('.'); n = 3 if len(parts) > 2 and parts[-2] in ('co', 'com', 'or', 'ne', 'go') else 2
             if len(parts) > n or mention: return ('B', f'게임 사이트 {h}')   # 회사 대표 주소(하위 주소 없음)면 다른 게임 광고일 수 있어 문구에 게임 이름도 있어야 함
     page = nzk(snap.get('page_name'))
