@@ -2269,7 +2269,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-26T00:22:29Z"
+  "rematched_at": "2027-01-02T00:27:24Z"
  },
  "com.playrix.gardenscapes": {
   "meta_pages": [],
@@ -2512,14 +2512,97 @@
     "NHN Corp.",
     "엔에이치엔"
    ],
-   "domains": [],
-   "candidates": 0,
-   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
-   "previews": null,
-   "failed": null,
-   "checked": []
+   "domains": [
+    "hangame.com"
+   ],
+   "candidates": 18,
+   "previews": 34,
+   "failed": 0,
+   "checked": [
+    {
+     "name": "NHN",
+     "region": "KR",
+     "from": "이름 'NHN'",
+     "recent": 2,
+     "previews": 2,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "엔에이치엔 주식회사",
+     "region": "KR",
+     "from": "이름 '엔에이치엔'",
+     "recent": 11,
+     "previews": 1,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "엔에이치엔 주식회사",
+     "region": "KR",
+     "from": "이름 '엔에이치엔'",
+     "recent": 1,
+     "previews": 1,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "NHNAD",
+     "region": "KR",
+     "from": "이름 'NHN'",
+     "recent": 86,
+     "previews": 7,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "NHN KCP",
+     "region": "KR",
+     "from": "이름 'NHN'",
+     "recent": 4,
+     "previews": 4,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "NHN DATA",
+     "region": "KR",
+     "from": "이름 'NHN'",
+     "recent": 2,
+     "previews": 1,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "엔에이치엔데이터",
+     "region": "KR",
+     "from": "이름 '엔에이치엔'",
+     "recent": 9,
+     "previews": 1,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "엔에이치엔데이터",
+     "region": "KR",
+     "from": "이름 '엔에이치엔'",
+     "recent": 1,
+     "previews": 1,
+     "failed": 0,
+     "hit": false
+    },
+    {
+     "name": "엔에이치엔링크(주)",
+     "region": "KR",
+     "from": "이름 '엔에이치엔'",
+     "recent": 24,
+     "previews": 16,
+     "failed": 0,
+     "hit": false
+    }
+   ]
   },
-  "rematched_at": "2026-12-17T00:19:58Z",
+  "rematched_at": "2027-01-02T00:22:08Z",
   "ver": 2
  },
  "com.gamedots.seasideescape": {
@@ -2957,29 +3040,49 @@
   "rematched_at": "2026-12-30T00:20:48Z"
  },
  "com.epidgames.trickcalrevive": {
-  "meta_pages": [],
-  "google": [],
+  "meta_pages": [
+   "106509691778485"
+  ],
+  "google": [
+   {
+    "id": "AR00394250063305506817",
+    "name": "주식회사 에피드게임즈",
+    "by": "이름 '에피드게임즈' → 소재에 패키지/iOS ID"
+   }
+  ],
   "ios": "6443824730",
-  "meta_by": "",
+  "meta_by": "검색어 '트릭컬 리바이브' → 광고 링크의 Play 패키지",
   "matched_at": "2026-11-29T00:20:44Z",
   "google_log": {
    "meta": [
-    "트릭컬 리바이브:0",
-    "트릭컬리바이브:0",
-    "EPIDGames:0"
+    "트릭컬 리바이브:4"
    ],
    "names": [
     "EPIDGames",
     "에피드게임즈",
-    "EPIDGAMES INC"
+    "EPIDGAMES INC",
+    "트릭컬"
    ],
-   "domains": [],
-   "candidates": 0,
-   "error": "광고 투명성 센터 조회가 모두 실패 (일시 차단일 수 있음)",
-   "previews": null,
-   "failed": null,
-   "checked": []
-  }
+   "domains": [
+    "trickcal.com"
+   ],
+   "candidates": 1,
+   "previews": 8,
+   "failed": 5,
+   "checked": [
+    {
+     "name": "주식회사 에피드게임즈",
+     "region": "KR",
+     "from": "이름 '에피드게임즈'",
+     "recent": 9,
+     "previews": 8,
+     "failed": 5,
+     "hit": true
+    }
+   ]
+  },
+  "ver": 2,
+  "rematched_at": "2027-01-02T00:23:52Z"
  },
  "com.superrabbitgames.globalminicrafts": {
   "meta_pages": [

@@ -1,5 +1,117 @@
 [
  {
+  "pkg": "com.rxjhglkr.gp",
+  "name": "열혈강호: 넥스트",
+  "publisher": "Kingnet Technology Limited",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "열혈강호: NEXT",
+   "열혈강호: 넥스트"
+  ],
+  "tracked_at": "2027-01-02T00:27:24Z",
+  "days": 0,
+  "meta_live": 60,
+  "google_live": 0,
+  "meta_new7": 49,
+  "google_new7": 0,
+  "meta": 251,
+  "meta_total": 119,
+  "google": 0
+ },
+ {
+  "pkg": "com.HoYoverse.Nap",
+  "name": "젠레스 존 제로",
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2026-12-09",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "COGNOSPHERE PTE. LTD."
+  ],
+  "tracked_at": "2027-01-02T00:25:23Z",
+  "days": 6,
+  "meta_live": 0,
+  "google_live": 73,
+  "meta_new7": 0,
+  "google_new7": 5,
+  "meta": 47,
+  "meta_total": 0,
+  "google": 372
+ },
+ {
+  "pkg": "com.epidgames.trickcalrevive",
+  "name": "트릭컬 리바이브",
+  "publisher": "EPIDGames",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 에피드게임즈",
+   "트릭컬"
+  ],
+  "tracked_at": "2027-01-02T00:23:52Z",
+  "days": 0,
+  "meta_live": 3,
+  "google_live": 4,
+  "meta_new7": 3,
+  "google_new7": 0,
+  "meta": 3,
+  "meta_total": 3,
+  "google": 4
+ },
+ {
+  "pkg": "com.netmarble.sol",
+  "name": "SOL: enchant",
+  "publisher": "Netmarble",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "넷마블"
+  ],
+  "tracked_at": "2027-01-02T00:23:29Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 2,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 2
+ },
+ {
+  "pkg": "com.nhnent.pokerclassic",
+  "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
+  "publisher": "NHN Corp.",
+  "charts": {},
+  "rank_date": "",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [],
+  "tracked_at": "2027-01-02T00:22:08Z",
+  "days": 0,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
   "pkg": "com.roblox.client",
   "name": "로블록스 (Roblox)",
   "publisher": "Roblox Corporation",
@@ -1216,29 +1328,6 @@
   "google": 62
  },
  {
-  "pkg": "com.rxjhglkr.gp",
-  "name": "열혈강호: 넥스트",
-  "publisher": "Kingnet Technology Limited",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "열혈강호: NEXT",
-   "열혈강호: 넥스트"
-  ],
-  "tracked_at": "2026-12-26T00:22:29Z",
-  "days": 0,
-  "meta_live": 39,
-  "google_live": 0,
-  "meta_new7": 39,
-  "google_new7": 0,
-  "meta": 195,
-  "meta_total": 60,
-  "google": 0
- },
- {
   "pkg": "com.com2us.futurecpb.android.google.global.normal",
   "name": "컴투스프로야구V26",
   "publisher": "Com2uS",
@@ -1259,28 +1348,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 7
- },
- {
-  "pkg": "com.netmarble.sol",
-  "name": "SOL: enchant",
-  "publisher": "Netmarble",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "넷마블"
-  ],
-  "tracked_at": "2026-12-26T00:18:58Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 2
  },
  {
   "pkg": "puzzle.yarn.sort.craze",
@@ -1365,26 +1432,6 @@
   "aliases": [],
   "tracked_at": "2026-12-25T00:09:43Z",
   "days": 4,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.nhnent.pokerclassic",
-  "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
-  "publisher": "NHN Corp.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-24T00:25:03Z",
-  "days": 0,
   "meta_live": 0,
   "google_live": 0,
   "meta_new7": 0,
@@ -1551,30 +1598,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 8
- },
- {
-  "pkg": "com.HoYoverse.Nap",
-  "name": "젠레스 존 제로",
-  "publisher": "COGNOSPHERE PTE. LTD.",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-09",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "COGNOSPHERE PTE. LTD."
-  ],
-  "tracked_at": "2026-12-16T00:23:13Z",
-  "days": 6,
-  "meta_live": 0,
-  "google_live": 312,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 47,
-  "meta_total": 0,
-  "google": 355
  },
  {
   "pkg": "com.wlxq.kr.gp",
@@ -2306,26 +2329,6 @@
   "meta": 70,
   "meta_total": 70,
   "google": 34
- },
- {
-  "pkg": "com.epidgames.trickcalrevive",
-  "name": "트릭컬 리바이브",
-  "publisher": "EPIDGames",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-11-29T00:20:44Z",
-  "days": 0,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "gridplus.busjam.carpuzzle",

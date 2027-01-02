@@ -1,5 +1,4 @@
 {
- "day": "2027-01-02",
  "top5": {
   "com.standegg.castledefense": {
    "name": "성 지키기: 방치형 RPG",
@@ -98,6 +97,49 @@
    "ranks": {
     "sales": 5
    },
+   "date": "2027-01-02",
+   "chart": "sales"
+  }
+ },
+ "day": "2027-01-02",
+ "rotation": {
+  "com.nhnent.pokerclassic": {
+   "name": "한게임포커 클래식 : 7포커 홀덤 섯다 훌라 슬롯",
+   "pkg": "com.nhnent.pokerclassic",
+   "publisher": "NHN Corp.",
+   "ranks": {},
+   "date": "2027-01-02",
+   "chart": "sales"
+  },
+  "com.netmarble.sol": {
+   "name": "SOL: enchant",
+   "pkg": "com.netmarble.sol",
+   "publisher": "Netmarble",
+   "ranks": {},
+   "date": "2027-01-02",
+   "chart": "sales"
+  },
+  "com.epidgames.trickcalrevive": {
+   "name": "트릭컬 리바이브",
+   "pkg": "com.epidgames.trickcalrevive",
+   "publisher": "EPIDGames",
+   "ranks": {},
+   "date": "2027-01-02",
+   "chart": "sales"
+  },
+  "com.HoYoverse.Nap": {
+   "name": "젠레스 존 제로",
+   "pkg": "com.HoYoverse.Nap",
+   "publisher": "COGNOSPHERE PTE. LTD.",
+   "ranks": {},
+   "date": "2027-01-02",
+   "chart": "sales"
+  },
+  "com.rxjhglkr.gp": {
+   "name": "열혈강호: 넥스트",
+   "pkg": "com.rxjhglkr.gp",
+   "publisher": "Kingnet Technology Limited",
+   "ranks": {},
    "date": "2027-01-02",
    "chart": "sales"
   }
