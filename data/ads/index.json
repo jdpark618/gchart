@@ -62,12 +62,12 @@
   "tracked_at": "2027-01-02T00:23:52Z",
   "days": 0,
   "meta_live": 3,
-  "google_live": 5,
+  "google_live": 7,
   "meta_new7": 3,
-  "google_new7": 0,
+  "google_new7": 1,
   "meta": 3,
   "meta_total": 3,
-  "google": 5
+  "google": 7
  },
  {
   "pkg": "com.netmarble.sol",
@@ -178,12 +178,12 @@
   "tracked_at": "2027-01-02T00:17:45Z",
   "days": 38,
   "meta_live": 36,
-  "google_live": 20,
+  "google_live": 21,
   "meta_new7": 14,
-  "google_new7": 0,
+  "google_new7": 1,
   "meta": 146,
   "meta_total": 243,
-  "google": 132
+  "google": 133
  },
  {
   "pkg": "com.ncsoft.lineagem19",
