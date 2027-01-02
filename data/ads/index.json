@@ -62,12 +62,12 @@
   "tracked_at": "2027-01-02T00:23:52Z",
   "days": 0,
   "meta_live": 3,
-  "google_live": 4,
+  "google_live": 5,
   "meta_new7": 3,
   "google_new7": 0,
   "meta": 3,
   "meta_total": 3,
-  "google": 4
+  "google": 5
  },
  {
   "pkg": "com.netmarble.sol",
@@ -155,7 +155,7 @@
   "tracked_at": "2027-01-02T00:19:49Z",
   "days": 48,
   "meta_live": 0,
-  "google_live": 0,
+  "google_live": 2,
   "meta_new7": 0,
   "google_new7": 0,
   "meta": 136,
