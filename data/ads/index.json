@@ -1,5 +1,247 @@
 [
  {
+  "pkg": "com.roblox.client",
+  "name": "로블록스 (Roblox)",
+  "publisher": "Roblox Corporation",
+  "charts": {
+   "sales": 5
+  },
+  "rank_date": "2027-01-02",
+  "pool": [
+   "popular",
+   "sales"
+  ],
+  "aliases": [
+   "ROBLOX Corporation",
+   "pet747439",
+   "야기자기"
+  ],
+  "tracked_at": "2027-01-02T00:20:48Z",
+  "days": 9,
+  "meta_live": 2,
+  "google_live": 32,
+  "meta_new7": 2,
+  "google_new7": 0,
+  "meta": 3,
+  "meta_total": 3,
+  "google": 58
+ },
+ {
+  "pkg": "com.com2us.es.android.google.kr.normal",
+  "name": "제우스: 오만의 신",
+  "publisher": "Com2uS",
+  "charts": {
+   "sales": 4
+  },
+  "rank_date": "2027-01-02",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "(주) 컴투스"
+  ],
+  "tracked_at": "2027-01-02T00:19:49Z",
+  "days": 48,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 136,
+  "meta_total": 0,
+  "google": 59
+ },
+ {
+  "pkg": "com.gof.global",
+  "name": "WOS: 화이트아웃 서바이벌",
+  "publisher": "Century Games PTE. LTD.",
+  "charts": {
+   "sales": 3
+  },
+  "rank_date": "2027-01-02",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "CENTURY GAMES PTE. LTD.",
+   "Whiteout Survival"
+  ],
+  "tracked_at": "2027-01-02T00:17:45Z",
+  "days": 38,
+  "meta_live": 36,
+  "google_live": 20,
+  "meta_new7": 14,
+  "google_new7": 0,
+  "meta": 146,
+  "meta_total": 243,
+  "google": 132
+ },
+ {
+  "pkg": "com.ncsoft.lineagem19",
+  "name": "리니지M",
+  "publisher": "NC Corporation",
+  "charts": {
+   "sales": 2
+  },
+  "rank_date": "2027-01-02",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "주식회사 엔씨"
+  ],
+  "tracked_at": "2027-01-02T00:15:23Z",
+  "days": 23,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 19,
+  "meta_total": 0,
+  "google": 73
+ },
+ {
+  "pkg": "com.proximabeta.nikke",
+  "name": "승리의 여신: 니케",
+  "publisher": "Level Infinite",
+  "charts": {
+   "sales": 1
+  },
+  "rank_date": "2027-01-02",
+  "pool": [
+   "sales"
+  ],
+  "aliases": [
+   "PROXIMA BETA PTE. LIMITED",
+   "승리의 여신: 니케"
+  ],
+  "tracked_at": "2027-01-02T00:13:39Z",
+  "days": 19,
+  "meta_live": 45,
+  "google_live": 0,
+  "meta_new7": 45,
+  "google_new7": 0,
+  "meta": 104,
+  "meta_total": 53,
+  "google": 0
+ },
+ {
+  "pkg": "com.oakever.meowdoku",
+  "name": "Meowdoku: 두뇌 퍼즐 게임",
+  "publisher": "Oakever Games",
+  "charts": {
+   "popular": 5
+  },
+  "rank_date": "2027-01-02",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Meowdoku"
+  ],
+  "tracked_at": "2027-01-02T00:12:05Z",
+  "days": 5,
+  "meta_live": 60,
+  "google_live": 0,
+  "meta_new7": 2,
+  "google_new7": 0,
+  "meta": 158,
+  "meta_total": 2387,
+  "google": 0
+ },
+ {
+  "pkg": "com.rawhand.pixelslash",
+  "name": "픽셀슬래쉬 : 끝없는 모험",
+  "publisher": "METAPLUG Inc.",
+  "charts": {
+   "popular": 4
+  },
+  "rank_date": "2027-01-02",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "Pixel Slash",
+   "주식회사 메타플러그"
+  ],
+  "tracked_at": "2027-01-02T00:11:32Z",
+  "days": 4,
+  "meta_live": 35,
+  "google_live": 2,
+  "meta_new7": 20,
+  "google_new7": 1,
+  "meta": 46,
+  "meta_total": 36,
+  "google": 2
+ },
+ {
+  "pkg": "find.tidy.house.sort.puzzle.game",
+  "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
+  "publisher": "Shycheese",
+  "charts": {
+   "popular": 3
+  },
+  "rank_date": "2027-01-02",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2027-01-02T00:11:11Z",
+  "days": 13,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.max.maxclassic",
+  "name": "맥스 클래식",
+  "publisher": "K8GAMES",
+  "charts": {
+   "popular": 2
+  },
+  "rank_date": "2027-01-02",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [],
+  "tracked_at": "2027-01-02T00:10:24Z",
+  "days": 1,
+  "meta_live": 0,
+  "google_live": 0,
+  "meta_new7": 0,
+  "google_new7": 0,
+  "meta": 0,
+  "meta_total": 0,
+  "google": 0
+ },
+ {
+  "pkg": "com.standegg.castledefense",
+  "name": "성 지키기: 방치형 RPG",
+  "publisher": "StandEgg Co., Ltd.",
+  "charts": {
+   "popular": 1
+  },
+  "rank_date": "2027-01-02",
+  "pool": [
+   "popular"
+  ],
+  "aliases": [
+   "StandEgg Co., Ltd."
+  ],
+  "tracked_at": "2027-01-02T00:10:00Z",
+  "days": 1,
+  "meta_live": 11,
+  "google_live": 0,
+  "meta_new7": 9,
+  "google_new7": 0,
+  "meta": 11,
+  "meta_total": 11,
+  "google": 0
+ },
+ {
   "pkg": "com.gamedots.seasideescape",
   "name": "씨사이드 익스케이프: 합성 & 스토리 게임",
   "publisher": "Microfun Limited",
@@ -177,28 +419,6 @@
   "google": 0
  },
  {
-  "pkg": "com.standegg.castledefense",
-  "name": "성 지키기: 방치형 RPG",
-  "publisher": "StandEgg Co., Ltd.",
-  "charts": {},
-  "rank_date": "",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "StandEgg Co., Ltd."
-  ],
-  "tracked_at": "2027-01-01T00:17:03Z",
-  "days": 0,
-  "meta_live": 11,
-  "google_live": 0,
-  "meta_new7": 9,
-  "google_new7": 0,
-  "meta": 11,
-  "meta_total": 11,
-  "google": 0
- },
- {
   "pkg": "com.nexon.overgeared",
   "name": "템빨: 오버기어드",
   "publisher": "NEXON Company",
@@ -247,56 +467,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 36
- },
- {
-  "pkg": "com.gof.global",
-  "name": "WOS: 화이트아웃 서바이벌",
-  "publisher": "Century Games PTE. LTD.",
-  "charts": {
-   "sales": 2
-  },
-  "rank_date": "2027-01-01",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "CENTURY GAMES PTE. LTD.",
-   "Whiteout Survival"
-  ],
-  "tracked_at": "2027-01-01T00:14:04Z",
-  "days": 37,
-  "meta_live": 41,
-  "google_live": 20,
-  "meta_new7": 12,
-  "google_new7": 0,
-  "meta": 144,
-  "meta_total": 243,
-  "google": 132
- },
- {
-  "pkg": "com.roblox.client",
-  "name": "로블록스 (Roblox)",
-  "publisher": "Roblox Corporation",
-  "charts": {
-   "sales": 1
-  },
-  "rank_date": "2027-01-01",
-  "pool": [
-   "popular",
-   "sales"
-  ],
-  "aliases": [
-   "ROBLOX Corporation"
-  ],
-  "tracked_at": "2027-01-01T00:13:39Z",
-  "days": 8,
-  "meta_live": 0,
-  "google_live": 32,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 58
  },
  {
   "pkg": "com.noriworks.gm",
@@ -368,53 +538,6 @@
   "meta": 104,
   "meta_total": 35,
   "google": 15
- },
- {
-  "pkg": "find.tidy.house.sort.puzzle.game",
-  "name": "Tidy House: 숨은그림찾기와 정리 퍼즐",
-  "publisher": "Shycheese",
-  "charts": {
-   "popular": 2
-  },
-  "rank_date": "2027-01-01",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [],
-  "tracked_at": "2027-01-01T00:10:32Z",
-  "days": 12,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 0,
-  "meta_total": 0,
-  "google": 0
- },
- {
-  "pkg": "com.rawhand.pixelslash",
-  "name": "픽셀슬래쉬 : 끝없는 모험",
-  "publisher": "METAPLUG Inc.",
-  "charts": {
-   "popular": 1
-  },
-  "rank_date": "2027-01-01",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Pixel Slash",
-   "주식회사 메타플러그"
-  ],
-  "tracked_at": "2027-01-01T00:10:00Z",
-  "days": 3,
-  "meta_live": 46,
-  "google_live": 2,
-  "meta_new7": 20,
-  "google_new7": 1,
-  "meta": 46,
-  "meta_total": 36,
-  "google": 2
  },
  {
   "pkg": "com.playrix.gardenscapes",
@@ -532,30 +655,6 @@
   "google": 2
  },
  {
-  "pkg": "com.com2us.es.android.google.kr.normal",
-  "name": "제우스: 오만의 신",
-  "publisher": "Com2uS",
-  "charts": {
-   "sales": 3
-  },
-  "rank_date": "2026-12-31",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "(주) 컴투스"
-  ],
-  "tracked_at": "2026-12-31T00:15:36Z",
-  "days": 47,
-  "meta_live": 0,
-  "google_live": 2,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 136,
-  "meta_total": 0,
-  "google": 59
- },
- {
   "pkg": "com.fun.lastwar.gp",
   "name": "라스트 워: 서바이벌",
   "publisher": "FUNFLY PTE. LTD.",
@@ -623,30 +722,6 @@
   "meta": 993,
   "meta_total": 120,
   "google": 0
- },
- {
-  "pkg": "com.ncsoft.lineagem19",
-  "name": "리니지M",
-  "publisher": "NC Corporation",
-  "charts": {
-   "sales": 4
-  },
-  "rank_date": "2026-12-16",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [
-   "주식회사 엔씨"
-  ],
-  "tracked_at": "2026-12-30T08:43:37Z",
-  "days": 22,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 19,
-  "meta_total": 0,
-  "google": 73
  },
  {
   "pkg": "com.nebula.rotaterings",
@@ -864,30 +939,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 63
- },
- {
-  "pkg": "com.oakever.meowdoku",
-  "name": "Meowdoku: 두뇌 퍼즐 게임",
-  "publisher": "Oakever Games",
-  "charts": {
-   "popular": 4
-  },
-  "rank_date": "2026-12-29",
-  "pool": [
-   "popular"
-  ],
-  "aliases": [
-   "Meowdoku"
-  ],
-  "tracked_at": "2026-12-29T00:07:26Z",
-  "days": 4,
-  "meta_live": 72,
-  "google_live": 0,
-  "meta_new7": 23,
-  "google_new7": 0,
-  "meta": 137,
-  "meta_total": 1299,
-  "google": 0
  },
  {
   "pkg": "com.garena.game.mho",
@@ -1500,28 +1551,6 @@
   "meta": 0,
   "meta_total": 0,
   "google": 8
- },
- {
-  "pkg": "com.proximabeta.nikke",
-  "name": "승리의 여신: 니케",
-  "publisher": "Level Infinite",
-  "charts": {
-   "sales": 5
-  },
-  "rank_date": "2026-11-26",
-  "pool": [
-   "sales"
-  ],
-  "aliases": [],
-  "tracked_at": "2026-12-17T00:18:59Z",
-  "days": 18,
-  "meta_live": 0,
-  "google_live": 0,
-  "meta_new7": 0,
-  "google_new7": 0,
-  "meta": 59,
-  "meta_total": 0,
-  "google": 0
  },
  {
   "pkg": "com.HoYoverse.Nap",

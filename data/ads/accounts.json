@@ -3,11 +3,17 @@
   "meta_pages": [
    "100232432466330"
   ],
-  "google": [],
+  "google": [
+   {
+    "id": "AR06104660459183407105",
+    "name": "PROXIMA BETA PTE. LIMITED",
+    "by": "이름 'PROXIMA BETA' → 소재에 패키지/iOS ID"
+   }
+  ],
   "ios": "1585915174",
   "meta_by": "검색어 '승리의 여신: 니케' → 광고 링크의 iOS 앱 ID",
   "matched_at": "2026-11-06T01:40:59Z",
-  "rematched_at": "2026-12-10T00:20:13Z",
+  "rematched_at": "2027-01-02T00:13:39Z",
   "google_log": {
    "meta": [],
    "names": [
@@ -20,36 +26,44 @@
     "nikke-kr.com"
    ],
    "candidates": 11,
-   "error": "소재 미리보기 243건 중 106건 실패 (일시 차단일 수 있음)",
-   "previews": 243,
-   "failed": 106,
+   "previews": 272,
+   "failed": 0,
    "checked": [
     {
      "name": "Proxima Beta Pte. Limited",
      "region": "SG",
      "from": "이름 'PROXIMA BETA'",
-     "recent": 241,
-     "previews": 197,
-     "failed": 60,
+     "recent": 265,
+     "previews": 226,
+     "failed": 0,
      "hit": false
     },
     {
      "name": "PROXIMA BETA PTE. LIMITED",
      "region": "SG",
      "from": "이름 'PROXIMA BETA'",
-     "recent": 41,
-     "previews": 41,
-     "failed": 41,
+     "recent": 36,
+     "previews": 36,
+     "failed": 0,
      "hit": false
     },
     {
      "name": "PROXIMA BETA PTE. LIMITED",
      "region": "SG",
      "from": "이름 'PROXIMA BETA'",
-     "recent": 5,
-     "previews": 5,
-     "failed": 5,
+     "recent": 1,
+     "previews": 0,
+     "failed": 0,
      "hit": false
+    },
+    {
+     "name": "PROXIMA BETA PTE. LIMITED",
+     "region": "SG",
+     "from": "이름 'PROXIMA BETA'",
+     "recent": 12,
+     "previews": 10,
+     "failed": 0,
+     "hit": true
     },
     {
      "name": "RPL Digital, SIA",
@@ -1215,7 +1229,11 @@
   "ver": 2
  },
  "com.roblox.client": {
-  "meta_pages": [],
+  "meta_pages": [
+   "1522754527594430",
+   "615545468315994",
+   "1558129230711747"
+  ],
   "google": [
    {
     "id": "AR18222345432791515137",
@@ -1224,18 +1242,21 @@
    }
   ],
   "ios": "431946152",
-  "meta_by": "",
+  "meta_by": "검색어 '로블록스 (Roblox)' → 광고 링크가 게임 사이트 roblox.com",
   "matched_at": "2026-11-20T01:08:00Z",
   "google_log": {
    "meta": [
-    "로블록스 (Roblox):12",
-    "로블록스(Roblox):12",
+    "로블록스 (Roblox):14",
+    "로블록스(Roblox):14",
     "로블록스:57",
     "Roblox Corporation:19"
    ],
    "names": [
     "Roblox",
-    "Roblox Corporation"
+    "Roblox Corporation",
+    "pet747439",
+    "godpact_official",
+    "야기자기"
    ],
    "domains": [],
    "candidates": 0,
@@ -1244,7 +1265,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-26T00:11:33Z"
+  "rematched_at": "2027-01-02T00:20:48Z"
  },
  "com.dreamgames.royalmatch": {
   "meta_pages": [],
@@ -2019,7 +2040,7 @@
    "checked": []
   },
   "ver": 2,
-  "rematched_at": "2026-12-25T00:09:55Z"
+  "rematched_at": "2027-01-02T00:12:05Z"
  },
  "com.smilegate.eclipse.stove.google": {
   "meta_pages": [
@@ -4909,6 +4930,30 @@
     "Grand Games A.Ş.",
     "GRAND GAMES OYUN VE YAZILIM ANONIM SIRKETI",
     "Block Out"
+   ],
+   "domains": [],
+   "candidates": 0,
+   "previews": 0,
+   "failed": 0,
+   "checked": []
+  },
+  "ver": 2
+ },
+ "com.max.maxclassic": {
+  "meta_pages": [],
+  "google": [],
+  "ios": "",
+  "meta_by": "",
+  "matched_at": "2027-01-02T00:10:24Z",
+  "google_log": {
+   "meta": [
+    "맥스 클래식:9",
+    "맥스클래식:0",
+    "K8GAMES:None"
+   ],
+   "names": [
+    "K8GAMES",
+    "케이8게임즈"
    ],
    "domains": [],
    "candidates": 0,
